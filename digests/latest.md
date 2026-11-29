@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-11-28
+# Open-source issue digest — 2026-11-29
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,39 +10,39 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [v263-rc1 fails to build on 32 bit architecture](https://github.com/systemd/systemd/issues/45141) — updated 2026-11-28T15:59:27Z
-- [conf-parser: masking a config file or drop-in with a /dev/null symlink fails since v260](https://github.com/systemd/systemd/issues/45121) — updated 2026-11-28T14:22:16Z
-- [`ExecPaths=`/`NoExecPaths=` silently ignored on a path that is also read-only below a read-only parent](https://github.com/systemd/systemd/issues/45134) — updated 2026-11-28T00:09:45Z
+- [Transferring session control between two applications](https://github.com/systemd/systemd/issues/45156) — updated 2026-11-29T11:14:58Z
+- [resolved: DNSSEC=yes accepts unsigned wildcard answer in a signed zone as insecure](https://github.com/systemd/systemd/issues/45154) — updated 2026-11-29T02:36:32Z
+- [Bisected - 262 regression in systemd-firstboot --hostname=xxx when inside chroot](https://github.com/systemd/systemd/issues/43946) — updated 2026-11-29T01:45:38Z
 
 ## containerd/containerd
 
+- [CRI: stop signal dropped when StopContainer follows StartContainer, container runs until timeout](https://github.com/containerd/containerd/issues/14672) — updated 2026-11-29T02:03:17Z
 - [Sandbox API: complete support for sandboxer plugins](https://github.com/containerd/containerd/issues/14356) — updated 2026-11-28T14:35:46Z
 - [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-11-28T01:37:13Z
-- [dockerFetcher sends Fetch/FetchByDigest requests to hosts without pull capability on every supported release branch (fixed in main, not backported)](https://github.com/containerd/containerd/issues/14659) — updated 2026-11-27T15:38:11Z
 
 ## omacom/omarchy
 
-- [ASUS Zenbook S16 UM5606GA (Ryzen AI 9 465 / 880M): eDP Panel Replay freezes the internal panel; installer only usable with an external display; dcdebugmask=0x400 fixes it](https://github.com/omacom/omarchy/issues/20631) — updated 2026-11-28T16:52:50Z
-- [Intel Centrino N-2230 (iwlwifi/iwldvm): flaky WPA handshake and reason=2 disassociation on 2.4 GHz 40 MHz WiFi 6 AP](https://github.com/omacom/omarchy/issues/20630) — updated 2026-11-28T16:52:50Z
-- [Feature request: Optional GNOME-style multi-monitor workspaces](https://github.com/omacom/omarchy/issues/7973) — updated 2026-11-28T16:47:27Z
+- [Feature request: Plugin guardrails and crash isolation](https://github.com/omacom/omarchy/issues/12262) — updated 2026-11-29T16:40:59Z
+- [4.0.3 bar-widget sandbox stops third-party panels handing a bar click to the icon under it](https://github.com/omacom/omarchy/issues/16648) — updated 2026-11-29T16:36:16Z
+- [Media widget: selecting a paused player is ignored while another paused player holds an audio stream](https://github.com/omacom/omarchy/issues/17668) — updated 2026-11-29T16:17:36Z
 
 ## microsoft/vscode
 
-- [Copilot harness: new chats keep using the instruction files from when the window opened until you reload](https://github.com/microsoft/vscode/issues/345480) — updated 2026-11-28T16:45:52Z
-- [Workspace-scoped plugin disable is saved but not applied in a resumed Copilot Agent Host chat](https://github.com/microsoft/vscode/issues/347637) — updated 2026-11-28T16:39:43Z
-- [Test leaving PR comments in the agents window](https://github.com/microsoft/vscode/issues/350862) — updated 2026-11-28T16:36:57Z
+- [Integrated terminal: Inserting X selections requires precise mouse positioning](https://github.com/microsoft/vscode/issues/157233) — updated 2026-11-29T16:54:06Z
+- [Latex rendering not working as expected in Python notebook](https://github.com/microsoft/vscode/issues/243524) — updated 2026-11-29T16:51:38Z
+- [Plan file stays attached to unrelated chat sessions and derails them](https://github.com/microsoft/vscode/issues/351033) — updated 2026-11-29T16:49:34Z
 
 ## google/googletest
 
+- [[Bug] gtest 1.17.0 Cygwin GH Actions CI build all checks fail - only 4 fail locally](https://github.com/google/googletest/issues/5184) — updated 2026-11-28T21:36:47Z
 - [[FR]: Make matcher IsEmpty() also work with types that do not have size()](https://github.com/google/googletest/issues/5180) — updated 2026-11-27T22:41:40Z
 - [GCC 11 enum class operator<< overload in a namespace doesn't work in INSTANTIATE_TEST_SUITE_P](https://github.com/google/googletest/issues/4079) — updated 2026-11-24T00:19:47Z
-- [Example for "Defining a Custom Matcher Class" does not compile](https://github.com/google/googletest/issues/3936) — updated 2026-11-23T21:50:29Z
 
 ## facebook/react
 
-- [Bug: "Maximum update depth exceeded" without an update loop, after a same-value setState](https://github.com/react/react/issues/38428) — updated 2026-11-28T09:56:17Z
-- [ReactDOM crashes on null-prototype style objects](https://github.com/react/react/issues/37423) — updated 2026-11-28T07:08:07Z
-- [Null-prototype object refs crash in development](https://github.com/react/react/issues/37425) — updated 2026-11-28T07:08:05Z
+- [Transition never commits: a Flight chunk's synchronous then() pings from inside the render phase while the root is already suspended-with-delay, and the ping is dropped (React 19.2.8, Next 15.5 same-route navigation)](https://github.com/react/react/issues/37830) — updated 2026-11-29T13:59:18Z
+- [[Flight] describeObjectForErrorMessage overflows call stack in production on circular objects or arrays](https://github.com/react/react/issues/38454) — updated 2026-11-29T13:28:32Z
+- [[react-server-dom-webpack] Flight client manifest lists empty chunks when a non-JavaScript asset appears first in a chunk](https://github.com/react/react/issues/38453) — updated 2026-11-29T13:28:15Z
 
 ## openai/openai-python
 
@@ -52,8 +52,8 @@ _No qualifying open issues._
 
 ## nasa/openmct
 
+- [Time Conductor should allow a fixed start time in realtime mode](https://github.com/nasa/openmct/issues/8471) — updated 2026-11-28T20:55:44Z
 - [Enhance plots when "small"](https://github.com/nasa/openmct/issues/8454) — updated 2026-11-28T14:21:26Z
-- [Time Conductor should allow a fixed start time in realtime mode](https://github.com/nasa/openmct/issues/8471) — updated 2026-11-27T04:55:08Z
 - [Question about the fail-fast setting in your workflow](https://github.com/nasa/openmct/issues/8475) — updated 2026-11-26T09:16:45Z
 
 ## apache/kafka
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [Potential bugs found with static analysis](https://github.com/tensorflow/tensorflow/issues/30954) — updated 2026-11-28T10:23:06Z
-- [[Documentation] confusion_matrix omits its removable trailing-singleton normalization](https://github.com/tensorflow/tensorflow/issues/130733) — updated 2026-11-28T10:23:04Z
-- [[Documentation] ssim_multiscale same-rank requirement conflicts with its batch-broadcast description](https://github.com/tensorflow/tensorflow/issues/130730) — updated 2026-11-28T10:22:57Z
+- [`tf.slice` triggers XLA recompilation on each call despite static shape, while `xla.dynamic_slice` does not](https://github.com/tensorflow/tensorflow/issues/76070) — updated 2026-11-29T10:47:18Z
+- [`ValueError: Shape must be at most rank 0 but is rank 2 for '{{node BroadcastTo_1}} = BroadcastTo[T=DT_FLOAT, Tidx=DT_INT32](Cast_6, BroadcastTo_1/shape_1)' with input shapes: [?,104], [0].`](https://github.com/tensorflow/tensorflow/issues/103397) — updated 2026-11-29T10:46:10Z
+- [float32 tf.matmul on rank-3 tensors returns wrong, nondeterministic results on CPU (oneDNN) for batch 2-16 and contraction >= 20000](https://github.com/tensorflow/tensorflow/issues/129498) — updated 2026-11-29T04:05:49Z
 
 ## rust-lang/rust
 
-- [1.101 beta crater regression: release mode test stack overflow affecting `justybase-spreadsheet`](https://github.com/rust-lang/rust/issues/166712) — updated 2026-11-28T16:28:44Z
-- [rustc SIGILL while compiling rocket_ws v0.1.1](https://github.com/rust-lang/rust/issues/166681) — updated 2026-11-28T16:21:10Z
-- [Tracking Issue for integer extension and truncation methods](https://github.com/rust-lang/rust/issues/154330) — updated 2026-11-28T15:34:08Z
+- [Slower code generation with "-C target-feature=+fma" (i7-12700K, rustc 1.100.1)](https://github.com/rust-lang/rust/issues/166727) — updated 2026-11-29T16:55:29Z
+- [Tracking Issue for `#[track_caller]` on closures](https://github.com/rust-lang/rust/issues/87417) — updated 2026-11-29T16:37:50Z
+- [Tracking Issue for fmt::Arguments::from_str()](https://github.com/rust-lang/rust/issues/148905) — updated 2026-11-29T16:27:14Z
 
 ## nodejs/node
 
-- [fs: write a file and its times in a single thread pool request](https://github.com/nodejs/node/issues/67850) — updated 2026-11-28T15:27:11Z
-- [fs: add copyFileRange() to copy a byte range between file descriptors](https://github.com/nodejs/node/issues/67849) — updated 2026-11-28T15:27:08Z
-- [fs: document readStream.start and readStream.end](https://github.com/nodejs/node/issues/67848) — updated 2026-11-28T15:27:05Z
+- [fs: document readStream.start and readStream.end](https://github.com/nodejs/node/issues/67848) — updated 2026-11-29T14:52:28Z
+- [fs: write a file and its times in a single thread pool request](https://github.com/nodejs/node/issues/67850) — updated 2026-11-29T14:47:51Z
+- [sqlite: applyChangeset() keeps part of the changeset when the filter callback throws](https://github.com/nodejs/node/issues/67841) — updated 2026-11-29T13:45:16Z
 
 ## golang/go
 
-- [proposal: Explore an opt-in alternative to Go's garbage collector](https://github.com/golang/go/issues/83463) — updated 2026-11-28T16:41:07Z
-- [runtime: windows/amd64 exception recovery can write below a goroutine stack and corrupt the Go heap](https://github.com/golang/go/issues/81238) — updated 2026-11-28T16:38:57Z
-- [cmd/compile, runtime: add and use go:nosplitrec compilation directive](https://github.com/golang/go/issues/21314) — updated 2026-11-28T16:07:43Z
+- [encoding/json/jsontext: invalid JSON from AppendFloat for NaN or Inf](https://github.com/golang/go/issues/83490) — updated 2026-11-29T16:55:12Z
+- [syscall: StartProcess overwrites argv[0] in some circumstances on freebsd](https://github.com/golang/go/issues/83489) — updated 2026-11-29T16:39:33Z
+- [x/tools/gopls/internal/cmd: tests timing out on plan9 builders](https://github.com/golang/go/issues/83431) — updated 2026-11-29T16:35:22Z
 
 ## llvm/llvm-project
 
-- [[LICM] Regression of scalar promotion when a loop can exit before its stores](https://github.com/llvm/llvm-project/issues/245971) — updated 2026-11-28T16:16:36Z
-- [False positive on loop with complex condition](https://github.com/llvm/llvm-project/issues/23100) — updated 2026-11-28T16:08:33Z
-- [[libc] implement __cxa_finalize](https://github.com/llvm/llvm-project/issues/85651) — updated 2026-11-28T16:05:09Z
+- [Highlight lifetimebound function calls part of origin flow chain](https://github.com/llvm/llvm-project/issues/199667) — updated 2026-11-29T16:52:07Z
+- [Add details for -Wlifetime-safety-invalidation diags](https://github.com/llvm/llvm-project/issues/200243) — updated 2026-11-29T16:50:27Z
+- [P4022R0: Remove `try_append_range` from `inplace_vector` for now](https://github.com/llvm/llvm-project/issues/189608) — updated 2026-11-29T16:42:13Z
 
 ## mozilla/gecko-dev
 
