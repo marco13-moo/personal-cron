@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-11-29
+# Open-source issue digest — 2026-11-30
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,9 +10,9 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [Transferring session control between two applications](https://github.com/systemd/systemd/issues/45156) — updated 2026-11-29T11:14:58Z
-- [resolved: DNSSEC=yes accepts unsigned wildcard answer in a signed zone as insecure](https://github.com/systemd/systemd/issues/45154) — updated 2026-11-29T02:36:32Z
-- [Bisected - 262 regression in systemd-firstboot --hostname=xxx when inside chroot](https://github.com/systemd/systemd/issues/43946) — updated 2026-11-29T01:45:38Z
+- [Smartcard.target and StopWhenUnneeded does not stop when unneeded.](https://github.com/systemd/systemd/issues/20275) — updated 2026-11-30T19:07:35Z
+- [Allow configuring owner of Unix socket’s parent directories](https://github.com/systemd/systemd/issues/4125) — updated 2026-11-30T18:25:37Z
+- [networkd can be left at "Lost carrier" when an RTM_GETLINK reply is older than an already-processed notification (kernel >= 7.2)](https://github.com/systemd/systemd/issues/45169) — updated 2026-11-30T16:28:55Z
 
 ## containerd/containerd
 
@@ -22,15 +22,15 @@ _No qualifying open issues._
 
 ## omacom/omarchy
 
-- [Feature request: Plugin guardrails and crash isolation](https://github.com/omacom/omarchy/issues/12262) — updated 2026-11-29T16:40:59Z
-- [4.0.3 bar-widget sandbox stops third-party panels handing a bar click to the icon under it](https://github.com/omacom/omarchy/issues/16648) — updated 2026-11-29T16:36:16Z
-- [Media widget: selecting a paused player is ignored while another paused player holds an audio stream](https://github.com/omacom/omarchy/issues/17668) — updated 2026-11-29T16:17:36Z
+- [Intermittent 'send_key_state: key not found' on Super+V/C/X clipboard shortcuts](https://github.com/omacom/omarchy/issues/7027) — updated 2026-11-30T21:05:07Z
+- [omarchy debug, omarchy debug idle, and omarchy upload log are unreachable — packaging relocates them out of the dispatcher's search path](https://github.com/omacom/omarchy/issues/7185) — updated 2026-11-30T21:04:56Z
+- [Plugin hot reload re-instantiates stale QML after edits](https://github.com/omacom/omarchy/issues/20986) — updated 2026-11-30T20:41:15Z
 
 ## microsoft/vscode
 
-- [Integrated terminal: Inserting X selections requires precise mouse positioning](https://github.com/microsoft/vscode/issues/157233) — updated 2026-11-29T16:54:06Z
-- [Latex rendering not working as expected in Python notebook](https://github.com/microsoft/vscode/issues/243524) — updated 2026-11-29T16:51:38Z
-- [Plan file stays attached to unrelated chat sessions and derails them](https://github.com/microsoft/vscode/issues/351033) — updated 2026-11-29T16:49:34Z
+- [Enter key ignored on first chat input submission](https://github.com/microsoft/vscode/issues/351311) — updated 2026-11-30T21:21:12Z
+- [Extensions have no storage shared by all windows for non-secret state; in secret storage it is deleted when decryption fails](https://github.com/microsoft/vscode/issues/351320) — updated 2026-11-30T21:20:51Z
+- [Agent host: Copilot lists no models (and can't make requests) on Linux distros with only OpenSSL 4, such as Ubuntu 26.10](https://github.com/microsoft/vscode/issues/351315) — updated 2026-11-30T21:09:26Z
 
 ## google/googletest
 
@@ -40,15 +40,15 @@ _No qualifying open issues._
 
 ## facebook/react
 
-- [Transition never commits: a Flight chunk's synchronous then() pings from inside the render phase while the root is already suspended-with-delay, and the ping is dropped (React 19.2.8, Next 15.5 same-route navigation)](https://github.com/react/react/issues/37830) — updated 2026-11-29T13:59:18Z
-- [[Flight] describeObjectForErrorMessage overflows call stack in production on circular objects or arrays](https://github.com/react/react/issues/38454) — updated 2026-11-29T13:28:32Z
-- [[react-server-dom-webpack] Flight client manifest lists empty chunks when a non-JavaScript asset appears first in a chunk](https://github.com/react/react/issues/38453) — updated 2026-11-29T13:28:15Z
+- [[DevTools Bug]: DevTools v8.0.0 freezes when it can't find sourcemap script resources](https://github.com/react/react/issues/37649) — updated 2026-11-30T20:51:04Z
+- [[reconciler] SimpleMemoComponent behind a new lazy wrapper remounts and loses state when lazy identity changes](https://github.com/react/react/issues/38441) — updated 2026-11-30T19:49:49Z
+- [[Compiler Bug]: Incorrect JS output when copying and updating global variable with `+=` in `useEffect`](https://github.com/react/react/issues/34899) — updated 2026-11-30T15:38:08Z
 
 ## openai/openai-python
 
-- [`parse(to=A | None)` raises "Unsupported type" below Python 3.14 while `Union[A, None]` works](https://github.com/openai/openai-python/issues/4339) — updated 2026-11-27T13:14:43Z
-- [`parse(to=...)` raises AttributeError on endpoints with a post-parser (embeddings, chat.completions.parse)](https://github.com/openai/openai-python/issues/4338) — updated 2026-11-27T12:59:21Z
-- [`DeprecationWarning` thrown when calling websockets (17.1 and later)](https://github.com/openai/openai-python/issues/4337) — updated 2026-11-27T01:28:45Z
+- [Improper handling of pydantic `extra="allow"`](https://github.com/openai/openai-python/issues/2740) — updated 2026-11-30T20:58:17Z
+- [Allow callers to omit `strict` and `parameters` from `FunctionToolParam`](https://github.com/openai/openai-python/issues/4350) — updated 2026-11-30T19:46:00Z
+- [Allow callers to omit `detail` from `ResponseInputImageParam`](https://github.com/openai/openai-python/issues/4349) — updated 2026-11-30T19:45:55Z
 
 ## nasa/openmct
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [`tf.slice` triggers XLA recompilation on each call despite static shape, while `xla.dynamic_slice` does not](https://github.com/tensorflow/tensorflow/issues/76070) — updated 2026-11-29T10:47:18Z
-- [`ValueError: Shape must be at most rank 0 but is rank 2 for '{{node BroadcastTo_1}} = BroadcastTo[T=DT_FLOAT, Tidx=DT_INT32](Cast_6, BroadcastTo_1/shape_1)' with input shapes: [?,104], [0].`](https://github.com/tensorflow/tensorflow/issues/103397) — updated 2026-11-29T10:46:10Z
-- [float32 tf.matmul on rank-3 tensors returns wrong, nondeterministic results on CPU (oneDNN) for batch 2-16 and contraction >= 20000](https://github.com/tensorflow/tensorflow/issues/129498) — updated 2026-11-29T04:05:49Z
+- [ResizeNearestNeighborGrad silently corrupts BF16/FP16 gradients due to low-precision CPU accumulation](https://github.com/tensorflow/tensorflow/issues/130837) — updated 2026-11-30T08:39:41Z
+- [[XLA] Complex inverse/hyperbolic special values deviate from C99 Annex G](https://github.com/tensorflow/tensorflow/issues/130836) — updated 2026-11-30T07:44:30Z
+- [[XLA] tf.math.abs and tf.math.sqrt mishandle complex NaN components](https://github.com/tensorflow/tensorflow/issues/130834) — updated 2026-11-30T07:43:02Z
 
 ## rust-lang/rust
 
-- [Slower code generation with "-C target-feature=+fma" (i7-12700K, rustc 1.100.1)](https://github.com/rust-lang/rust/issues/166727) — updated 2026-11-29T16:55:29Z
-- [Tracking Issue for `#[track_caller]` on closures](https://github.com/rust-lang/rust/issues/87417) — updated 2026-11-29T16:37:50Z
-- [Tracking Issue for fmt::Arguments::from_str()](https://github.com/rust-lang/rust/issues/148905) — updated 2026-11-29T16:27:14Z
+- [Tracking Issue for `std::fs::MediaDirs` (`feature(fs_media_dirs)`)](https://github.com/rust-lang/rust/issues/162083) — updated 2026-11-30T20:49:53Z
+- [Tracking Issue for `std::fs::HomeDirs` (`feature(fs_home_dirs)`)](https://github.com/rust-lang/rust/issues/162082) — updated 2026-11-30T20:49:40Z
+- [32-bit mips target emits 64-bit instructions](https://github.com/rust-lang/rust/issues/104985) — updated 2026-11-30T20:36:29Z
 
 ## nodejs/node
 
-- [fs: document readStream.start and readStream.end](https://github.com/nodejs/node/issues/67848) — updated 2026-11-29T14:52:28Z
-- [fs: write a file and its times in a single thread pool request](https://github.com/nodejs/node/issues/67850) — updated 2026-11-29T14:47:51Z
-- [sqlite: applyChangeset() keeps part of the changeset when the filter callback throws](https://github.com/nodejs/node/issues/67841) — updated 2026-11-29T13:45:16Z
+- [http: `server.close()` destroys connections that are still writing a response, truncating them](https://github.com/nodejs/node/issues/67910) — updated 2026-11-30T21:18:58Z
+- [`require('stream').promises` is an empty object when `stream/promises` is loaded before `stream`](https://github.com/nodejs/node/issues/67909) — updated 2026-11-30T19:44:34Z
+- [Outdated definition for `latest` alias under https://nodejs.org/download/release](https://github.com/nodejs/node/issues/67224) — updated 2026-11-30T19:16:29Z
 
 ## golang/go
 
-- [encoding/json/jsontext: invalid JSON from AppendFloat for NaN or Inf](https://github.com/golang/go/issues/83490) — updated 2026-11-29T16:55:12Z
-- [syscall: StartProcess overwrites argv[0] in some circumstances on freebsd](https://github.com/golang/go/issues/83489) — updated 2026-11-29T16:39:33Z
-- [x/tools/gopls/internal/cmd: tests timing out on plan9 builders](https://github.com/golang/go/issues/83431) — updated 2026-11-29T16:35:22Z
+- [runtime: greenteagc segfault on out-of-memory in newSpanSPMC](https://github.com/golang/go/issues/82667) — updated 2026-11-30T21:21:42Z
+- [go/constant: MinInt64 / -1 gives a wrong result for constants](https://github.com/golang/go/issues/83522) — updated 2026-11-30T21:15:53Z
+- [cmd/go: build cache management](https://github.com/golang/go/issues/81830) — updated 2026-11-30T20:57:45Z
 
 ## llvm/llvm-project
 
-- [Highlight lifetimebound function calls part of origin flow chain](https://github.com/llvm/llvm-project/issues/199667) — updated 2026-11-29T16:52:07Z
-- [Add details for -Wlifetime-safety-invalidation diags](https://github.com/llvm/llvm-project/issues/200243) — updated 2026-11-29T16:50:27Z
-- [P4022R0: Remove `try_append_range` from `inplace_vector` for now](https://github.com/llvm/llvm-project/issues/189608) — updated 2026-11-29T16:42:13Z
+- [[flang] Semantic warnings are silently suppressed in separately-compiled submodules](https://github.com/llvm/llvm-project/issues/223457) — updated 2026-11-30T21:22:38Z
+- [[KnownFPClass] Add KnownFPClass::fromConstantRange](https://github.com/llvm/llvm-project/issues/247229) — updated 2026-11-30T21:20:54Z
+- [[HLSL] Implement system value semantic SV_CullDistance](https://github.com/llvm/llvm-project/issues/136973) — updated 2026-11-30T21:10:32Z
 
 ## mozilla/gecko-dev
 
