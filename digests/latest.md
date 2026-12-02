@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-11-30
+# Open-source issue digest — 2026-12-02
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,39 +10,39 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [Smartcard.target and StopWhenUnneeded does not stop when unneeded.](https://github.com/systemd/systemd/issues/20275) — updated 2026-11-30T19:07:35Z
-- [Allow configuring owner of Unix socket’s parent directories](https://github.com/systemd/systemd/issues/4125) — updated 2026-11-30T18:25:37Z
-- [networkd can be left at "Lost carrier" when an RTM_GETLINK reply is older than an already-processed notification (kernel >= 7.2)](https://github.com/systemd/systemd/issues/45169) — updated 2026-11-30T16:28:55Z
+- [systemd-resolved: a SERVFAIL with a DNSSEC EDE ends the lookup without trying the other DNS servers](https://github.com/systemd/systemd/issues/45208) — updated 2026-12-01T22:29:37Z
+- [sd-dhcp6-client: a DNR option (144) that fails to parse makes the client drop the whole Reply](https://github.com/systemd/systemd/issues/45206) — updated 2026-12-01T22:00:38Z
+- [presence dnssd files stop discovery of other services in network](https://github.com/systemd/systemd/issues/39990) — updated 2026-12-01T21:19:23Z
 
 ## containerd/containerd
 
-- [CRI: stop signal dropped when StopContainer follows StartContainer, container runs until timeout](https://github.com/containerd/containerd/issues/14672) — updated 2026-11-29T02:03:17Z
-- [Sandbox API: complete support for sandboxer plugins](https://github.com/containerd/containerd/issues/14356) — updated 2026-11-28T14:35:46Z
-- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-11-28T01:37:13Z
+- [contrib/apparmor: profile name goes into peer rules as a pattern](https://github.com/containerd/containerd/issues/14693) — updated 2026-12-02T01:08:26Z
+- [AppArmor: signal rule does not match stacked profile peer on kernel 6.17](https://github.com/containerd/containerd/issues/12886) — updated 2026-12-02T01:05:47Z
+- [Containerd fails to stop containers](https://github.com/containerd/containerd/issues/6080) — updated 2026-12-02T00:13:49Z
 
 ## omacom/omarchy
 
-- [Intermittent 'send_key_state: key not found' on Super+V/C/X clipboard shortcuts](https://github.com/omacom/omarchy/issues/7027) — updated 2026-11-30T21:05:07Z
-- [omarchy debug, omarchy debug idle, and omarchy upload log are unreachable — packaging relocates them out of the dispatcher's search path](https://github.com/omacom/omarchy/issues/7185) — updated 2026-11-30T21:04:56Z
-- [Plugin hot reload re-instantiates stale QML after edits](https://github.com/omacom/omarchy/issues/20986) — updated 2026-11-30T20:41:15Z
+- [Super+V and Super+C stopped working in Foot after upgrading to 4.5](https://github.com/omacom/omarchy/issues/20860) — updated 2026-12-02T05:32:13Z
+- [Kernel update regenerates Limine boot entries with no root= — system silently unbootable when /etc/default/limine lacks a base cmdline](https://github.com/omacom/omarchy/issues/15904) — updated 2026-12-02T05:20:46Z
+- [Bluetooth bar widget disappears entirely when turned off, with no way to turn it back on from the UI](https://github.com/omacom/omarchy/issues/12494) — updated 2026-12-02T04:19:31Z
 
 ## microsoft/vscode
 
-- [Enter key ignored on first chat input submission](https://github.com/microsoft/vscode/issues/351311) — updated 2026-11-30T21:21:12Z
-- [Extensions have no storage shared by all windows for non-secret state; in secret storage it is deleted when decryption fails](https://github.com/microsoft/vscode/issues/351320) — updated 2026-11-30T21:20:51Z
-- [Agent host: Copilot lists no models (and can't make requests) on Linux distros with only OpenSSL 4, such as Ubuntu 26.10](https://github.com/microsoft/vscode/issues/351315) — updated 2026-11-30T21:09:26Z
+- [Agents Window: pinned sessions disappeared after updating to VS Code 1.140.0](https://github.com/microsoft/vscode/issues/339049) — updated 2026-12-02T05:37:32Z
+- [Agent Host OTEL Traces show undefined Input and Output in Langfuse](https://github.com/microsoft/vscode/issues/351558) — updated 2026-12-02T04:51:09Z
+- [Hackr](https://github.com/microsoft/vscode/issues/351557) — updated 2026-12-02T04:27:00Z
 
 ## google/googletest
 
-- [[Bug] gtest 1.17.0 Cygwin GH Actions CI build all checks fail - only 4 fail locally](https://github.com/google/googletest/issues/5184) — updated 2026-11-28T21:36:47Z
-- [[FR]: Make matcher IsEmpty() also work with types that do not have size()](https://github.com/google/googletest/issues/5180) — updated 2026-11-27T22:41:40Z
-- [GCC 11 enum class operator<< overload in a namespace doesn't work in INSTANTIATE_TEST_SUITE_P](https://github.com/google/googletest/issues/4079) — updated 2026-11-24T00:19:47Z
+- [[FR]: Please title this feature request](https://github.com/google/googletest/issues/5190) — updated 2026-12-01T23:42:47Z
+- [[FR]: Make matcher IsEmpty() also work with types that do not have size()](https://github.com/google/googletest/issues/5180) — updated 2026-12-01T22:08:43Z
+- [[FR]: Add support for VxWorks 7](https://github.com/google/googletest/issues/5074) — updated 2026-12-01T20:47:39Z
 
 ## facebook/react
 
-- [[DevTools Bug]: DevTools v8.0.0 freezes when it can't find sourcemap script resources](https://github.com/react/react/issues/37649) — updated 2026-11-30T20:51:04Z
-- [[reconciler] SimpleMemoComponent behind a new lazy wrapper remounts and loses state when lazy identity changes](https://github.com/react/react/issues/38441) — updated 2026-11-30T19:49:49Z
-- [[Compiler Bug]: Incorrect JS output when copying and updating global variable with `+=` in `useEffect`](https://github.com/react/react/issues/34899) — updated 2026-11-30T15:38:08Z
+- [[StrictMode] Update-time mount of a <StrictMode> subtree silently skips DEV effect replay when a non-strict ancestor is placed in the same commit](https://github.com/react/react/issues/38485) — updated 2026-12-02T05:26:58Z
+- [Bug: [eslint-plugin-react-hooks] No `react-hooks/exhaustive-deps` warning when an unstable reference is passed to hook's callback parameter](https://github.com/react/react/issues/33391) — updated 2026-12-02T02:45:32Z
+- [Bug: JSON-LD `<script>` is duplicated when a hydration error client-renders the document](https://github.com/react/react/issues/38491) — updated 2026-12-01T21:06:59Z
 
 ## openai/openai-python
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [ResizeNearestNeighborGrad silently corrupts BF16/FP16 gradients due to low-precision CPU accumulation](https://github.com/tensorflow/tensorflow/issues/130837) — updated 2026-11-30T08:39:41Z
-- [[XLA] Complex inverse/hyperbolic special values deviate from C99 Annex G](https://github.com/tensorflow/tensorflow/issues/130836) — updated 2026-11-30T07:44:30Z
-- [[XLA] tf.math.abs and tf.math.sqrt mishandle complex NaN components](https://github.com/tensorflow/tensorflow/issues/130834) — updated 2026-11-30T07:43:02Z
+- [[Documentation] Per-channel fake quantization lists an incomplete set of input shapes](https://github.com/tensorflow/tensorflow/issues/130737) — updated 2026-12-02T05:45:48Z
+- [[Documentation] Mel weight matrix does not enforce its documented zero-bin exception](https://github.com/tensorflow/tensorflow/issues/130740) — updated 2026-12-02T05:37:17Z
+- [tf.nn.l2_loss silently underflows finite FP16 inputs to zero, corrupting regularization loss and early-stopping decisions](https://github.com/tensorflow/tensorflow/issues/130883) — updated 2026-12-02T05:34:42Z
 
 ## rust-lang/rust
 
-- [Tracking Issue for `std::fs::MediaDirs` (`feature(fs_media_dirs)`)](https://github.com/rust-lang/rust/issues/162083) — updated 2026-11-30T20:49:53Z
-- [Tracking Issue for `std::fs::HomeDirs` (`feature(fs_home_dirs)`)](https://github.com/rust-lang/rust/issues/162082) — updated 2026-11-30T20:49:40Z
-- [32-bit mips target emits 64-bit instructions](https://github.com/rust-lang/rust/issues/104985) — updated 2026-11-30T20:36:29Z
+- [Statement about impls in non-generic orphan rule diagnostic is incorrect and badly worded](https://github.com/rust-lang/rust/issues/166834) — updated 2026-12-02T05:07:44Z
+- [1.101 beta crater regression: release mode test stack overflow affecting `justybase-spreadsheet`](https://github.com/rust-lang/rust/issues/166712) — updated 2026-12-02T04:15:56Z
+- [Dependency Dashboard](https://github.com/rust-lang/rust/issues/134129) — updated 2026-12-02T01:56:54Z
 
 ## nodejs/node
 
-- [http: `server.close()` destroys connections that are still writing a response, truncating them](https://github.com/nodejs/node/issues/67910) — updated 2026-11-30T21:18:58Z
-- [`require('stream').promises` is an empty object when `stream/promises` is loaded before `stream`](https://github.com/nodejs/node/issues/67909) — updated 2026-11-30T19:44:34Z
-- [Outdated definition for `latest` alias under https://nodejs.org/download/release](https://github.com/nodejs/node/issues/67224) — updated 2026-11-30T19:16:29Z
+- [repl: cursor flickers and jumps to line start during syntax-highlighted redraws](https://github.com/nodejs/node/issues/67958) — updated 2026-12-02T04:58:02Z
+- [v26.14.0: setFloat64(o, undefined) / +undefined write non-canonical NaN bits that vary by JIT tier](https://github.com/nodejs/node/issues/67956) — updated 2026-12-02T03:24:24Z
+- [console.timeStamp(...) and performance.mark/measure are missing from the --inspect Performance Timings timeline](https://github.com/nodejs/node/issues/47813) — updated 2026-12-02T01:44:32Z
 
 ## golang/go
 
-- [runtime: greenteagc segfault on out-of-memory in newSpanSPMC](https://github.com/golang/go/issues/82667) — updated 2026-11-30T21:21:42Z
-- [go/constant: MinInt64 / -1 gives a wrong result for constants](https://github.com/golang/go/issues/83522) — updated 2026-11-30T21:15:53Z
-- [cmd/go: build cache management](https://github.com/golang/go/issues/81830) — updated 2026-11-30T20:57:45Z
+- [runtime/debug: GOMEMLIMIT prolonged high GC CPU utilization before container OOM](https://github.com/golang/go/issues/58106) — updated 2026-12-02T03:37:48Z
+- [runtime: with the live heap at the memory limit, every allocating P sweeps the whole heap and they contend on the unswept span set](https://github.com/golang/go/issues/83553) — updated 2026-12-02T03:37:46Z
+- [hash/maphash: WriteComparable result depends on how 128 bytes were written before it](https://github.com/golang/go/issues/83571) — updated 2026-12-02T03:29:28Z
 
 ## llvm/llvm-project
 
-- [[flang] Semantic warnings are silently suppressed in separately-compiled submodules](https://github.com/llvm/llvm-project/issues/223457) — updated 2026-11-30T21:22:38Z
-- [[KnownFPClass] Add KnownFPClass::fromConstantRange](https://github.com/llvm/llvm-project/issues/247229) — updated 2026-11-30T21:20:54Z
-- [[HLSL] Implement system value semantic SV_CullDistance](https://github.com/llvm/llvm-project/issues/136973) — updated 2026-11-30T21:10:32Z
+- [[clang-cl] Static local variable initialization fails inside nested generic lambdas within a dllimport member function](https://github.com/llvm/llvm-project/issues/247936) — updated 2026-12-02T05:42:47Z
+- [[fuzzer-found] [mlir][Shard] convert-shard-to-mpi crashes on a valid sharding with an empty split_axes group](https://github.com/llvm/llvm-project/issues/247579) — updated 2026-12-02T05:35:43Z
+- [[Hexagon] hexagon-vc raises alignment of masked store](https://github.com/llvm/llvm-project/issues/242347) — updated 2026-12-02T05:17:50Z
 
 ## mozilla/gecko-dev
 
