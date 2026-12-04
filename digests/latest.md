@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-03
+# Open-source issue digest — 2026-12-04
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,39 +10,39 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [systemd-growfs fails with "Operation not permitted" on encrypted root partition](https://github.com/systemd/systemd/issues/30270) — updated 2026-12-03T09:38:30Z
-- [sd-dhcp6-client: a DNR option (144) that fails to parse makes the client drop the whole Reply](https://github.com/systemd/systemd/issues/45206) — updated 2026-12-03T08:02:42Z
-- [New user unit defaults in v263 may be rather opportunistic](https://github.com/systemd/systemd/issues/45224) — updated 2026-12-03T06:25:11Z
+- [Confusing dependency behavior when a oneshot unit finished too quickly](https://github.com/systemd/systemd/issues/45277) — updated 2026-12-04T16:55:45Z
+- [resolved does not work on Cross Country WiFi because of EDNS](https://github.com/systemd/systemd/issues/45276) — updated 2026-12-04T16:34:42Z
+- [Selectively passing environment variables to user services](https://github.com/systemd/systemd/issues/45220) — updated 2026-12-04T13:28:11Z
 
 ## containerd/containerd
 
-- [`RELEASES.md`: patched releases should be auto-updated via GHA workflow](https://github.com/containerd/containerd/issues/14700) — updated 2026-12-03T08:33:25Z
-- [Blockfile: child snapshot is copied from a parent block file that may still be mounted](https://github.com/containerd/containerd/issues/14701) — updated 2026-12-03T08:24:21Z
-- [Default `imports = ['/etc/containerd/conf.d/*.toml']` not working.](https://github.com/containerd/containerd/issues/14696) — updated 2026-12-03T05:45:02Z
+- [Implement `aggregated` snapshotter to allow automatically switching snapshotters depending on image types and annotations](https://github.com/containerd/containerd/issues/14714) — updated 2026-12-04T15:40:26Z
+- [erofs (snapshotter & differ): support running in user namespaces](https://github.com/containerd/containerd/issues/14712) — updated 2026-12-04T12:56:34Z
+- [`RELEASES.md`: patched releases should be auto-updated via GHA workflow](https://github.com/containerd/containerd/issues/14700) — updated 2026-12-04T09:32:25Z
 
 ## omacom/omarchy
 
-- [Bluetooth panel loops pairing because bt-agent prompts without a terminal](https://github.com/omacom/omarchy/issues/9676) — updated 2026-12-03T10:12:38Z
-- [ASUS Zenbook 14 UX3480QA: suspend loops and eventually hangs since 7.3.6-16 (dp_hs_phy_2 on a400000.usb wakes it; muting it hard-resets the SoC)](https://github.com/omacom/omarchy/issues/21444) — updated 2026-12-03T09:18:10Z
-- [Quickshell SIGSEGV in QIcon::pixmap → QPlatformPixmap::fromFile on QQuickPixmapReader thread when tray items register at login](https://github.com/omacom/omarchy/issues/16176) — updated 2026-12-03T09:08:59Z
+- [Lock screen (lockscreen app / quickshell) crashes with SIGSEGV when plugging in an external USB-C monitor while locked, leaving session unrecoverable without reboot](https://github.com/omacom/omarchy/issues/21672) — updated 2026-12-04T16:56:56Z
+- [SUPER+O (window-pop) opens window larger than screen at non-1x scale](https://github.com/omacom/omarchy/issues/9699) — updated 2026-12-04T16:53:11Z
+- [Quickshell SIGSEGV in QIcon::pixmap → QPlatformPixmap::fromFile on QQuickPixmapReader thread when tray items register at login](https://github.com/omacom/omarchy/issues/16176) — updated 2026-12-04T16:50:56Z
 
 ## microsoft/vscode
 
-- [Release notes: standalone Cmd renders as unassigned; Ctrl lacks its macOS symbol](https://github.com/microsoft/vscode/issues/351746) — updated 2026-12-03T10:13:42Z
-- [macOS release notes: keybinding tooltips are intermittent; settings-link tooltips are reliable](https://github.com/microsoft/vscode/issues/351749) — updated 2026-12-03T10:13:30Z
-- [Comment is only saved as pending, doesn't show for others on GitHub](https://github.com/microsoft/vscode/issues/351230) — updated 2026-12-03T10:08:34Z
+- [Inbox mode: use a date and time picker for custom Snooze](https://github.com/microsoft/vscode/issues/352026) — updated 2026-12-04T16:57:18Z
+- [Allow renaming or moving a project folder while persisting history for Copilot chats (re-file of #313970)](https://github.com/microsoft/vscode/issues/332166) — updated 2026-12-04T16:51:19Z
+- [Windows remote (tunnel / Remote-SSH): the extension host can never reconnect; it exits or loops every 20 s](https://github.com/microsoft/vscode/issues/352022) — updated 2026-12-04T16:49:08Z
 
 ## google/googletest
 
-- [[Bug]: --gtest_flagfile fails on POSIX hosts when the flagfile has CRLF (\\r\\n) line endings](https://github.com/google/googletest/issues/5192) — updated 2026-12-03T09:07:31Z
+- [[Bug]: --gtest_flagfile fails on POSIX hosts when the flagfile has CRLF (\\r\\n) line endings](https://github.com/google/googletest/issues/5192) — updated 2026-12-03T11:18:17Z
 - [[FR]: Add support for VxWorks 7](https://github.com/google/googletest/issues/5074) — updated 2026-12-02T15:58:45Z
 - [[FR]: Please title this feature request](https://github.com/google/googletest/issues/5190) — updated 2026-12-01T23:42:47Z
 
 ## facebook/react
 
-- [[Compiler Bug]: Stale value from useSyncExternalStore in React Native release builds](https://github.com/react/react/issues/37313) — updated 2026-12-03T10:10:43Z
-- [[Compiler Bug]: Render counters unregister after the first update](https://github.com/react/react/issues/38261) — updated 2026-12-03T09:37:27Z
-- [Bug[react-dom]:](https://github.com/react/react/issues/38536) — updated 2026-12-03T09:17:40Z
+- [Proposition about onInput/onChange](https://github.com/react/react/issues/19150) — updated 2026-12-04T00:31:07Z
+- [[Compiler Bug]: mutation of a state object's nested member, reached through a shallow copy, is not detected](https://github.com/react/react/issues/37316) — updated 2026-12-03T20:09:48Z
+- [Bug: https://github.com/react/react/releases/tag/v19.3.1](https://github.com/react/react/issues/38542) — updated 2026-12-03T18:15:50Z
 
 ## openai/openai-python
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [tf.math.reduce_prod followed by a rank-increasing broadcast_to returns a value scaled by an integer factor under XLA](https://github.com/tensorflow/tensorflow/issues/126892) — updated 2026-12-03T06:25:00Z
-- [XLA fails to compile tf.squeeze over bounded dynamic dimensions produced by tf.where](https://github.com/tensorflow/tensorflow/issues/122885) — updated 2026-12-03T06:24:06Z
-- [tf.math.approx_max_k gradient crashes with TypeError on dynamic tensor shapes](https://github.com/tensorflow/tensorflow/issues/130941) — updated 2026-12-03T06:21:29Z
+- [Feature: Add Workflow for Manual Version Bumps](https://github.com/tensorflow/tensorflow/issues/130955) — updated 2026-12-04T06:49:45Z
+- [float32 tf.matmul on rank-3 tensors returns wrong, nondeterministic results on CPU (oneDNN) for batch 2-16 and contraction >= 20000](https://github.com/tensorflow/tensorflow/issues/129498) — updated 2026-12-03T22:11:32Z
+- [[Documentation] Clarify supported input dtypes for reduce_logsumexp](https://github.com/tensorflow/tensorflow/issues/130729) — updated 2026-12-03T15:56:29Z
 
 ## rust-lang/rust
 
-- [Constant gets evaluated despite unsatisfied where clauses](https://github.com/rust-lang/rust/issues/97477) — updated 2026-12-03T10:13:38Z
-- [[ICE]: "it should not be possible to encounter unnormalized aliases in borrowck" with new trait solver, when having 2 `where` bound differing only by lifetime and using their associated types](https://github.com/rust-lang/rust/issues/166942) — updated 2026-12-03T10:10:05Z
-- [opaque type needlessly inferred to be recursive](https://github.com/rust-lang/rust/issues/115017) — updated 2026-12-03T10:08:36Z
+- [Using -C prefer-dynamic on Apple lipo-able targets results in mismatched libstd load commands](https://github.com/rust-lang/rust/issues/166660) — updated 2026-12-04T16:58:24Z
+- [Wrong URL for release notes entry "[MaybeUninit<T>; N]: From<MaybeUninit<[T; N]>>" in Stabilized APIs of 1.95.0](https://github.com/rust-lang/rust/issues/167052) — updated 2026-12-04T16:57:12Z
+- [Comparing empty slices calls `memcmp/bcmp` on dangling pointers is ~60x slower on x86-64 glibc >= 2.35 with AVX-512](https://github.com/rust-lang/rust/issues/167068) — updated 2026-12-04T16:52:38Z
 
 ## nodejs/node
 
-- [[DNS] add AD Flag support for DNSSEC to allow DANE usage](https://github.com/nodejs/node/issues/57159) — updated 2026-12-03T09:15:19Z
-- [v24: node:test file process dies with SIGSEGV in v8::base::RecursiveMutex::Lock after all its tests passed (~0.6%)](https://github.com/nodejs/node/issues/67984) — updated 2026-12-03T08:46:52Z
-- [Immutable ArrayBuffer's are almost here. Are we ready?](https://github.com/nodejs/node/issues/66346) — updated 2026-12-03T07:49:54Z
+- [Android arm64 cross-build fails with current main and NDK r29](https://github.com/nodejs/node/issues/65771) — updated 2026-12-04T16:01:39Z
+- [node:internal/inspector/network_http: `TypeError: Missing dataLength` in event when response uses `setEncoding()`](https://github.com/nodejs/node/issues/66551) — updated 2026-12-04T15:49:01Z
+- [net: listening on a BoundSocket ignores signal](https://github.com/nodejs/node/issues/67855) — updated 2026-12-04T13:58:23Z
 
 ## golang/go
 
-- [encoding/asn1, crypto/x509: decoded UTCTime depends on the local time zone](https://github.com/golang/go/issues/83625) — updated 2026-12-03T09:48:32Z
-- [net: support the resolv.conf no-aaaa option in the Go resolver](https://github.com/golang/go/issues/83624) — updated 2026-12-03T09:47:50Z
-- [x/sys/windows: QueryInformationJobObject and SetInformationJobObject lack //go:uintptrescapes](https://github.com/golang/go/issues/83623) — updated 2026-12-03T09:41:28Z
+- [os: Process.Signal racing Process.Release can call kill(-1, sig) in PID mode](https://github.com/golang/go/issues/83341) — updated 2026-12-04T16:59:47Z
+- [cmd/link: findfunctab costs 320 bytes per function on wasm](https://github.com/golang/go/issues/83693) — updated 2026-12-04T16:55:31Z
+- [security: fix CVE-2026-97048](https://github.com/golang/go/issues/83243) — updated 2026-12-04T16:51:15Z
 
 ## llvm/llvm-project
 
-- [LLDB flang and mlir not included in `clang+llvm` Windows builds since 22.1.0-rc1](https://github.com/llvm/llvm-project/issues/242475) — updated 2026-12-03T10:01:04Z
-- [[clang][powerpc64le] vec_genpcvm intrinsic produces wrong code](https://github.com/llvm/llvm-project/issues/248379) — updated 2026-12-03T09:56:22Z
-- [[mlir][tosa] tosa-to-linalg missed lowering with EXT-DYNAMIC enabled](https://github.com/llvm/llvm-project/issues/157378) — updated 2026-12-03T09:38:39Z
+- [Create a #floating-point-wg Discord channel](https://github.com/llvm/llvm-project/issues/248981) — updated 2026-12-04T16:57:49Z
+- [[libc][math][lean4] Verified libc math](https://github.com/llvm/llvm-project/issues/248133) — updated 2026-12-04T16:51:11Z
+- [[fuzzer-found] [mlir][linalg] batch_reduce_matmul silently miscompiles cast_unsigned by sign-extending operands](https://github.com/llvm/llvm-project/issues/248974) — updated 2026-12-04T16:45:51Z
 
 ## mozilla/gecko-dev
 
