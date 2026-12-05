@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-04
+# Open-source issue digest — 2026-12-05
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,39 +10,39 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [Confusing dependency behavior when a oneshot unit finished too quickly](https://github.com/systemd/systemd/issues/45277) — updated 2026-12-04T16:55:45Z
-- [resolved does not work on Cross Country WiFi because of EDNS](https://github.com/systemd/systemd/issues/45276) — updated 2026-12-04T16:34:42Z
-- [Selectively passing environment variables to user services](https://github.com/systemd/systemd/issues/45220) — updated 2026-12-04T13:28:11Z
+- [varlinkctl monitor fails on systems with dbus-daemon](https://github.com/systemd/systemd/issues/45293) — updated 2026-12-05T16:12:15Z
+- [man page for SocketBindAllow=/SocketBindDeny= (in systemd.resource-control) is incorrect](https://github.com/systemd/systemd/issues/45285) — updated 2026-12-05T16:10:40Z
+- [journald: lots of disk writes with Arch Linux default kernel settings (THP always)](https://github.com/systemd/systemd/issues/45288) — updated 2026-12-05T12:03:17Z
 
 ## containerd/containerd
 
+- [Containerd fails to stop containers](https://github.com/containerd/containerd/issues/6080) — updated 2026-12-05T00:11:25Z
+- [zstd-encrypted layers (tar+zstd+encrypted) cannot be unpacked: no default stream processor, and imgcrypt sends it no decrypt payload](https://github.com/containerd/containerd/issues/14716) — updated 2026-12-04T18:37:17Z
 - [Implement `aggregated` snapshotter to allow automatically switching snapshotters depending on image types and annotations](https://github.com/containerd/containerd/issues/14714) — updated 2026-12-04T15:40:26Z
-- [erofs (snapshotter & differ): support running in user namespaces](https://github.com/containerd/containerd/issues/14712) — updated 2026-12-04T12:56:34Z
-- [`RELEASES.md`: patched releases should be auto-updated via GHA workflow](https://github.com/containerd/containerd/issues/14700) — updated 2026-12-04T09:32:25Z
 
 ## omacom/omarchy
 
-- [Lock screen (lockscreen app / quickshell) crashes with SIGSEGV when plugging in an external USB-C monitor while locked, leaving session unrecoverable without reboot](https://github.com/omacom/omarchy/issues/21672) — updated 2026-12-04T16:56:56Z
-- [SUPER+O (window-pop) opens window larger than screen at non-1x scale](https://github.com/omacom/omarchy/issues/9699) — updated 2026-12-04T16:53:11Z
-- [Quickshell SIGSEGV in QIcon::pixmap → QPlatformPixmap::fromFile on QQuickPixmapReader thread when tray items register at login](https://github.com/omacom/omarchy/issues/16176) — updated 2026-12-04T16:50:56Z
+- [Intel Arc 140T GPU incorrectly detected on Lenovo Yoga 7i Pro (Core Ultra 7 255H)](https://github.com/omacom/omarchy/issues/21872) — updated 2026-12-05T17:09:15Z
+- [omarchy-update should retry the system package step when a download stalls (recurrence after #11793)](https://github.com/omacom/omarchy/issues/18780) — updated 2026-12-05T17:07:44Z
+- [Interrupted omarchy update leaves a stale pacman lock, and the next run only says the database could not be locked](https://github.com/omacom/omarchy/issues/21865) — updated 2026-12-05T17:07:32Z
 
 ## microsoft/vscode
 
-- [Inbox mode: use a date and time picker for custom Snooze](https://github.com/microsoft/vscode/issues/352026) — updated 2026-12-04T16:57:18Z
-- [Allow renaming or moving a project folder while persisting history for Copilot chats (re-file of #313970)](https://github.com/microsoft/vscode/issues/332166) — updated 2026-12-04T16:51:19Z
-- [Windows remote (tunnel / Remote-SSH): the extension host can never reconnect; it exits or loops every 20 s](https://github.com/microsoft/vscode/issues/352022) — updated 2026-12-04T16:49:08Z
+- [Copilot Agent Host blocks all third-party MCP servers despite account policy mcp: true](https://github.com/microsoft/vscode/issues/352031) — updated 2026-12-05T17:08:32Z
+- [Codex agent in chat panel doesn't have `read` tool](https://github.com/microsoft/vscode/issues/352167) — updated 2026-12-05T17:07:27Z
+- [Customizations can't install plugins for the Copilot harness in remote windows: "The selected agent does not support SDK plugin installation"](https://github.com/microsoft/vscode/issues/342690) — updated 2026-12-05T16:53:57Z
 
 ## google/googletest
 
+- [[Bug]: JSON output does not escape RecordProperty keys](https://github.com/google/googletest/issues/5124) — updated 2026-12-05T12:01:52Z
 - [[Bug]: --gtest_flagfile fails on POSIX hosts when the flagfile has CRLF (\\r\\n) line endings](https://github.com/google/googletest/issues/5192) — updated 2026-12-03T11:18:17Z
 - [[FR]: Add support for VxWorks 7](https://github.com/google/googletest/issues/5074) — updated 2026-12-02T15:58:45Z
-- [[FR]: Please title this feature request](https://github.com/google/googletest/issues/5190) — updated 2026-12-01T23:42:47Z
 
 ## facebook/react
 
-- [Proposition about onInput/onChange](https://github.com/react/react/issues/19150) — updated 2026-12-04T00:31:07Z
-- [[Compiler Bug]: mutation of a state object's nested member, reached through a shallow copy, is not detected](https://github.com/react/react/issues/37316) — updated 2026-12-03T20:09:48Z
-- [Bug: https://github.com/react/react/releases/tag/v19.3.1](https://github.com/react/react/issues/38542) — updated 2026-12-03T18:15:50Z
+- [Bug:](https://github.com/react/react/issues/38626) — updated 2026-12-05T14:22:25Z
+- [Bug:](https://github.com/react/react/issues/38625) — updated 2026-12-05T14:22:15Z
+- [Bug:](https://github.com/react/react/issues/38624) — updated 2026-12-05T14:22:13Z
 
 ## openai/openai-python
 
@@ -52,9 +52,9 @@ _No qualifying open issues._
 
 ## nasa/openmct
 
+- [Plot legend should show latest available value if no plot point is selected](https://github.com/nasa/openmct/issues/8477) — updated 2026-12-05T00:50:25Z
 - [Time Conductor should allow a fixed start time in realtime mode](https://github.com/nasa/openmct/issues/8471) — updated 2026-11-28T20:55:44Z
 - [Enhance plots when "small"](https://github.com/nasa/openmct/issues/8454) — updated 2026-11-28T14:21:26Z
-- [Question about the fail-fast setting in your workflow](https://github.com/nasa/openmct/issues/8475) — updated 2026-11-26T09:16:45Z
 
 ## apache/kafka
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [Feature: Add Workflow for Manual Version Bumps](https://github.com/tensorflow/tensorflow/issues/130955) — updated 2026-12-04T06:49:45Z
-- [float32 tf.matmul on rank-3 tensors returns wrong, nondeterministic results on CPU (oneDNN) for batch 2-16 and contraction >= 20000](https://github.com/tensorflow/tensorflow/issues/129498) — updated 2026-12-03T22:11:32Z
-- [[Documentation] Clarify supported input dtypes for reduce_logsumexp](https://github.com/tensorflow/tensorflow/issues/130729) — updated 2026-12-03T15:56:29Z
+- [`tf.reshape` of a `tf.boolean_mask` result fails with `jit_compile=True`: `Input to reshape is a tensor with 12 values, but the requested shape has 10`](https://github.com/tensorflow/tensorflow/issues/128453) — updated 2026-12-05T07:25:28Z
+- [[Documentation] Clarify mutual broadcasting in assert_less and assert_less_equal](https://github.com/tensorflow/tensorflow/issues/131036) — updated 2026-12-05T05:48:11Z
+- [[Documentation] Use distinct symbols for tensor rank and diagonal offset in tf.linalg.set_diag](https://github.com/tensorflow/tensorflow/issues/131035) — updated 2026-12-05T05:46:45Z
 
 ## rust-lang/rust
 
-- [Using -C prefer-dynamic on Apple lipo-able targets results in mismatched libstd load commands](https://github.com/rust-lang/rust/issues/166660) — updated 2026-12-04T16:58:24Z
-- [Wrong URL for release notes entry "[MaybeUninit<T>; N]: From<MaybeUninit<[T; N]>>" in Stabilized APIs of 1.95.0](https://github.com/rust-lang/rust/issues/167052) — updated 2026-12-04T16:57:12Z
-- [Comparing empty slices calls `memcmp/bcmp` on dangling pointers is ~60x slower on x86-64 glibc >= 2.35 with AVX-512](https://github.com/rust-lang/rust/issues/167068) — updated 2026-12-04T16:52:38Z
+- [Comparing empty slices calls `memcmp/bcmp` on dangling pointers is ~60x slower on x86-64 glibc >= 2.35 with AVX-512](https://github.com/rust-lang/rust/issues/167068) — updated 2026-12-05T15:57:11Z
+- [Dependency Dashboard](https://github.com/rust-lang/rust/issues/134129) — updated 2026-12-05T13:40:38Z
+- [Add an `internal` flag to distinguish `internal` and `experimental` library features](https://github.com/rust-lang/rust/issues/167102) — updated 2026-12-05T13:35:52Z
 
 ## nodejs/node
 
-- [Android arm64 cross-build fails with current main and NDK r29](https://github.com/nodejs/node/issues/65771) — updated 2026-12-04T16:01:39Z
-- [node:internal/inspector/network_http: `TypeError: Missing dataLength` in event when response uses `setEncoding()`](https://github.com/nodejs/node/issues/66551) — updated 2026-12-04T15:49:01Z
-- [net: listening on a BoundSocket ignores signal](https://github.com/nodejs/node/issues/67855) — updated 2026-12-04T13:58:23Z
+- [Nominating Yuya Inoue (@inoway46) as a collaborator](https://github.com/nodejs/node/issues/67879) — updated 2026-12-05T16:16:14Z
+- [Nominating Marten Richter (@martenrichter) as a collaborator](https://github.com/nodejs/node/issues/67522) — updated 2026-12-05T15:59:30Z
+- [Nominating Mert Can Altin (@mertcanaltin) as a collaborator](https://github.com/nodejs/node/issues/67521) — updated 2026-12-05T15:58:10Z
 
 ## golang/go
 
-- [os: Process.Signal racing Process.Release can call kill(-1, sig) in PID mode](https://github.com/golang/go/issues/83341) — updated 2026-12-04T16:59:47Z
-- [cmd/link: findfunctab costs 320 bytes per function on wasm](https://github.com/golang/go/issues/83693) — updated 2026-12-04T16:55:31Z
-- [security: fix CVE-2026-97048](https://github.com/golang/go/issues/83243) — updated 2026-12-04T16:51:15Z
+- [image/gif: encoder keeps writing after a write error and can return nil](https://github.com/golang/go/issues/83730) — updated 2026-12-05T16:33:56Z
+- [crypto/x509: ParsePKCS8PrivateKey cannot parse ML-DSA keys created by OpenSSL](https://github.com/golang/go/issues/83732) — updated 2026-12-05T16:05:03Z
+- [internal/coverage/encodemeta: stale MD5 doc comment on HashFuncDesc](https://github.com/golang/go/issues/83728) — updated 2026-12-05T15:49:37Z
 
 ## llvm/llvm-project
 
-- [Create a #floating-point-wg Discord channel](https://github.com/llvm/llvm-project/issues/248981) — updated 2026-12-04T16:57:49Z
-- [[libc][math][lean4] Verified libc math](https://github.com/llvm/llvm-project/issues/248133) — updated 2026-12-04T16:51:11Z
-- [[fuzzer-found] [mlir][linalg] batch_reduce_matmul silently miscompiles cast_unsigned by sign-extending operands](https://github.com/llvm/llvm-project/issues/248974) — updated 2026-12-04T16:45:51Z
+- [Request Commit Access For sriharinmn](https://github.com/llvm/llvm-project/issues/249254) — updated 2026-12-05T16:57:42Z
+- [[RISCV][GlobalISel] Support more scalable vector (RVV) operations](https://github.com/llvm/llvm-project/issues/246831) — updated 2026-12-05T16:08:32Z
+- [[clang][Driver] NetBSD: -flto fails at link time ("unable to pass LLVM bit-code files to linker")](https://github.com/llvm/llvm-project/issues/249246) — updated 2026-12-05T16:01:35Z
 
 ## mozilla/gecko-dev
 
