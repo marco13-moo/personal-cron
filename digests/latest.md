@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-07
+# Open-source issue digest — 2026-12-08
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,27 +10,27 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [nspawn: `machinectl shell` causes `/dev/pts/*` to be owned by root, which apparently breaks gpg password prompt](https://github.com/systemd/systemd/issues/45308) — updated 2026-12-07T20:39:15Z
-- [`TCPRetransmissionTimeoutSec=` has no effect because `networkd` doesn't set it as locked](https://github.com/systemd/systemd/issues/45297) — updated 2026-12-07T19:33:28Z
-- [Suspend-then-hibernate sometimes doesn't start hibernation](https://github.com/systemd/systemd/issues/38193) — updated 2026-12-07T19:32:48Z
+- [Allow explicit all weekdays in Calendar Event](https://github.com/systemd/systemd/issues/45328) — updated 2026-12-08T18:28:07Z
+- [systemd-tpm2-setup-early.service and systemd-tpm2-setup.service fail after upgrading to v259](https://github.com/systemd/systemd/issues/40159) — updated 2026-12-08T16:20:54Z
+- [logind: VT switch back to X hangs indefinitely since v258 (startx, no display manager)](https://github.com/systemd/systemd/issues/43352) — updated 2026-12-08T16:18:20Z
 
 ## containerd/containerd
 
+- [[SIG-Node]: KEP-5855 - bindMountOptions (noexec, nosuid, nodev) support for CRI mounts](https://github.com/containerd/containerd/issues/14310) — updated 2026-12-08T18:03:16Z
+- [Proposal: promote linux/loong64 to Tier 2 (release artifacts) by moving the release base image to Ubuntu 26.04 LTS](https://github.com/containerd/containerd/issues/14728) — updated 2026-12-08T01:25:04Z
 - [Implement `aggregated` snapshotter to allow automatically switching snapshotters depending on image types and annotations](https://github.com/containerd/containerd/issues/14714) — updated 2026-12-07T04:27:21Z
-- [erofs (snapshotter & differ): support running in user namespaces](https://github.com/containerd/containerd/issues/14712) — updated 2026-12-07T04:06:32Z
-- [Proposal: promote linux/loong64 to Tier 2 (release artifacts) by moving the release base image to Ubuntu 26.04 LTS](https://github.com/containerd/containerd/issues/14728) — updated 2026-12-07T03:26:53Z
 
 ## omacom/omarchy
 
-- [omarchy-boot-switch: HP Envy x360 (Insyde F.14) ignores OS-written BootOrder across reboots after #22162](https://github.com/omacom/omarchy/issues/22317) — updated 2026-12-07T21:50:51Z
-- [4.6: Chromium, Chrome and Electron GPU process crashes (SIGILL) on native Wayland with older AMD GPUs (GFX6-8, e.g. Polaris) since Mesa 26.3](https://github.com/omacom/omarchy/issues/21702) — updated 2026-12-07T21:50:41Z
-- [occasional failure to shutdown for 21MW (ThinkBook 16 G7 ARP) after 4.6 update](https://github.com/omacom/omarchy/issues/22337) — updated 2026-12-07T21:47:43Z
+- [Beelink SER8 / Radeon 780M: system-wide soft lockup after amdgpu/TTM warnings](https://github.com/omacom/omarchy/issues/15452) — updated 2026-12-08T20:25:53Z
+- [amdgpu GTT leak: ~9 GiB pinned with no owning GEM BO on linux-omarchy 7.2.8-9 (Renoir iGPU); clean on mainline 7.2.11](https://github.com/omacom/omarchy/issues/17185) — updated 2026-12-08T20:25:10Z
+- [ASUS Zenbook 14 UX3480QA: suspend loops and eventually hangs since 7.3.6-16 (dp_hs_phy_2 on a400000.usb wakes it; muting it hard-resets the SoC)](https://github.com/omacom/omarchy/issues/21444) — updated 2026-12-08T20:17:40Z
 
 ## microsoft/vscode
 
-- [New Workspace... doesn't warn when a workspace with the same folders already exists](https://github.com/microsoft/vscode/issues/352480) — updated 2026-12-07T21:53:06Z
-- [Sandbox Repair opens a new terminal on each run instead of reusing its existing one](https://github.com/microsoft/vscode/issues/352479) — updated 2026-12-07T21:51:11Z
-- [Sandbox Repair lists every missing dependency (iproute2, iptables), not just the removed package](https://github.com/microsoft/vscode/issues/352478) — updated 2026-12-07T21:51:08Z
+- [Agents: reloading the window reconnects an SSH environment I explicitly disconnected](https://github.com/microsoft/vscode/issues/352432) — updated 2026-12-08T20:24:12Z
+- [Agents window: SSH remote agent host hangs in host key verification right after VS Code startup, then crashes the shared process SSH client](https://github.com/microsoft/vscode/issues/350582) — updated 2026-12-08T20:23:25Z
+- [Don't show again for this repository - apply to all worktrees](https://github.com/microsoft/vscode/issues/352645) — updated 2026-12-08T20:20:13Z
 
 ## google/googletest
 
@@ -40,13 +40,13 @@ _No qualifying open issues._
 
 ## facebook/react
 
-- [gh-158901: Rate limit PyMutex handoffs with a per-lock timer](https://github.com/react/react/issues/38665) — updated 2026-12-07T21:10:48Z
-- [Support "bpo-" in Misc/NEWS](https://github.com/react/react/issues/38664) — updated 2026-12-07T21:10:26Z
-- [fix(pbz): timezone-naive refresh timestamps silently assumed UTC (A-freshness-1)](https://github.com/react/react/issues/38663) — updated 2026-12-07T20:08:31Z
+- [[React 19] Suspense throttling behavior (`FALLBACK_THROTTLE_MS`) kicks in too often](https://github.com/react/react/issues/31819) — updated 2026-12-08T20:13:26Z
+- [`FALLBACK_THROTTLE_MS` slows tests down significantly - could it be configurable?](https://github.com/react/react/issues/30408) — updated 2026-12-08T20:13:26Z
+- [Bug:](https://github.com/react/react/issues/38687) — updated 2026-12-08T20:08:19Z
 
 ## openai/openai-python
 
-- [`responses.connect()`: a failed WebSocket open raises raw `websockets` / OS errors, not `APIConnectionError` / `APIStatusError`](https://github.com/openai/openai-python/issues/4384) — updated 2026-12-07T20:12:50Z
+- [`responses.connect()`: a failed WebSocket open raises raw `websockets` / OS errors, not `APIConnectionError` / `APIStatusError`](https://github.com/openai/openai-python/issues/4384) — updated 2026-12-08T11:57:38Z
 - [`BaseClient._prepare_url()` corrupts relative endpoint URLs when `base_url` contains query parameters](https://github.com/openai/openai-python/issues/4311) — updated 2026-12-06T05:21:22Z
 - [`parse(to=...)` raises AttributeError on endpoints with a post-parser (embeddings, chat.completions.parse)](https://github.com/openai/openai-python/issues/4338) — updated 2026-12-03T08:33:35Z
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [tf.experimental.numpy.squeeze with axis=() squeezes all size-1 dimensions instead of none, unlike NumPy](https://github.com/tensorflow/tensorflow/issues/131090) — updated 2026-12-07T20:27:24Z
-- [XLA Compilation Fails Due to Data Type Mismatch in tf.pow Operation with Mixed Integer and Float Arguments](https://github.com/tensorflow/tensorflow/issues/111669) — updated 2026-12-07T18:03:12Z
-- [Crash in `ResourceSparseApplyProximalAdagrad`](https://github.com/tensorflow/tensorflow/issues/94117) — updated 2026-12-07T16:23:00Z
+- [[Documentation] Correct the default batch and channel strides in tf.nn.conv2d_transpose](https://github.com/tensorflow/tensorflow/issues/131030) — updated 2026-12-08T16:10:01Z
+- [[Documentation] Correct the degree and coefficient indices in the tf.math.polyval formula](https://github.com/tensorflow/tensorflow/issues/131027) — updated 2026-12-08T16:09:32Z
+- [tf.experimental.numpy.squeeze with axis=() squeezes all size-1 dimensions instead of none, unlike NumPy](https://github.com/tensorflow/tensorflow/issues/131090) — updated 2026-12-08T16:05:01Z
 
 ## rust-lang/rust
 
-- [[Inquiry] Inconsistent binary size with 'cargo +stable build' vs 'cargo +1.50-x86_64-pc-windows-msvc' ?](https://github.com/rust-lang/rust/issues/82188) — updated 2026-12-07T21:01:54Z
-- [`long-type-<N>.txt` file name differs on every run, so diagnostics are not reproducible](https://github.com/rust-lang/rust/issues/167197) — updated 2026-12-07T20:34:29Z
-- [`r#` stripped from raw idents in lint and `type annotations needed` error](https://github.com/rust-lang/rust/issues/69052) — updated 2026-12-07T20:10:32Z
+- [`long-type-<N>.txt` file name differs on every run, so diagnostics are not reproducible](https://github.com/rust-lang/rust/issues/167197) — updated 2026-12-08T20:11:52Z
+- [Miscompilation/unsoundness: lowering wrapped const raw pointers to LLVM inbounds GEP drops safe bounds checks](https://github.com/rust-lang/rust/issues/167049) — updated 2026-12-08T20:02:24Z
+- [Unsoundness: unbounded Flatten::size_hint on &[T; 0] breaks TrustedLen in safe Rust](https://github.com/rust-lang/rust/issues/167048) — updated 2026-12-08T19:52:20Z
 
 ## nodejs/node
 
-- [sqlite: excess bound parameters produce an opaque "column index out of range" error](https://github.com/nodejs/node/issues/65163) — updated 2026-12-07T15:14:03Z
-- [Deprecations listed in `First commit message adheres to guidelines` logs](https://github.com/nodejs/node/issues/68019) — updated 2026-12-07T14:25:27Z
-- [Nominating Marten Richter (@martenrichter) as a collaborator](https://github.com/nodejs/node/issues/67522) — updated 2026-12-07T10:41:26Z
+- [`Fatal process out of memory: Zone` in TurboFan compiling tree-sitter-powershell.wasm on ppc64 with v24.x and v25.x (fixed in v26)](https://github.com/nodejs/node/issues/68104) — updated 2026-12-08T18:39:13Z
+- [`styleText()` doesn't work within a worker thread](https://github.com/nodejs/node/issues/65766) — updated 2026-12-08T17:48:20Z
+- [test_runner: root after() runs before an async before() finishes when --test-name-pattern matches no test](https://github.com/nodejs/node/issues/68092) — updated 2026-12-08T16:08:39Z
 
 ## golang/go
 
-- [x/net/http/httpproxy: misleading error for http requests when proxy URL is misconfigured ](https://github.com/golang/go/issues/64206) — updated 2026-12-07T21:33:04Z
-- [cmd/go: with GOENV=off, go test -cover starts go tool covdata with GOENV="", so it reads the user's go env file](https://github.com/golang/go/issues/83779) — updated 2026-12-07T21:30:30Z
-- [x/tools/gopls: add CodeLens for implementation counts on interfaces](https://github.com/golang/go/issues/80595) — updated 2026-12-07T21:26:45Z
+- [proposal: spec: compile-time type and field descriptors via reflect.Descriptor](https://github.com/golang/go/issues/83801) — updated 2026-12-08T20:25:38Z
+- [runtime: nonlinear CPU cost under allocation pressure with GOMEMLIMIT=off](https://github.com/golang/go/issues/83854) — updated 2026-12-08T20:20:05Z
+- [lib/time: update tzdata before release](https://github.com/golang/go/issues/22487) — updated 2026-12-08T20:07:20Z
 
 ## llvm/llvm-project
 
-- [[SLPVectorizer] Crash in BoUpSLP::getSpillCost()](https://github.com/llvm/llvm-project/issues/249898) — updated 2026-12-07T21:41:02Z
-- [Dependency Dashboard](https://github.com/llvm/llvm-project/issues/160328) — updated 2026-12-07T21:36:24Z
-- [[HLSL] Support matrix and vector "shorthand" forms](https://github.com/llvm/llvm-project/issues/249936) — updated 2026-12-07T21:34:47Z
+- [[libc++] `numeric_limits<unsigned _BitInt(1)>` is ill-formed](https://github.com/llvm/llvm-project/issues/250336) — updated 2026-12-08T20:24:35Z
+- [[libc++] std::rotl and std::rotr use signed modulo and two branches](https://github.com/llvm/llvm-project/issues/250338) — updated 2026-12-08T20:23:51Z
+- [[HLSL] Diagnose incorrect stages for QuadAll](https://github.com/llvm/llvm-project/issues/243266) — updated 2026-12-08T20:18:16Z
 
 ## mozilla/gecko-dev
 
