@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-09
+# Open-source issue digest — 2026-12-11
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,43 +10,43 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [resolved does not work on Cross Country WiFi because of EDNS](https://github.com/systemd/systemd/issues/45276) — updated 2026-12-09T22:37:11Z
-- [Inconsistent documentation of *.transfer files](https://github.com/systemd/systemd/issues/45323) — updated 2026-12-09T22:11:25Z
-- [networkd/networkctl: way to get DNS servers in initrd without systemd-resolved](https://github.com/systemd/systemd/issues/45343) — updated 2026-12-09T20:00:37Z
+- [Easily Reduce maintenance burden. Un-vendor data in hwdb?](https://github.com/systemd/systemd/issues/44626) — updated 2026-12-11T00:34:52Z
+- [journalctl: --rotate is dropped when it comes before two or more --vacuum-* options](https://github.com/systemd/systemd/issues/45366) — updated 2026-12-10T20:36:47Z
+- [Please add the ability to enable the "ingress" flag in systemd.network "CAKE" sections.](https://github.com/systemd/systemd/issues/45364) — updated 2026-12-10T17:27:05Z
 
 ## containerd/containerd
 
-- [Consider polling for memory events instead of inotify](https://github.com/containerd/containerd/issues/14740) — updated 2026-12-09T18:12:57Z
-- [Proposal: promote linux/loong64 to Tier 2 (release artifacts) by moving the release base image to Ubuntu 26.04 LTS](https://github.com/containerd/containerd/issues/14728) — updated 2026-12-09T01:48:27Z
-- [[SIG-Node]: KEP-5855 - bindMountOptions (noexec, nosuid, nodev) support for CRI mounts](https://github.com/containerd/containerd/issues/14310) — updated 2026-12-08T18:03:16Z
+- [Performance Degradation Observed on Containerd After Migrating from 1.7.17 to 2.x](https://github.com/containerd/containerd/issues/11726) — updated 2026-12-11T00:13:58Z
+- [CRI: the transfer service reads the default `config_path` list as one directory, so no `hosts.toml` applies](https://github.com/containerd/containerd/issues/14747) — updated 2026-12-10T20:24:31Z
+- [containerd keeps an ingest whose digest mismatched at Commit, so the next pull of the blob fails without a request](https://github.com/containerd/containerd/issues/14746) — updated 2026-12-10T16:17:04Z
 
 ## omacom/omarchy
 
-- [ASUS Zenbook A14 UX3407QA: fans locked at ~5,600 RPM at idle because EC 0x5b SoC temp (0xc600) stays at 75 °C failsafe without OS thermal reporting](https://github.com/omacom/omarchy/issues/22665) — updated 2026-12-09T23:18:05Z
-- [4.6: widget components are deleted with the bar that used them, so a bar switched to at runtime has no widgets](https://github.com/omacom/omarchy/issues/22666) — updated 2026-12-09T23:15:31Z
-- [FLUX.2 Klein 4B unusable on 12 GB NVIDIA cards: start-time headroom gate needs 12 GiB *free* VRAM on a 12 GiB card](https://github.com/omacom/omarchy/issues/22459) — updated 2026-12-09T23:14:15Z
+- [BCM43602 (MacBookPro11,4): timezone-derived WIRELESS_REGDOM="UA" removes 802.11ac (VHT) at brcmfmac load](https://github.com/omacom/omarchy/issues/14828) — updated 2026-12-11T01:24:59Z
+- [HP OmniBook X 14 (Snapdragon X2 / Glymur): multi-CPU hard lockups (rcu_preempt stalls) and qcom-battmgr/ath12k timeouts since linux-omarchy 7.3.6-47 / dtbs 7.3-141](https://github.com/omacom/omarchy/issues/22646) — updated 2026-12-11T01:23:55Z
+- [Boot splash's last frame stays frozen on the internal panel when it starts disabled; the external display reaches the desktop normally](https://github.com/omacom/omarchy/issues/22821) — updated 2026-12-11T00:55:24Z
 
 ## microsoft/vscode
 
-- ["All configured authentication methods failed" via SSH on Agents](https://github.com/microsoft/vscode/issues/352843) — updated 2026-12-09T23:17:04Z
-- [Troubleshooting buttons don't actually fix the underlying issue](https://github.com/microsoft/vscode/issues/352845) — updated 2026-12-09T23:15:04Z
-- [Codex: remember Full Access permission preference across New Chat](https://github.com/microsoft/vscode/issues/343452) — updated 2026-12-09T23:06:39Z
+- [Test: Keep the agent host running for scheduled Automations](https://github.com/microsoft/vscode/issues/353060) — updated 2026-12-11T01:29:51Z
+- [Test: Nested status UX in sessions list](https://github.com/microsoft/vscode/issues/352613) — updated 2026-12-11T01:15:59Z
+- [Agents window prompts for read access to selected multi-root workspace folders](https://github.com/microsoft/vscode/issues/353006) — updated 2026-12-11T00:53:16Z
 
 ## google/googletest
 
+- [Avoid unbraced switch labels in GoogleTest assertion expansions](https://github.com/google/googletest/issues/5200) — updated 2026-12-10T07:35:23Z
 - [[FR]: Surface `delete_environment_on_teardown` via flag](https://github.com/google/googletest/issues/4794) — updated 2026-12-08T22:21:47Z
-- [Avoid unbraced switch labels in GoogleTest assertion expansions](https://github.com/google/googletest/issues/5200) — updated 2026-12-06T10:26:23Z
 - [[Bug]: EXPECT_THAT matchers Throws and ThrowsMessage are missing from the documentation](https://github.com/google/googletest/issues/4416) — updated 2026-12-06T03:06:46Z
 
 ## facebook/react
 
-- [Perf: propagateParentContextChanges re-walks the same ancestors for every bailout](https://github.com/react/react/issues/38696) — updated 2026-12-09T18:14:21Z
-- [[React 19] Suspense throttling behavior (`FALLBACK_THROTTLE_MS`) kicks in too often](https://github.com/react/react/issues/31819) — updated 2026-12-09T16:18:25Z
-- [`FALLBACK_THROTTLE_MS` slows tests down significantly - could it be configurable?](https://github.com/react/react/issues/30408) — updated 2026-12-09T16:18:25Z
+- [Bug: Flight Node clients leave models pending when a readable closes without end or error](https://github.com/react/react/issues/37596) — updated 2026-12-10T19:07:46Z
+- [Bug: Mutating Fragment listener options breaks removal, once and abort cleanup](https://github.com/react/react/issues/37598) — updated 2026-12-10T19:07:44Z
+- [Bug: Fragment dispatchEvent invokes listeners removed or aborted earlier in the same dispatch](https://github.com/react/react/issues/37600) — updated 2026-12-10T19:07:42Z
 
 ## openai/openai-python
 
-- [Requests fail with "partially initialized module 'httpx'" if another thread is importing httpx at the same time](https://github.com/openai/openai-python/issues/4395) — updated 2026-12-09T22:02:07Z
+- [Requests fail with "partially initialized module 'httpx'" if another thread is importing httpx at the same time](https://github.com/openai/openai-python/issues/4395) — updated 2026-12-10T06:02:57Z
 - [Bug: SSE decoder discards the first data field when the stream starts with a UTF-8 BOM](https://github.com/openai/openai-python/issues/4394) — updated 2026-12-09T13:13:53Z
 - [Potential bug: cursor-bearing empty pages stop automatic pagination before next cursor is followed](https://github.com/openai/openai-python/issues/4393) — updated 2026-12-09T13:13:28Z
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [CPU XLA silently drops NaN in `reduce_max` / `reduce_min` / `maximum` / `minimum`](https://github.com/tensorflow/tensorflow/issues/116992) — updated 2026-12-09T15:46:32Z
-- [tf.GradientTape.jacobian raises ValueError for tf.einsum with a repeated input label](https://github.com/tensorflow/tensorflow/issues/131172) — updated 2026-12-09T15:17:43Z
-- [`tf.linalg.svd` under `jit_compile=True` (XLA) returns **wrong singular values and a wrong reconstruction** for a small-scale but **well-conditioned** float32 matrix; standard eager SVD is correct](https://github.com/tensorflow/tensorflow/issues/127974) — updated 2026-12-09T15:13:18Z
+- [tf.GradientTape.jacobian raises ValueError for tf.einsum with a repeated input label](https://github.com/tensorflow/tensorflow/issues/131172) — updated 2026-12-10T07:53:34Z
+- [TFLiteConverter](https://github.com/tensorflow/tensorflow/issues/131186) — updated 2026-12-10T06:04:40Z
+- [Segmentation fault when using tf.raw_ops.AsString with large widthvalue](https://github.com/tensorflow/tensorflow/issues/105292) — updated 2026-12-10T01:41:37Z
 
 ## rust-lang/rust
 
-- [Tracking issue for release notes of #166351: Error when `#[export_name]` is used on invalid targets](https://github.com/rust-lang/rust/issues/167362) — updated 2026-12-09T23:20:48Z
-- [Tracking Issue for TCP keepalive options (idle time, interval, retries)](https://github.com/rust-lang/rust/issues/167283) — updated 2026-12-09T23:02:13Z
-- [Tracking issue for unsupported_calling_conventions (cdecl, stdcall, fastcall)](https://github.com/rust-lang/rust/issues/137018) — updated 2026-12-09T22:38:57Z
+- [Dependency Dashboard](https://github.com/rust-lang/rust/issues/134129) — updated 2026-12-11T01:33:08Z
+- [`AtomicBool::compare_exchange(_weak)` performs an atomic RMW write on failure under `EMULATE_ATOMIC_BOOL` (riscv/loongarch), causing a data race with concurrent non-atomic reads](https://github.com/rust-lang/rust/issues/166918) — updated 2026-12-11T01:22:44Z
+- [Regression: the doc attribute cannot be used on macro calls](https://github.com/rust-lang/rust/issues/167420) — updated 2026-12-11T00:53:49Z
 
 ## nodejs/node
 
-- [socket.destroySoon causes two EventEmitter memory leaks when repetitively using it on a socket that is trying to connect](https://github.com/nodejs/node/issues/60456) — updated 2026-12-09T21:55:39Z
-- [`tls.getCACertificates("default")` always returns an empty list when using `--use-openssl-ca`](https://github.com/nodejs/node/issues/64258) — updated 2026-12-09T19:14:53Z
-- [http: requests on reused keep-alive sockets fail with 'socket hang up' on v24.24.0](https://github.com/nodejs/node/issues/68134) — updated 2026-12-09T18:40:09Z
+- [Debugger.setInstrumentationBreakpoint is broken](https://github.com/nodejs/node/issues/31138) — updated 2026-12-11T01:17:41Z
+- [--watch-path restarts on unrelated directory touch when --env-file is set](https://github.com/nodejs/node/issues/61906) — updated 2026-12-11T01:17:27Z
+- [Proposal: new `vm` module primitives & loader API for ESM customization](https://github.com/nodejs/node/issues/62720) — updated 2026-12-11T01:17:23Z
 
 ## golang/go
 
-- [archive/zip: quadratic time and memory growth in Reader.initFileList on deep paths](https://github.com/golang/go/issues/83921) — updated 2026-12-09T22:51:35Z
-- [x/crypto/ocsp: ParseResponseForCert matches on serial number alone and Response drops the CertID issuer hashes](https://github.com/golang/go/issues/81396) — updated 2026-12-09T22:51:32Z
-- [doc: write release notes for Go 1.28](https://github.com/golang/go/issues/80959) — updated 2026-12-09T22:44:12Z
+- [proposal: container/deque: new package](https://github.com/golang/go/issues/83966) — updated 2026-12-11T01:33:00Z
+- [x/sys/unix: ParseOneSocketControlMessage panics on an empty control buffer; ParseOrigDstAddr reads past a short cmsg](https://github.com/golang/go/issues/83959) — updated 2026-12-11T01:27:21Z
+- [x/net/html: inHeadNoscriptIM misplaces leading whitespace of mixed text tokens when scripting is disabled](https://github.com/golang/go/issues/83949) — updated 2026-12-11T01:27:20Z
 
 ## llvm/llvm-project
 
-- [Adopt address spaces in LLDB for WebAssembly](https://github.com/llvm/llvm-project/issues/250438) — updated 2026-12-09T23:19:50Z
-- [[fuzzer-found] [InstCombine] Wrong code at -O1 and above: `x < 0 ? -x : x` feeding `fmax` (`maxnum nsz`) is folded to `fabs`, turning `fmax(-0.0, -1.0)` into +0.0](https://github.com/llvm/llvm-project/issues/250272) — updated 2026-12-09T22:51:19Z
-- [[flang] fujitsu 1044_0041 and 1044_0043 tests fail after #249106](https://github.com/llvm/llvm-project/issues/250821) — updated 2026-12-09T22:19:04Z
+- [[mlir][vector] Unroll patterns produce invalid IR for some scalable vectors](https://github.com/llvm/llvm-project/issues/250128) — updated 2026-12-11T01:28:11Z
+- [[Flang][OpenMP] Implicit default mappers walk every component of device-resident derived types at each launch](https://github.com/llvm/llvm-project/issues/251283) — updated 2026-12-11T01:21:05Z
+- [[Clang][Modules] Template static data member left undefined when its definition is also loaded lazily from a header unit](https://github.com/llvm/llvm-project/issues/251161) — updated 2026-12-11T01:19:20Z
 
 ## mozilla/gecko-dev
 
