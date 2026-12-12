@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-11
+# Open-source issue digest — 2026-12-12
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,45 +10,45 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [Easily Reduce maintenance burden. Un-vendor data in hwdb?](https://github.com/systemd/systemd/issues/44626) — updated 2026-12-11T00:34:52Z
-- [journalctl: --rotate is dropped when it comes before two or more --vacuum-* options](https://github.com/systemd/systemd/issues/45366) — updated 2026-12-10T20:36:47Z
-- [Please add the ability to enable the "ingress" flag in systemd.network "CAKE" sections.](https://github.com/systemd/systemd/issues/45364) — updated 2026-12-10T17:27:05Z
+- [Start virtual machine via varlink and make it remote-varlink friendly](https://github.com/systemd/systemd/issues/45386) — updated 2026-12-11T23:38:55Z
+- [systemd-sysinstall: support installing after a UEFI HTTP network boot](https://github.com/systemd/systemd/issues/45392) — updated 2026-12-11T22:42:51Z
+- [Updatectl: Support --component= to enable Feature of a component](https://github.com/systemd/systemd/issues/45390) — updated 2026-12-11T19:57:34Z
 
 ## containerd/containerd
 
-- [Performance Degradation Observed on Containerd After Migrating from 1.7.17 to 2.x](https://github.com/containerd/containerd/issues/11726) — updated 2026-12-11T00:13:58Z
-- [CRI: the transfer service reads the default `config_path` list as one directory, so no `hosts.toml` applies](https://github.com/containerd/containerd/issues/14747) — updated 2026-12-10T20:24:31Z
-- [containerd keeps an ingest whose digest mismatched at Commit, so the next pull of the blob fails without a request](https://github.com/containerd/containerd/issues/14746) — updated 2026-12-10T16:17:04Z
+- [CRI port forward: the client's EOF is not passed to the pod, and the forward ends 1 s after either side closes](https://github.com/containerd/containerd/issues/14753) — updated 2026-12-11T22:17:11Z
+- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-11T17:34:36Z
+- [cri close stdin even though exec process is still running.](https://github.com/containerd/containerd/issues/12734) — updated 2026-12-11T10:41:09Z
 
 ## omacom/omarchy
 
-- [BCM43602 (MacBookPro11,4): timezone-derived WIRELESS_REGDOM="UA" removes 802.11ac (VHT) at brcmfmac load](https://github.com/omacom/omarchy/issues/14828) — updated 2026-12-11T01:24:59Z
-- [HP OmniBook X 14 (Snapdragon X2 / Glymur): multi-CPU hard lockups (rcu_preempt stalls) and qcom-battmgr/ath12k timeouts since linux-omarchy 7.3.6-47 / dtbs 7.3-141](https://github.com/omacom/omarchy/issues/22646) — updated 2026-12-11T01:23:55Z
-- [Boot splash's last frame stays frozen on the internal panel when it starts disabled; the external display reaches the desktop normally](https://github.com/omacom/omarchy/issues/22821) — updated 2026-12-11T00:55:24Z
+- [Agents panel: adding MiniMax China API key fails with "MiniMax didn't accept that key."](https://github.com/omacom/omarchy/issues/22907) — updated 2026-12-12T01:22:54Z
+- [Dell Latitude 5420: battery charge limit reported unsupported and hidden, because UPower samples the battery before the Dell battery extension registers](https://github.com/omacom/omarchy/issues/22635) — updated 2026-12-12T00:51:11Z
+- [Apple Silicon (Asahi 7.2): keyboard on Thunderbolt ports dead at LUKS prompt — initramfs missing dwc3-apple & friends](https://github.com/omacom/omarchy/issues/17822) — updated 2026-12-12T00:50:48Z
 
 ## microsoft/vscode
 
-- [Test: Keep the agent host running for scheduled Automations](https://github.com/microsoft/vscode/issues/353060) — updated 2026-12-11T01:29:51Z
-- [Test: Nested status UX in sessions list](https://github.com/microsoft/vscode/issues/352613) — updated 2026-12-11T01:15:59Z
-- [Agents window prompts for read access to selected multi-root workspace folders](https://github.com/microsoft/vscode/issues/353006) — updated 2026-12-11T00:53:16Z
+- [Automations on remote machine don't come back automatically](https://github.com/microsoft/vscode/issues/353307) — updated 2026-12-12T01:24:21Z
+- [Test: Keep the agent host running for scheduled Automations](https://github.com/microsoft/vscode/issues/353060) — updated 2026-12-12T01:20:52Z
+- [Clicking on Done on a run session closes the modal](https://github.com/microsoft/vscode/issues/353306) — updated 2026-12-12T01:08:20Z
 
 ## google/googletest
 
+- [[Bug]: Wrong quoted file path with --gtest_output=json:test_results.json option on OSX](https://github.com/google/googletest/issues/5208) — updated 2026-12-11T09:06:54Z
 - [Avoid unbraced switch labels in GoogleTest assertion expansions](https://github.com/google/googletest/issues/5200) — updated 2026-12-10T07:35:23Z
 - [[FR]: Surface `delete_environment_on_teardown` via flag](https://github.com/google/googletest/issues/4794) — updated 2026-12-08T22:21:47Z
-- [[Bug]: EXPECT_THAT matchers Throws and ThrowsMessage are missing from the documentation](https://github.com/google/googletest/issues/4416) — updated 2026-12-06T03:06:46Z
 
 ## facebook/react
 
-- [Bug: Flight Node clients leave models pending when a readable closes without end or error](https://github.com/react/react/issues/37596) — updated 2026-12-10T19:07:46Z
-- [Bug: Mutating Fragment listener options breaks removal, once and abort cleanup](https://github.com/react/react/issues/37598) — updated 2026-12-10T19:07:44Z
-- [Bug: Fragment dispatchEvent invokes listeners removed or aborted earlier in the same dispatch](https://github.com/react/react/issues/37600) — updated 2026-12-10T19:07:42Z
+- [Bug:](https://github.com/react/react/issues/37617) — updated 2026-12-12T00:23:40Z
+- [[Compiler Bug]: React compiler not working with babel 8 - throws (BuildHIR::lowerAssignment) Expected object property value to be an LVal, got: AssignmentPattern](https://github.com/react/react/issues/36868) — updated 2026-12-12T00:08:39Z
+- [[Compiler Bug]: refs false positive: passing obj.prop to a JSX ref attribute makes every other obj.* read a "ref access during render"](https://github.com/react/react/issues/37507) — updated 2026-12-11T20:09:22Z
 
 ## openai/openai-python
 
+- [Streaming helpers: delegate close()/__exit__ to _raw_stream and expose ResponseStream.response](https://github.com/openai/openai-python/issues/4400) — updated 2026-12-11T21:24:41Z
+- [Async polling helpers poll without any delay on a negative `openai-poll-after-ms` with anyio < 4.16 (same failure mode as openai-node #3241); sync helpers raise ValueError](https://github.com/openai/openai-python/issues/4397) — updated 2026-12-11T07:26:00Z
 - [Requests fail with "partially initialized module 'httpx'" if another thread is importing httpx at the same time](https://github.com/openai/openai-python/issues/4395) — updated 2026-12-10T06:02:57Z
-- [Bug: SSE decoder discards the first data field when the stream starts with a UTF-8 BOM](https://github.com/openai/openai-python/issues/4394) — updated 2026-12-09T13:13:53Z
-- [Potential bug: cursor-bearing empty pages stop automatic pagination before next cursor is followed](https://github.com/openai/openai-python/issues/4393) — updated 2026-12-09T13:13:28Z
 
 ## nasa/openmct
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [tf.GradientTape.jacobian raises ValueError for tf.einsum with a repeated input label](https://github.com/tensorflow/tensorflow/issues/131172) — updated 2026-12-10T07:53:34Z
-- [TFLiteConverter](https://github.com/tensorflow/tensorflow/issues/131186) — updated 2026-12-10T06:04:40Z
-- [Segmentation fault when using tf.raw_ops.AsString with large widthvalue](https://github.com/tensorflow/tensorflow/issues/105292) — updated 2026-12-10T01:41:37Z
+- [SIGABRT when using `tf.keras.remat` with zero-width input and `Dense` under `tf.function`](https://github.com/tensorflow/tensorflow/issues/116718) — updated 2026-12-11T11:06:58Z
+- [tf.experimental.numpy.squeeze with axis=() squeezes all size-1 dimensions instead of none, unlike NumPy](https://github.com/tensorflow/tensorflow/issues/131090) — updated 2026-12-11T09:28:11Z
+- [RuntimeError for `variable -= value` on a tf.Variable suggests `out = variable * value`](https://github.com/tensorflow/tensorflow/issues/131239) — updated 2026-12-11T04:52:50Z
 
 ## rust-lang/rust
 
-- [Dependency Dashboard](https://github.com/rust-lang/rust/issues/134129) — updated 2026-12-11T01:33:08Z
-- [`AtomicBool::compare_exchange(_weak)` performs an atomic RMW write on failure under `EMULATE_ATOMIC_BOOL` (riscv/loongarch), causing a data race with concurrent non-atomic reads](https://github.com/rust-lang/rust/issues/166918) — updated 2026-12-11T01:22:44Z
-- [Regression: the doc attribute cannot be used on macro calls](https://github.com/rust-lang/rust/issues/167420) — updated 2026-12-11T00:53:49Z
+- [We should prune private items from module_children_reexports](https://github.com/rust-lang/rust/issues/167426) — updated 2026-12-12T01:24:50Z
+- [Tracking issue for release notes of #162597: raise ambiguity error on attribute macro that could be tool attribute](https://github.com/rust-lang/rust/issues/164863) — updated 2026-12-11T23:03:58Z
+- [Tracking issue for release notes of #165377: Make `no_implicit_prelude` not suppress tool attributes](https://github.com/rust-lang/rust/issues/167462) — updated 2026-12-11T22:56:53Z
 
 ## nodejs/node
 
-- [Debugger.setInstrumentationBreakpoint is broken](https://github.com/nodejs/node/issues/31138) — updated 2026-12-11T01:17:41Z
-- [--watch-path restarts on unrelated directory touch when --env-file is set](https://github.com/nodejs/node/issues/61906) — updated 2026-12-11T01:17:27Z
-- [Proposal: new `vm` module primitives & loader API for ESM customization](https://github.com/nodejs/node/issues/62720) — updated 2026-12-11T01:17:23Z
+- [--watch-path restarts on unrelated directory touch when --env-file is set](https://github.com/nodejs/node/issues/61906) — updated 2026-12-12T01:16:16Z
+- [quic: emit RFC 9114 stream-closure error codes (H3_REQUEST_CANCELLED, H3_REQUEST_INCOMPLETE)](https://github.com/nodejs/node/issues/65509) — updated 2026-12-12T01:15:48Z
+- [`TextEncoder.encodeInto()` underfills the destination for some non-ASCII text](https://github.com/nodejs/node/issues/65994) — updated 2026-12-12T01:15:36Z
 
 ## golang/go
 
-- [proposal: container/deque: new package](https://github.com/golang/go/issues/83966) — updated 2026-12-11T01:33:00Z
-- [x/sys/unix: ParseOneSocketControlMessage panics on an empty control buffer; ParseOrigDstAddr reads past a short cmsg](https://github.com/golang/go/issues/83959) — updated 2026-12-11T01:27:21Z
-- [x/net/html: inHeadNoscriptIM misplaces leading whitespace of mixed text tokens when scripting is disabled](https://github.com/golang/go/issues/83949) — updated 2026-12-11T01:27:20Z
+- [strings: copying but not using a Builder after first use leads to runtime crash (generates heap -> stack pointer)](https://github.com/golang/go/issues/47276) — updated 2026-12-12T00:55:59Z
+- [proposal: cmd/go, runtime: add a qnx/amd64 port for QNX OS 8.0](https://github.com/golang/go/issues/83946) — updated 2026-12-12T00:52:22Z
+- [crypto/sha256, crypto/sha1: SHA-NI path not used on CPUs with SHA extensions but no AVX](https://github.com/golang/go/issues/83998) — updated 2026-12-12T00:51:27Z
 
 ## llvm/llvm-project
 
-- [[mlir][vector] Unroll patterns produce invalid IR for some scalable vectors](https://github.com/llvm/llvm-project/issues/250128) — updated 2026-12-11T01:28:11Z
-- [[Flang][OpenMP] Implicit default mappers walk every component of device-resident derived types at each launch](https://github.com/llvm/llvm-project/issues/251283) — updated 2026-12-11T01:21:05Z
-- [[Clang][Modules] Template static data member left undefined when its definition is also loaded lazily from a header unit](https://github.com/llvm/llvm-project/issues/251161) — updated 2026-12-11T01:19:20Z
+- [Dependency Dashboard](https://github.com/llvm/llvm-project/issues/160328) — updated 2026-12-12T01:28:10Z
+- [[VE] Assertion "Value is not an N-bit unsigned value" for negative address offsets](https://github.com/llvm/llvm-project/issues/251758) — updated 2026-12-12T01:26:05Z
+- [[X86] LLVM ERROR: Cannot emit physreg copy instruction with avx512bw](https://github.com/llvm/llvm-project/issues/251732) — updated 2026-12-12T01:20:48Z
 
 ## mozilla/gecko-dev
 
