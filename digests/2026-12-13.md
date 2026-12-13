@@ -10,27 +10,27 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [units/ldconfig.service: pass -i (--ignore-aux-cache) to prevent stale SONAME corruption on composefs/erofs image upgrades](https://github.com/systemd/systemd/issues/45400) — updated 2026-12-12T22:34:40Z
-- [`shutdown` no longer outputs the "wall message"](https://github.com/systemd/systemd/issues/35246) — updated 2026-12-12T20:41:27Z
-- [Automatically publishing reverse DNS records for DHCP leases](https://github.com/systemd/systemd/issues/45398) — updated 2026-12-12T18:26:43Z
+- [resolved: DNS-SD TXT entries with empty value are treated like boolean attributes](https://github.com/systemd/systemd/issues/45414) — updated 2026-12-13T23:30:53Z
+- [ZRAM teardown is flaky, causes degradation on multiple soft-reboots](https://github.com/systemd/systemd/issues/43015) — updated 2026-12-13T20:55:47Z
+- [When NoNewPrivileges=yes, CAP_SETUID is removed](https://github.com/systemd/systemd/issues/44778) — updated 2026-12-13T16:29:00Z
 
 ## containerd/containerd
 
+- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-13T21:57:22Z
+- [Remapping rootfs for userns fails on images with hardlinks: "container ID N cannot be mapped to a host ID"](https://github.com/containerd/containerd/issues/14767) — updated 2026-12-13T08:19:59Z
 - [runc shim: restored task has no cgroup, so metrics fail and OOM events are not published](https://github.com/containerd/containerd/issues/14761) — updated 2026-12-12T14:39:38Z
-- [CRI port forward: the client's EOF is not passed to the pod, and the forward ends 1 s after either side closes](https://github.com/containerd/containerd/issues/14753) — updated 2026-12-11T22:17:11Z
-- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-11T17:34:36Z
 
 ## omacom/omarchy
 
-- [Acer Swift Go 14 (SFG14-71): Egis/LighTuning 1c7a:0584 (ETU905A88-E) fails without SDCP (libfprint !547)](https://github.com/omacom/omarchy/issues/21635) — updated 2026-12-13T00:01:50Z
-- [Hibernate image not restored with linux-omarchy 7.2.5 on MacBookAir6,2](https://github.com/omacom/omarchy/issues/12466) — updated 2026-12-12T23:58:31Z
-- [Universal copy/paste (Super+C/V) does nothing in foot: held Super reaches foot with the Ctrl+Shift chord](https://github.com/omacom/omarchy/issues/14674) — updated 2026-12-12T23:44:50Z
+- [Passwordless Login skips locking on suspend but still locks on idle](https://github.com/omacom/omarchy/issues/23125) — updated 2026-12-13T23:42:56Z
+- [Login greeter locks the account on empty Enter, then only turns the password box red](https://github.com/omacom/omarchy/issues/23115) — updated 2026-12-13T23:37:23Z
+- [linux-omarchy 7.3.6-17: every restart/shutdown hangs on Razer Blade Stealth (Kaby Lake); stock linux 7.3.6 restarts cleanly](https://github.com/omacom/omarchy/issues/23013) — updated 2026-12-13T23:33:44Z
 
 ## microsoft/vscode
 
-- [Copilot bypasses mandatory best-practice enforcement in dashboard changes](https://github.com/microsoft/vscode/issues/353361) — updated 2026-12-12T22:39:37Z
-- [Snap: system-wide font in /usr/share/fonts not used, falls back to DejaVu Sans Mono](https://github.com/microsoft/vscode/issues/340148) — updated 2026-12-12T22:09:51Z
-- [Snap: broken bundled locales (LOCPATH) leave VS Code in the C locale; dropping a file with a non-ASCII name crashes (SIGTRAP)](https://github.com/microsoft/vscode/issues/353018) — updated 2026-12-12T20:38:40Z
+- [Tab bar scroll out of sync after its editor group was hidden by "Toggle Maximize Editor Group": tabs can't be scrolled left](https://github.com/microsoft/vscode/issues/353410) — updated 2026-12-13T23:33:15Z
+- [VS Code Crashes from attempts to sign in](https://github.com/microsoft/vscode/issues/195800) — updated 2026-12-13T23:26:40Z
+- [model compare: do not change the model menu when switching between modes](https://github.com/microsoft/vscode/issues/353409) — updated 2026-12-13T23:19:12Z
 
 ## google/googletest
 
@@ -40,15 +40,15 @@ _No qualifying open issues._
 
 ## facebook/react
 
-- [[DevTools Bug]: "The children should not have changed if we pass in the same set." with an unkeyed Server Component next to a conditional sibling](https://github.com/react/react/issues/38735) — updated 2026-12-12T21:47:01Z
-- [[Flight] Cyclic references inside Map/Set values are silently corrupted to null on the client](https://github.com/react/react/issues/37619) — updated 2026-12-12T14:07:47Z
-- [Bug: hydration mismatch when a suspended <head> (HostSingleton) is replayed — singleton-scope cursor is saved twice](https://github.com/react/react/issues/37551) — updated 2026-12-12T12:02:21Z
+- [Bug: [Flight] Dev async-debug tracking retains unbounded ancestry in pendingOperations (still present, follows #36836)](https://github.com/react/react/issues/38085) — updated 2026-12-13T23:33:14Z
+- [Bug: Performance regression due to deferTask not batching](https://github.com/react/react/issues/35125) — updated 2026-12-13T22:08:10Z
+- [[Compiler Bug]: TypeScript function overloads cause an exported function from a hook to be `undefined`](https://github.com/react/react/issues/34378) — updated 2026-12-13T21:38:14Z
 
 ## openai/openai-python
 
+- [ChatCompletionStreamState raises AssertionError when a continuation tool_call delta explicitly serializes type=null](https://github.com/openai/openai-python/issues/4406) — updated 2026-12-13T23:31:58Z
+- [Async polling helpers poll without any delay on a negative `openai-poll-after-ms` with anyio < 4.16 (same failure mode as openai-node #3241); sync helpers raise ValueError](https://github.com/openai/openai-python/issues/4397) — updated 2026-12-13T05:50:09Z
 - [responses.parse returns None from output_parsed for a valid Pydantic model with length zero](https://github.com/openai/openai-python/issues/4403) — updated 2026-12-12T20:59:01Z
-- [Bug: SSE decoder discards the first data field when the stream starts with a UTF-8 BOM](https://github.com/openai/openai-python/issues/4394) — updated 2026-12-12T20:58:59Z
-- [Async polling helpers poll without any delay on a negative `openai-poll-after-ms` with anyio < 4.16 (same failure mode as openai-node #3241); sync helpers raise ValueError](https://github.com/openai/openai-python/issues/4397) — updated 2026-12-12T19:13:54Z
 
 ## nasa/openmct
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [flatbuffer_translate crashes on debug FileLineColLoc without optional filename](https://github.com/tensorflow/tensorflow/issues/131291) — updated 2026-12-12T17:35:19Z
-- [Feature: Add Workflow for Manual Version Bumps](https://github.com/tensorflow/tensorflow/issues/130955) — updated 2026-12-12T17:34:21Z
-- [`tf.linalg.svd` under `jit_compile=True` (XLA) returns **wrong singular values and a wrong reconstruction** for a small-scale but **well-conditioned** float32 matrix; standard eager SVD is correct](https://github.com/tensorflow/tensorflow/issues/127974) — updated 2026-12-12T15:15:41Z
+- [1001](https://github.com/tensorflow/tensorflow/issues/131305) — updated 2026-12-13T14:02:50Z
+- [[tf.data] "SEVERE STARVATION" warning is emitted for healthy prefetching and slow consumers](https://github.com/tensorflow/tensorflow/issues/131304) — updated 2026-12-13T11:36:54Z
+- [tf.nn.conv2d_transpose aborts on CPU with malformed output_shape while GPU raises InvalidArgumentError](https://github.com/tensorflow/tensorflow/issues/125511) — updated 2026-12-13T06:38:44Z
 
 ## rust-lang/rust
 
-- [[ICE]: `RefCell already borrowed`, in `rustc_hir_typeck/src/fn_ctxt/_impl.rs`'s `FnCtxt::write_ty`](https://github.com/rust-lang/rust/issues/167483) — updated 2026-12-12T23:51:08Z
-- [`#[expect]` on a lint does not prevent `long-type` files from being created.](https://github.com/rust-lang/rust/issues/166293) — updated 2026-12-12T23:49:41Z
-- [Error message implies I need a const impl, but there is no such thing](https://github.com/rust-lang/rust/issues/106089) — updated 2026-12-12T23:32:07Z
+- [[ICE]: `entered unreachable code: unexpected upvar types tuple: FutureResult<...>`](https://github.com/rust-lang/rust/issues/167502) — updated 2026-12-13T23:20:26Z
+- [Flaky failure in query feeding on the parallel compiler: `caller raced calls to put()`](https://github.com/rust-lang/rust/issues/162316) — updated 2026-12-13T23:18:17Z
+- [diagnostics could combine a failure of `Trait + Send + Sync` into one error](https://github.com/rust-lang/rust/issues/167520) — updated 2026-12-13T22:56:19Z
 
 ## nodejs/node
 
-- [Nominating Yuya Inoue (@inoway46) as a collaborator](https://github.com/nodejs/node/issues/67879) — updated 2026-12-12T19:16:34Z
-- [esm: an error thrown in a dynamically imported module has lost the importer's async stack frames (v26.14.0+)](https://github.com/nodejs/node/issues/68218) — updated 2026-12-12T13:26:35Z
-- [RegExp: /[\\p{L}]$/u does not match an astral character on v26 (V8 14.6 regression)](https://github.com/nodejs/node/issues/68197) — updated 2026-12-12T11:48:16Z
+- [zlib: gzipSync() and crc32() intermittently return wrong CRC-32 values (gunzipSync fails with Z_DATA_ERROR) on Linux x64 — v26.15.0, zlib 1.4-02826db](https://github.com/nodejs/node/issues/68261) — updated 2026-12-13T22:25:45Z
+- [child_process.spawnSync blocks until stdio EOF even after the child is reaped — please document (detached descendant can hold it open forever)](https://github.com/nodejs/node/issues/67197) — updated 2026-12-13T14:59:39Z
+- [http2: client session destroyed without emitting 'close'/'error' after 26.15.0 (possible regression from CVE-2026-144283 fix)](https://github.com/nodejs/node/issues/68249) — updated 2026-12-13T11:13:27Z
 
 ## golang/go
 
-- [reflect: js/wasm: "found bad pointer in Go heap" from method code pointers in Type.Method (1.26 and 1.27)](https://github.com/golang/go/issues/84019) — updated 2026-12-12T22:09:54Z
-- [x/build: dl.google.com/go/ archives return 404 over IPv6 (200 over IPv4)](https://github.com/golang/go/issues/84016) — updated 2026-12-12T20:16:59Z
-- [cmd/compile: amd64 MOVOstore of read-only symbol overflows int32 offset](https://github.com/golang/go/issues/84014) — updated 2026-12-12T19:46:08Z
+- [cmd/internal/obj/x86: CRC32B with SI, DI or BP reads DH, BH or CH without an error](https://github.com/golang/go/issues/84040) — updated 2026-12-13T23:15:39Z
+- [runtime: windows/amd64 exception recovery can write below a goroutine stack and corrupt the Go heap](https://github.com/golang/go/issues/81238) — updated 2026-12-13T23:04:16Z
+- [cmd/go: go list -compiled returns cached cgo output whose //line names a deleted directory](https://github.com/golang/go/issues/84038) — updated 2026-12-13T22:30:11Z
 
 ## llvm/llvm-project
 
-- [[MergeFunctions][WinEH] `-enable-merge-functions` in the LTO backend makes lld-link fail: "symbol '$cppxdata$' is already defined" (x86_64-pc-windows-msvc)](https://github.com/llvm/llvm-project/issues/251951) — updated 2026-12-12T23:10:09Z
-- [[SPIR-V] add/sub/mul/shl on widened non-power-of-2 integers aren't masked, so zext, lshr, udiv and icmp read the carry](https://github.com/llvm/llvm-project/issues/251655) — updated 2026-12-12T22:37:09Z
-- [[InstCombine] Fold a zero check and an unsigned range check into a signed byte comparison](https://github.com/llvm/llvm-project/issues/249332) — updated 2026-12-12T22:06:50Z
+- [[MSP430] Zero-sized byval argument: "Cannot allocate zero size fixed stack objects!"](https://github.com/llvm/llvm-project/issues/252109) — updated 2026-12-13T23:42:09Z
+- [[MSP430] Calls to __mspabi_fixful, __mspabi_fixfull and __mulosi4 do not link against libgcc](https://github.com/llvm/llvm-project/issues/252113) — updated 2026-12-13T23:41:09Z
+- [Dependency Dashboard](https://github.com/llvm/llvm-project/issues/160328) — updated 2026-12-13T23:39:33Z
 
 ## mozilla/gecko-dev
 
