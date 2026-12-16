@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-15
+# Open-source issue digest — 2026-12-16
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,45 +10,45 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [systemd-cryptsetup: asks for and tries the TPM2 PIN when the token's PCR policy can't be satisfied](https://github.com/systemd/systemd/issues/44716) — updated 2026-12-15T02:04:15Z
-- [`machine_id_commit()`: sync prologue exceeds `TimeoutSec=90s` on slow storage](https://github.com/systemd/systemd/issues/45424) — updated 2026-12-15T01:43:05Z
-- [Boot menu should show when an entry has no tries left](https://github.com/systemd/systemd/issues/45428) — updated 2026-12-15T00:36:08Z
+- [Easily Reduce maintenance burden. Un-vendor data in hwdb?](https://github.com/systemd/systemd/issues/44626) — updated 2026-12-16T01:27:46Z
+- [[systemd-imds]: add `--stream` to answer many lookups over one connection](https://github.com/systemd/systemd/issues/45453) — updated 2026-12-15T23:45:26Z
+- [sysupdate: support manifest verification for regular-file](https://github.com/systemd/systemd/issues/45448) — updated 2026-12-15T17:34:51Z
 
 ## containerd/containerd
 
-- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-15T02:17:31Z
-- [Implement `aggregated` snapshotter to allow automatically switching snapshotters depending on image types and annotations](https://github.com/containerd/containerd/issues/14714) — updated 2026-12-15T00:33:10Z
-- [devmapper: snapshot creation is serialized by the lost+found cleanup mount](https://github.com/containerd/containerd/issues/14773) — updated 2026-12-14T18:18:22Z
+- [CI: cover some unit tests in UserNS (notably snapshotters, differs, `pkg/archive`, ...)](https://github.com/containerd/containerd/issues/14780) — updated 2026-12-16T03:15:59Z
+- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-15T22:57:23Z
+- [Implement `aggregated` snapshotter to allow automatically switching snapshotters depending on image types and annotations](https://github.com/containerd/containerd/issues/14714) — updated 2026-12-15T20:54:16Z
 
 ## omacom/omarchy
 
-- [linux-omarchy 7.3.6-11: fatal AMD MCE hard resets (data fabric sync flood)](https://github.com/omacom/omarchy/issues/22380) — updated 2026-12-15T04:53:25Z
-- [linux-firmware-amdgpu 20261124 (DMUB 0x09005A00): Apple Studio Display over USB4 flickers, then static, then black on Strix Halo (HP Z2 Mini G1a); 20260810 fixes it](https://github.com/omacom/omarchy/issues/23307) — updated 2026-12-15T04:31:00Z
-- [omarchy.audio: bar icon and output label do not update when switching 3.5mm analog ports (Speakers ↔ Headphones)](https://github.com/omacom/omarchy/issues/23298) — updated 2026-12-15T04:26:30Z
+- [HP OmniBook 5 14-he0 (X1P42100): boot hangs on SPSS TPM after switching to Edge (black screen)](https://github.com/omacom/omarchy/issues/23354) — updated 2026-12-16T03:29:06Z
+- [4.6.0-rc2: M2 Air J413 selects fw27 device tree on OS firmware 13.5, leaving built-in trackpad unavailable](https://github.com/omacom/omarchy/issues/21139) — updated 2026-12-16T03:11:35Z
+- [Agents panel: a new DeepSeek API key is ignored when pi still has one](https://github.com/omacom/omarchy/issues/23404) — updated 2026-12-16T02:47:51Z
 
 ## microsoft/vscode
 
-- [Integration w/gitlens or gitkraken for insane speed](https://github.com/microsoft/vscode/issues/353550) — updated 2026-12-15T05:05:17Z
-- [Agents window: inconsistent status indicator placement, and reconsider the grey 'done' checkmark adorner](https://github.com/microsoft/vscode/issues/353197) — updated 2026-12-15T05:04:58Z
-- [Rendered Markdown diff in Source Control turns tables into raw pipes and dashes](https://github.com/microsoft/vscode/issues/332119) — updated 2026-12-15T05:00:50Z
+- [VSCode Crashed](https://github.com/microsoft/vscode/issues/315630) — updated 2026-12-16T03:29:21Z
+- [Earlier image attachment becomes inaccessible and blocks subsequent text-only messages](https://github.com/microsoft/vscode/issues/353753) — updated 2026-12-16T02:47:30Z
+- [Electron 44 now supports system-themed window controls on Linux](https://github.com/microsoft/vscode/issues/337058) — updated 2026-12-16T02:32:27Z
 
 ## google/googletest
 
+- [Easily parsable test list](https://github.com/google/googletest/issues/3822) — updated 2026-12-15T05:53:09Z
 - [[Bug]: Wrong quoted file path with --gtest_output=json:test_results.json option on OSX](https://github.com/google/googletest/issues/5208) — updated 2026-12-12T22:23:52Z
 - [Avoid unbraced switch labels in GoogleTest assertion expansions](https://github.com/google/googletest/issues/5200) — updated 2026-12-10T07:35:23Z
-- [[FR]: Surface `delete_environment_on_teardown` via flag](https://github.com/google/googletest/issues/4794) — updated 2026-12-08T22:21:47Z
 
 ## facebook/react
 
-- [[Compiler Bug]: Unexpected lack of memoization of callbacks returned from a custom hook](https://github.com/react/react/issues/38752) — updated 2026-12-15T00:35:03Z
-- [Bug: In React 19.2 Suspense renders fallback instead of children if children are too big](https://github.com/react/react/issues/35460) — updated 2026-12-14T16:11:26Z
-- [[Compiler Bug]: "Internal error: MethodCall::property must be an unpromoted..." on specific Math.floor, Math.ceil usages](https://github.com/react/react/issues/34072) — updated 2026-12-14T12:51:50Z
+- [[Compiler Bug]: Rust backend decodes user text that looks like `__SURROGATE_XXXX__` into a lone surrogate](https://github.com/react/react/issues/37647) — updated 2026-12-16T03:08:09Z
+- [[Flight] decodeReply, decodeReplyFromBusboy and decodeReplyFromAsyncIterable return different results for the same bytes](https://github.com/react/react/issues/37560) — updated 2026-12-15T20:08:37Z
+- [Bug: New Customizable Select: option containing span, Select containing button causes hydration warning](https://github.com/react/react/issues/33038) — updated 2026-12-15T18:12:02Z
 
 ## openai/openai-python
 
-- [Async vector store batch uploads stall before the first request with max_concurrency=0](https://github.com/openai/openai-python/issues/4415) — updated 2026-12-14T22:46:14Z
-- [Streaming helpers: delegate close()/__exit__ to _raw_stream and expose ResponseStream.response](https://github.com/openai/openai-python/issues/4400) — updated 2026-12-14T14:41:13Z
-- [responses.parse returns None from output_parsed for a valid Pydantic model with length zero](https://github.com/openai/openai-python/issues/4403) — updated 2026-12-14T13:00:17Z
+- [ChatCompletionStreamState raises AssertionError when a continuation tool_call delta explicitly serializes type=null](https://github.com/openai/openai-python/issues/4406) — updated 2026-12-15T17:07:47Z
+- [Async vector store batch uploads stall before the first request with max_concurrency=0](https://github.com/openai/openai-python/issues/4415) — updated 2026-12-15T06:17:02Z
+- [Streaming tool calls: a provider that repeats `id` or `function.name` in a later delta gets them concatenated (id becomes "call_scall_s")](https://github.com/openai/openai-python/issues/4420) — updated 2026-12-15T06:15:11Z
 
 ## nasa/openmct
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [FPE in oneDNN `MaxPool3D` with Invalid Dimensions](https://github.com/tensorflow/tensorflow/issues/94120) — updated 2026-12-15T04:32:25Z
-- [Install tensorboard as an extra](https://github.com/tensorflow/tensorflow/issues/59605) — updated 2026-12-15T01:39:49Z
-- [Crash in `ResourceSparseApplyProximalAdagrad`](https://github.com/tensorflow/tensorflow/issues/94117) — updated 2026-12-15T01:39:42Z
+- [tf.raw.ops.ResourceApplyGradientDescent aborts with internal CHECK failure on dtype mismatch instead of raising an error](https://github.com/tensorflow/tensorflow/issues/113074) — updated 2026-12-16T01:36:19Z
+- [[XLA][GPU] Dynamic Gather produces incorrectly ordered values](https://github.com/tensorflow/tensorflow/issues/128952) — updated 2026-12-16T01:36:01Z
+- [XLA GPU CHECK failure in AlgebraicSimplifierVisitor::HandleReduceWindow on TensorFlow 2.22.0](https://github.com/tensorflow/tensorflow/issues/131345) — updated 2026-12-15T18:43:25Z
 
 ## rust-lang/rust
 
-- [Add a volatile form of write_bytes to the language (opsem, lang)](https://github.com/rust-lang/rust/issues/167074) — updated 2026-12-15T04:29:34Z
-- [[ICE]: `FIXME(RPITIT): error here` in `check/compare_impl_item.rs`](https://github.com/rust-lang/rust/issues/165167) — updated 2026-12-15T04:23:44Z
-- [[ICE]: SIGILL on armv7-unknown-linux-gnueabihf when compiling `llvm.arm.neon.vld2dup.v2i64.p0` coming from llvm's SDAG](https://github.com/rust-lang/rust/issues/167598) — updated 2026-12-15T04:09:55Z
+- [Merge similar trait impls in rustdoc's sidebar](https://github.com/rust-lang/rust/issues/167580) — updated 2026-12-16T03:09:55Z
+- [ICE when method has RTN trait bound *and* there's an RTN bound in an use place](https://github.com/rust-lang/rust/issues/167672) — updated 2026-12-16T03:08:28Z
+- [Passing `MaybeUninit<f64>` and similar types to inline asm is highly dubious -- can we forbid it?](https://github.com/rust-lang/rust/issues/167670) — updated 2026-12-16T03:07:56Z
 
 ## nodejs/node
 
-- [Security Steward lists - missing entries](https://github.com/nodejs/node/issues/68272) — updated 2026-12-15T03:07:51Z
-- [`fsPromise.writeFile` should catch stream's error and reject the promise.](https://github.com/nodejs/node/issues/58742) — updated 2026-12-15T03:04:41Z
-- [Dynamic V8 Heap Resizing for Kubernetes In-Place Scaling (--max-old-space-size-percentage)](https://github.com/nodejs/node/issues/65235) — updated 2026-12-15T01:16:12Z
+- [fs: read, readSync, and FileHandle.read coerce length |= 0 before validation, silently wrapping lengths >= 2^32](https://github.com/nodejs/node/issues/68311) — updated 2026-12-16T02:44:24Z
+- [setkeepalive < 1000 silently ignored](https://github.com/nodejs/node/issues/57712) — updated 2026-12-16T01:10:29Z
+- [test_runner: backport #64706 to v22.x — non-ASCII test stdout can silently drop a whole test file](https://github.com/nodejs/node/issues/65934) — updated 2026-12-16T01:09:53Z
 
 ## golang/go
 
-- [x/net: incorrect parsing of rt_msghdr errno on Darwin](https://github.com/golang/go/issues/70593) — updated 2026-12-15T05:02:03Z
-- [cmd/compile: stack overflow accessing large return value](https://github.com/golang/go/issues/14028) — updated 2026-12-15T04:45:50Z
-- [proposal: container/deque: new package](https://github.com/golang/go/issues/83966) — updated 2026-12-15T04:27:54Z
+- [build: aix/ppc64 port is broken](https://github.com/golang/go/issues/83648) — updated 2026-12-16T03:05:31Z
+- [x/build: add LUCI aix-ppc64 builder](https://github.com/golang/go/issues/67299) — updated 2026-12-16T03:04:24Z
+- [cmd/compile: internal compiler error: panic: nil](https://github.com/golang/go/issues/78296) — updated 2026-12-16T01:50:12Z
 
 ## llvm/llvm-project
 
-- [[MergedLoadStoreMotion] Merging vector store with scalar integer store via bitcast spreads elementwise poison across defined bytes](https://github.com/llvm/llvm-project/issues/252596) — updated 2026-12-15T04:53:05Z
-- [[LoopVectorize] Missing freeze on SelectCond in optimizeFindIVReductions (FindLastIV) causes cross-lane poison miscompile](https://github.com/llvm/llvm-project/issues/252602) — updated 2026-12-15T04:51:38Z
-- [[SCEV][LoopDeletion][IndVars] Pre-inc AddRec nuw/nsw flag pollution via UniqueSCEVs deletes non-terminating loop and widens wrapping IV](https://github.com/llvm/llvm-project/issues/252605) — updated 2026-12-15T04:51:37Z
+- [[Clang][SPIR-V] Provide builtin function support for SPIR-V instructions required for SYCL](https://github.com/llvm/llvm-project/issues/223203) — updated 2026-12-16T03:27:53Z
+- [[ARM] miscompile for llvm.arm.neon.vld{2,3,4}lane on arm32](https://github.com/llvm/llvm-project/issues/253048) — updated 2026-12-16T03:06:59Z
+- [[Hexagon] HVX llvm.minimum and llvm.maximumnum give wrong results for NaN](https://github.com/llvm/llvm-project/issues/252291) — updated 2026-12-16T02:55:05Z
 
 ## mozilla/gecko-dev
 
