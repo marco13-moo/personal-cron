@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-19
+# Open-source issue digest — 2026-12-20
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,45 +10,45 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [PrivateTmp=disconnected mounts the private /tmp and /var/tmp without nosuid (262)](https://github.com/systemd/systemd/issues/45506) — updated 2026-12-19T06:31:12Z
-- [sysupdate: UKI installed to a vfat ESP can be 0 bytes after a power loss following a successful update, and a re-run then skips it as "already installed"](https://github.com/systemd/systemd/issues/45507) — updated 2026-12-19T06:31:10Z
-- [sysupdate: zero-byte existing UKI instance is treated as "already installed" and never repaired](https://github.com/systemd/systemd/issues/45524) — updated 2026-12-19T06:31:09Z
+- [Suspend-then-hibernate sometimes doesn't start hibernation](https://github.com/systemd/systemd/issues/38193) — updated 2026-12-20T13:47:33Z
+- [systemd-ukify: Ability to directly provide UKI profiles from config file](https://github.com/systemd/systemd/issues/45530) — updated 2026-12-19T22:53:16Z
+- [`RootEphemeral=yes` fails with "Text file busy" with `RootDirectory=/`](https://github.com/systemd/systemd/issues/45531) — updated 2026-12-19T22:33:41Z
 
 ## containerd/containerd
 
+- [erofs: support unpacking erofs-native layers without depending on erofs](https://github.com/containerd/containerd/issues/14830) — updated 2026-12-19T17:18:03Z
 - [erofs (snapshotter & differ): support running in user namespaces](https://github.com/containerd/containerd/issues/14712) — updated 2026-12-18T16:51:36Z
 - [filters.Parse rejects a valid literal U+FFFD in a quoted value but accepts its escape](https://github.com/containerd/containerd/issues/14796) — updated 2026-12-18T07:43:32Z
-- [Implement `aggregated` snapshotter to allow automatically switching snapshotters depending on image types and annotations](https://github.com/containerd/containerd/issues/14714) — updated 2026-12-18T00:28:14Z
 
 ## omacom/omarchy
 
-- [Kernel panic: Fatal exception in interrupt](https://github.com/omacom/omarchy/issues/23704) — updated 2026-12-19T14:10:32Z
-- [WhatsApp Slim narrow mode: filter chips and Archived row overflow the avatar strip, and the Calls tab is broken](https://github.com/omacom/omarchy/issues/23734) — updated 2026-12-19T14:01:57Z
-- [Lid close no longer suspends on battery after 4.6](https://github.com/omacom/omarchy/issues/23752) — updated 2026-12-19T13:58:10Z
+- [Omarchy 4.6 issues on my old Lenovo X131e with AMD APU](https://github.com/omacom/omarchy/issues/23891) — updated 2026-12-20T14:31:33Z
+- [intel-ipu7-camera: update IMX471 graph blob from upstream tag 20261123_1804 (fixes black camera on ThinkPad X1 Carbon Gen 14)](https://github.com/omacom/omarchy/issues/23719) — updated 2026-12-20T14:30:15Z
+- [Edge: [omarchy] aquamarine 0.16.0-1.7 blocks update after Arch moved to libdisplay-info 0.4.0 (so=4)](https://github.com/omacom/omarchy/issues/23893) — updated 2026-12-20T14:26:42Z
 
 ## microsoft/vscode
 
-- ["Stage with merge conflicts?" prompt shown for files that have no conflict markers](https://github.com/microsoft/vscode/issues/353118) — updated 2026-12-19T14:07:00Z
-- [Extension Signature Verification Failed: C/C++ DevTools](https://github.com/microsoft/vscode/issues/354358) — updated 2026-12-19T14:04:00Z
-- [BYOK Support for Copilot Agent Host Harness](https://github.com/microsoft/vscode/issues/340335) — updated 2026-12-19T13:43:02Z
+- [Feature Request: Add `accessibility.signals.zenMode` to announce Zen Mode state changes](https://github.com/microsoft/vscode/issues/354412) — updated 2026-12-20T14:13:33Z
+- [Agent Host (WSL / Remote): AgentHostSessionListStore omits fromAgentHost() on project.uri in live notifications, causing worktree sessions to vanish mid-turn and fail to reopen with Canceled](https://github.com/microsoft/vscode/issues/354277) — updated 2026-12-20T14:13:16Z
+- [Windows: rotating logs (agenthost.log, main.log, ...) are wiped instead of rotated because @vscode/spdlog log handles are inherited by child processes](https://github.com/microsoft/vscode/issues/354411) — updated 2026-12-20T13:47:09Z
 
 ## google/googletest
 
+- [[Bug]: EXPECT_FATAL_FAILURE (et al) fail to compile when types have multiple template arguments](https://github.com/google/googletest/issues/4740) — updated 2026-12-19T17:47:05Z
 - [[Bug]: CMake ignores explicit CMAKE_CXX_EXTENSIONS=ON](https://github.com/google/googletest/issues/5215) — updated 2026-12-17T17:06:13Z
 - [[Bug] gtest 1.17.0 Cygwin GH Actions CI build all checks fail - only 4 fail locally](https://github.com/google/googletest/issues/5184) — updated 2026-12-17T13:00:09Z
-- [::testing::Test::RecordProperty adding child elements instead of testcase attributes in the output XML](https://github.com/google/googletest/issues/2989) — updated 2026-12-16T11:51:25Z
 
 ## facebook/react
 
+- [Feature Request: [eslint-plugin-react-hooks] Provide a way for custom hooks with a dependency array to accept seemingly redundant dependencies](https://github.com/react/react/issues/33399) — updated 2026-12-20T10:06:22Z
 - [[Compiler Bug]: Closures in a component or hook defined inside another function are outlined to module scope but still reference that function's variables (ReferenceError)](https://github.com/react/react/issues/38844) — updated 2026-12-19T10:05:34Z
 - [Suspense content is never revealed in a tab that has not been foregrounded](https://github.com/react/react/issues/37666) — updated 2026-12-19T09:38:36Z
-- [Bug: Race condition in completeSegment ($RS) causes "Cannot read properties of null (reading 'parentNode')" error](https://github.com/react/react/issues/35056) — updated 2026-12-19T07:18:14Z
 
 ## openai/openai-python
 
-- [Feature: public serializable pagination checkpoints for resumable batch workflows](https://github.com/openai/openai-python/issues/4392) — updated 2026-12-19T05:00:02Z
-- [Blocking I/O in the event loop in `AsyncOpenAI.live.connect()` and `realtime.connect()`](https://github.com/openai/openai-python/issues/4507) — updated 2026-12-19T01:31:54Z
-- [`parse(to=...)` raises AttributeError on endpoints with a post-parser (embeddings, chat.completions.parse)](https://github.com/openai/openai-python/issues/4338) — updated 2026-12-18T20:11:20Z
+- [Quote the aiohttp install extra in the README](https://github.com/openai/openai-python/issues/4457) — updated 2026-12-20T11:24:19Z
+- [Use `async with` in the `AsyncOpenAI` quickstart](https://github.com/openai/openai-python/issues/4446) — updated 2026-12-20T11:24:12Z
+- [Blocking I/O in the event loop in `AsyncOpenAI.live.connect()` and `realtime.connect()`](https://github.com/openai/openai-python/issues/4507) — updated 2026-12-19T15:05:34Z
 
 ## nasa/openmct
 
@@ -68,27 +68,27 @@ _No qualifying open issues._
 
 ## rust-lang/rust
 
-- [BufReader doesn't work as expected with capacity of 0](https://github.com/rust-lang/rust/issues/167881) — updated 2026-12-19T14:09:30Z
-- [`std::sync::mpmc::sync_channel` and `std::sync::mpmc::channel` are inconsistent in `Sender::len`](https://github.com/rust-lang/rust/issues/167874) — updated 2026-12-19T13:54:34Z
-- [Weak::as_ptr claims it can return null, which is impossible](https://github.com/rust-lang/rust/issues/158950) — updated 2026-12-19T13:17:01Z
+- [Tracking issue for turning unstable / incorrect `-Ctarget-feature` into a hard error](https://github.com/rust-lang/rust/issues/162235) — updated 2026-12-20T14:00:35Z
+- [Windows `Path` iterator has incorrect `DoubleEndedIterator` impl](https://github.com/rust-lang/rust/issues/167903) — updated 2026-12-20T13:43:32Z
+- [Cloning a `Peekable` iterator can violate `FusedIterator`](https://github.com/rust-lang/rust/issues/166085) — updated 2026-12-20T13:41:11Z
 
 ## nodejs/node
 
-- [Buffer.poolSize default increase (24.18.0, #63597) increases steady-state memory retention under long-running HTTP server load](https://github.com/nodejs/node/issues/67235) — updated 2026-12-19T14:08:01Z
-- [wasi: args_get and environ_get return EINVAL when args or env is empty](https://github.com/nodejs/node/issues/68400) — updated 2026-12-19T13:28:26Z
-- [Nominating Marco Piraccini (@marcopiraccini) as a collaborator](https://github.com/nodejs/node/issues/68383) — updated 2026-12-19T10:55:32Z
+- [http2: client process exits on unhandled error from a pushed stream it never received](https://github.com/nodejs/node/issues/68380) — updated 2026-12-20T14:09:27Z
+- [ci: intermittent HTTP 429 errors when downloading the nodejs/node archive during job setup](https://github.com/nodejs/node/issues/68398) — updated 2026-12-20T13:17:08Z
+- [util: isDeepStrictEqual() / assert.deepStrictEqual() returns true for unequal 2-element Sets containing undefined](https://github.com/nodejs/node/issues/68435) — updated 2026-12-20T13:08:33Z
 
 ## golang/go
 
-- [crypto/tls: omitting ML-DSA from signature_algorithms_cert breaks ML-DSA chains in OpenSSL](https://github.com/golang/go/issues/84037) — updated 2026-12-19T13:34:44Z
-- [sync: (*Counter).Add causes fatal error on nil receiver](https://github.com/golang/go/issues/84222) — updated 2026-12-19T13:13:50Z
-- [runtime: optimize large amd64 memmove on AMD Zen 5 (family 0x1a, model 0x24)](https://github.com/golang/go/issues/84220) — updated 2026-12-19T12:42:10Z
+- [crypto/aes: add mips32le assembly for AES and CTR (3.3x faster AES-GCM on MT7621)](https://github.com/golang/go/issues/84244) — updated 2026-12-20T13:28:25Z
+- [testing: report GC/op when b.ReportAllocs is called](https://github.com/golang/go/issues/52466) — updated 2026-12-20T12:50:32Z
+- [x/tools/internal/imports: sortSpecs panics in MergeLine when a duplicate import is on the rparen line](https://github.com/golang/go/issues/84242) — updated 2026-12-20T12:31:58Z
 
 ## llvm/llvm-project
 
-- [[AggressiveInstCombine] Guarded i64 rotate with masked guard not folded to funnel shift](https://github.com/llvm/llvm-project/issues/253811) — updated 2026-12-19T14:10:11Z
-- [[MISched][MCA] Read operands are counted differently for ReadAdvance](https://github.com/llvm/llvm-project/issues/254111) — updated 2026-12-19T14:07:14Z
-- [Request Commit Access For 222rohan](https://github.com/llvm/llvm-project/issues/254036) — updated 2026-12-19T14:06:50Z
+- [[DAG] DAGTypeLegalizer::JoinIntegers - fix POISON propagation and DISJOINT flags](https://github.com/llvm/llvm-project/issues/254626) — updated 2026-12-20T14:31:50Z
+- [`pext(x & m, m)` -> `pext(x, m)`](https://github.com/llvm/llvm-project/issues/204945) — updated 2026-12-20T14:24:00Z
+- [[LLVM][IPO] ArgumentPromotion and DeadArgumentElimination leave stale !callback indices after removing parameters](https://github.com/llvm/llvm-project/issues/254630) — updated 2026-12-20T14:19:45Z
 
 ## mozilla/gecko-dev
 
