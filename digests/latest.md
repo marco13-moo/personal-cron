@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-21
+# Open-source issue digest — 2026-12-22
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,27 +10,27 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [PID 1 SIGABRT in job_free() (glibc heap corruption, "free(): invalid next size (normal)") -> Freezing execution (v259.9)](https://github.com/systemd/systemd/issues/45550) — updated 2026-12-21T16:08:22Z
-- [Suspend-then-hibernate sometimes doesn't start hibernation](https://github.com/systemd/systemd/issues/38193) — updated 2026-12-21T09:31:02Z
-- [systemd-creds doesn't support tpm2-public-key-policyref=](https://github.com/systemd/systemd/issues/44090) — updated 2026-12-20T23:49:28Z
+- [Value of PCR 5 from systemd-boot depends on whether a boot entry is selected within 1 second or not](https://github.com/systemd/systemd/issues/44008) — updated 2026-12-22T10:49:13Z
+- [TPM Target is broken when device has a TPM with a missing driver](https://github.com/systemd/systemd/issues/43879) — updated 2026-12-22T09:54:07Z
+- [systemd-socket-activate: ability to set non-blocking](https://github.com/systemd/systemd/issues/43910) — updated 2026-12-22T09:45:45Z
 
 ## containerd/containerd
 
-- [containerd config default generates unsupported colon-separated config_path for CRI registry hosts](https://github.com/containerd/containerd/issues/12808) — updated 2026-12-21T16:37:08Z
-- [filters.Parse rejects a valid literal U+FFFD in a quoted value but accepts its escape](https://github.com/containerd/containerd/issues/14796) — updated 2026-12-21T02:50:42Z
-- [containerd-shim-runc-v2: accelerating CPU time growth on long-running nodes with stable workloads](https://github.com/containerd/containerd/issues/13558) — updated 2026-12-21T02:47:35Z
+- [Remapping rootfs for userns fails on images with hardlinks: "container ID N cannot be mapped to a host ID"](https://github.com/containerd/containerd/issues/14767) — updated 2026-12-22T09:55:12Z
+- [erofs: support unpacking erofs-native layers without depending on erofs](https://github.com/containerd/containerd/issues/14830) — updated 2026-12-22T09:37:29Z
+- [filters.Parse rejects a valid literal U+FFFD in a quoted value but accepts its escape](https://github.com/containerd/containerd/issues/14796) — updated 2026-12-22T07:24:05Z
 
 ## omacom/omarchy
 
-- [1Password autostart entry lacks --force-device-scale-factor=1, so windows mis-render when text size != 12px (default on XPS 13)](https://github.com/omacom/omarchy/issues/12228) — updated 2026-12-21T17:51:04Z
-- [Omavoice AudioDucker can leave apps permanently stuck at 12% volume in WirePlumber](https://github.com/omacom/omarchy/issues/24020) — updated 2026-12-21T17:50:10Z
-- [Shell deadlocks after resume + unlock on NVIDIA: main thread in futex wait, QSGRenderThread spinning at 100% after nvidia-drm semsurf fence error](https://github.com/omacom/omarchy/issues/19125) — updated 2026-12-21T17:50:05Z
+- [Power profile isn't switched when the charger is plugged in or unplugged while the laptop is asleep](https://github.com/omacom/omarchy/issues/24147) — updated 2026-12-22T15:49:04Z
+- [HDR metadata in DisplayID 2.0 / CTA-861 block not parsed on ASUS Vivobook S 14 OLED (libdisplay-info 0.3.0)](https://github.com/omacom/omarchy/issues/16797) — updated 2026-12-22T15:48:42Z
+- [4.6 update aborts when the recovery linux kernel's NVIDIA modules fail to build](https://github.com/omacom/omarchy/issues/22593) — updated 2026-12-22T15:31:54Z
 
 ## microsoft/vscode
 
-- [preview man pages](https://github.com/microsoft/vscode/issues/354496) — updated 2026-12-21T17:53:25Z
-- [Copilot approval prompt returns “unavailable” immediately](https://github.com/microsoft/vscode/issues/354495) — updated 2026-12-21T17:42:34Z
-- [Ctrl+Tab propagation is not cancelled when in Markdown preview in VS Code for the Web](https://github.com/microsoft/vscode/issues/354494) — updated 2026-12-21T17:32:04Z
+- [shangti0168](https://github.com/microsoft/vscode/issues/354555) — updated 2026-12-22T15:50:05Z
+- [Copilot instructions file ignored in inlineChat v2](https://github.com/microsoft/vscode/issues/285637) — updated 2026-12-22T15:29:05Z
+- [Preserve option to keep current UI: The so-called Modern UI is disgusting and objectively inferior](https://github.com/microsoft/vscode/issues/326146) — updated 2026-12-22T15:25:28Z
 
 ## google/googletest
 
@@ -40,15 +40,15 @@ _No qualifying open issues._
 
 ## facebook/react
 
-- [[Flight] Cancelled renderToReadableStream never cleans up its taint queue: memory leak, quadratic with experimental_taintUniqueValue](https://github.com/react/react/issues/38881) — updated 2026-12-21T16:08:04Z
-- [[Compiler Bug]: React Compiler fails to memoize static calls with mixed dependencies](https://github.com/react/react/issues/38880) — updated 2026-12-21T14:08:24Z
-- [Bug: bug](https://github.com/react/react/issues/37671) — updated 2026-12-21T01:12:13Z
+- [[Compiler Bug]: React Compiler fails to memoize static calls with mixed dependencies](https://github.com/react/react/issues/38880) — updated 2026-12-22T15:01:29Z
+- [[Compiler Bug]: output calls `Symbol.for` unguarded, so a module-level binding named `Symbol` breaks every compiled function in that file](https://github.com/react/react/issues/38892) — updated 2026-12-22T14:28:59Z
+- [Bug: Hydration issue involving __gchrome_uniqueid on iPad Chrome/Edge browser](https://github.com/react/react/issues/33635) — updated 2026-12-22T09:08:36Z
 
 ## openai/openai-python
 
-- [Quote the aiohttp install extra in the README](https://github.com/openai/openai-python/issues/4457) — updated 2026-12-20T11:24:19Z
-- [Use `async with` in the `AsyncOpenAI` quickstart](https://github.com/openai/openai-python/issues/4446) — updated 2026-12-20T11:24:12Z
-- [Blocking I/O in the event loop in `AsyncOpenAI.live.connect()` and `realtime.connect()`](https://github.com/openai/openai-python/issues/4507) — updated 2026-12-19T15:05:34Z
+- [Blocking I/O in the event loop in `AsyncOpenAI.live.connect()` and `realtime.connect()`](https://github.com/openai/openai-python/issues/4507) — updated 2026-12-22T15:00:54Z
+- [Assistants streaming: tool-call created/done lifecycle breaks across run steps; get_final_run_steps() returns stale in_progress steps](https://github.com/openai/openai-python/issues/4542) — updated 2026-12-22T06:15:05Z
+- [Allow callers to omit `strict` and `parameters` from `FunctionToolParam`](https://github.com/openai/openai-python/issues/4350) — updated 2026-12-21T21:38:31Z
 
 ## nasa/openmct
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [InvalidArgumentError: Can't copy Tensor with type string to device GPU when using StringLookup inside @tf.function(jit_compile=True)](https://github.com/tensorflow/tensorflow/issues/117882) — updated 2026-12-21T16:43:07Z
-- [tf.math.erf returns NaN for very large finite float64 inputs instead of saturating to +/-1](https://github.com/tensorflow/tensorflow/issues/124773) — updated 2026-12-21T15:44:39Z
-- [tf.keras.layers.MaxPool1D causes CPU floating point exception with invalid pooling window size](https://github.com/tensorflow/tensorflow/issues/125509) — updated 2026-12-21T15:44:25Z
+- [TensorFlow DLL failed to load with newer version of TF](https://github.com/tensorflow/tensorflow/issues/91656) — updated 2026-12-22T14:25:15Z
+- [tf.io.read_file runs before tf.io.write_file on the same path inside tf.function (NotFoundError)](https://github.com/tensorflow/tensorflow/issues/131029) — updated 2026-12-22T14:03:53Z
+- [Deleting legacy Java client from TensorFlow main repository](https://github.com/tensorflow/tensorflow/issues/58424) — updated 2026-12-22T14:01:35Z
 
 ## rust-lang/rust
 
-- [[ICE]: broken MIR (Unsize coercion on Pin<Box<async block>>) in surrealdb-core 4.1.2 on wasm32-unknown-unknown with +atomics](https://github.com/rust-lang/rust/issues/167997) — updated 2026-12-21T17:54:46Z
-- [`UdpSocket::recv_from` and `peek_from` read uninitialised memory when `recvfrom` returns no address](https://github.com/rust-lang/rust/issues/167352) — updated 2026-12-21T17:34:33Z
-- [Macros with the identifier of a tool name can be re-exported publicly](https://github.com/rust-lang/rust/issues/167780) — updated 2026-12-21T17:18:53Z
+- [Dependency Dashboard](https://github.com/rust-lang/rust/issues/134129) — updated 2026-12-22T15:45:55Z
+- [`std::sys::fs::windows::get_path_fallback` does not handle harddisk volumes with numbers >= 10](https://github.com/rust-lang/rust/issues/168017) — updated 2026-12-22T14:55:47Z
+- [Support incr comp for ThinLTO without requiring frontend incremental comp](https://github.com/rust-lang/rust/issues/168049) — updated 2026-12-22T14:55:00Z
 
 ## nodejs/node
 
-- [`node --run` on Windows: every `%` in a positional argument reaches the script as `^%`](https://github.com/nodejs/node/issues/68360) — updated 2026-12-21T15:56:57Z
-- [SIGILL on a valid instruction in Wasm code called from a worker thread (v26.6.0, macOS arm64)](https://github.com/nodejs/node/issues/67467) — updated 2026-12-21T14:54:07Z
-- [Node.js QUIC Team Meeting 2026-12-24](https://github.com/nodejs/node/issues/68379) — updated 2026-12-21T14:46:15Z
+- [fs.cp and fs.cpSync delete the existing destination file when the copy fails](https://github.com/nodejs/node/issues/68521) — updated 2026-12-22T14:33:12Z
+- [http: NO_PROXY does not match 'localhost.', '[::1]' or IPv4-mapped loopback](https://github.com/nodejs/node/issues/66853) — updated 2026-12-22T13:42:17Z
+- [Node.js MSI install fails on Windows 11 due to Smart App Control blocking custom action DLL (Error 1723)](https://github.com/nodejs/node/issues/63005) — updated 2026-12-22T12:22:12Z
 
 ## golang/go
 
-- [x/crypto/ssh: ssh client hangs on waitting for the openConfirm message.](https://github.com/golang/go/issues/50604) — updated 2026-12-21T17:45:05Z
-- [go/analysis,x/tools/go/packages: identify test-only packages](https://github.com/golang/go/issues/65749) — updated 2026-12-21T17:33:25Z
-- [os: error comparison in Root consistency tests](https://github.com/golang/go/issues/83055) — updated 2026-12-21T17:32:24Z
+- [x/tools/go/analysis: dynamically check for unwanted AST mutations during analyzer.Run](https://github.com/golang/go/issues/68735) — updated 2026-12-22T15:48:09Z
+- [proposal: Type-level Typed Tags](https://github.com/golang/go/issues/84281) — updated 2026-12-22T15:43:00Z
+- [net/http: HTTP/2 server reads unencrypted (h2c) connections without a buffer](https://github.com/golang/go/issues/84293) — updated 2026-12-22T15:36:53Z
 
 ## llvm/llvm-project
 
-- [[llvm-strip][COFF] llvm-strip silently corrupts ICO files, expanding a 4 KB favicon to 771 MiB](https://github.com/llvm/llvm-project/issues/254992) — updated 2026-12-21T17:47:44Z
-- [[libc][math] Add roundf80 function for float80 type](https://github.com/llvm/llvm-project/issues/254991) — updated 2026-12-21T17:45:22Z
-- [cpp preprocessing yields different results than gcc](https://github.com/llvm/llvm-project/issues/10670) — updated 2026-12-21T17:42:56Z
+- [[flang] DATA initialization silently skipped when a subscript or implied-DO bound cannot be folded](https://github.com/llvm/llvm-project/issues/254250) — updated 2026-12-22T15:52:01Z
+- [[LoopIdiomRecognize] LoopIdiom CRC table lookup loads from a poison address](https://github.com/llvm/llvm-project/issues/255193) — updated 2026-12-22T15:48:18Z
+- [[RISCV] Assertion for identical source registers when splitting PseudoSD_RV32_OPT](https://github.com/llvm/llvm-project/issues/255301) — updated 2026-12-22T15:30:30Z
 
 ## mozilla/gecko-dev
 
