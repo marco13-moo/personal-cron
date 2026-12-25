@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-24
+# Open-source issue digest — 2026-12-25
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,27 +10,27 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [hwdb: Add ACCEL_MOUNT_MATRIX for Minisforum V3 (SMOCF05 / SMO8B30)](https://github.com/systemd/systemd/issues/45604) — updated 2026-12-24T14:55:29Z
-- [Early TPM SRK Setup skipped, unmet condition](https://github.com/systemd/systemd/issues/45599) — updated 2026-12-24T14:06:08Z
-- [udev: `TAGS==` fails to match parent device's sticky tags after an intervening event (regression since v253)](https://github.com/systemd/systemd/issues/45597) — updated 2026-12-24T09:45:21Z
+- [bus-unit-util / dbus-execute: RestrictNamespaces="" inverted to deny-all, repeated -p bitmask properties overwrite instead of merging, and bus_append_capabilities misses r == 0](https://github.com/systemd/systemd/issues/45610) — updated 2026-12-25T05:56:41Z
+- [Specifier for configuration directory root in `tmpfiles.d(5)`](https://github.com/systemd/systemd/issues/45614) — updated 2026-12-25T00:38:13Z
+- [When NoNewPrivileges=yes, CAP_SETUID is removed](https://github.com/systemd/systemd/issues/44778) — updated 2026-12-24T23:11:54Z
 
 ## containerd/containerd
 
+- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-25T06:40:13Z
+- [client: Task.Checkpoint with an image path still builds a checkpoint image for runtimes other than io.containerd.runc.v2](https://github.com/containerd/containerd/issues/14843) — updated 2026-12-25T04:22:11Z
 - [runc shim: Stats reports the init process's leaf cgroup instead of the container cgroup root](https://github.com/containerd/containerd/issues/14858) — updated 2026-12-24T04:08:41Z
-- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-23T21:59:18Z
-- [remotes/docker: pushWriter leaks the upload request when Close() runs before the first Write](https://github.com/containerd/containerd/issues/14628) — updated 2026-12-23T21:38:27Z
 
 ## omacom/omarchy
 
-- [Intel BE200 (iwlwifi/iwlmld) Wi-Fi dead after s2idle resume on Lenovo Yoga Pro 7 14IAH10 (Yoga Pro 7i Aura Edition)](https://github.com/omacom/omarchy/issues/24320) — updated 2026-12-24T15:32:35Z
-- [Shell dock/AppGrid: touchscreen taps and single-finger scrolling broken by preventStealing](https://github.com/omacom/omarchy/issues/24485) — updated 2026-12-24T15:32:15Z
-- [IPU7 camera: USB-IO bridge drops out when ov08x40 powers up on Dell XPS 14 DA14260, on every kernel and BIOS 1.12.0](https://github.com/omacom/omarchy/issues/17357) — updated 2026-12-24T15:27:43Z
+- [Plugin hot-reload never picks up changed plugin code (stale QML component cache)](https://github.com/omacom/omarchy/issues/6981) — updated 2026-12-25T15:42:46Z
+- [ASUS Zenbook 14 UX3480QA: USB-C charger plugged in during deep sleep not detected after resume until replugged](https://github.com/omacom/omarchy/issues/24633) — updated 2026-12-25T15:40:22Z
+- [omarchy webapp remove / tui remove delete any same-named .desktop launcher, even one that is not a web app or TUI](https://github.com/omacom/omarchy/issues/22355) — updated 2026-12-25T15:40:08Z
 
 ## microsoft/vscode
 
-- [Remote agent host: fast terminal output over a tunnel closes the whole connection repeatedly (backlogLimitExceeded)](https://github.com/microsoft/vscode/issues/350548) — updated 2026-12-24T15:16:25Z
-- [Copilot Autocomplete with local / custom models](https://github.com/microsoft/vscode/issues/263535) — updated 2026-12-24T15:02:07Z
-- [Sessions are filtered out of the list in a remote window: working directories are compared without unwrapping their agent-host URIs](https://github.com/microsoft/vscode/issues/330979) — updated 2026-12-24T14:58:38Z
+- [Chat “Insert into Terminal” executes multiline PowerShell input](https://github.com/microsoft/vscode/issues/354745) — updated 2026-12-25T15:17:41Z
+- [Setting to load restored editor tabs on startup (off / most recent N / all)](https://github.com/microsoft/vscode/issues/354857) — updated 2026-12-25T15:03:30Z
+- [Open in VS Code from Agents creates a second WSL dev container](https://github.com/microsoft/vscode/issues/349830) — updated 2026-12-25T14:51:52Z
 
 ## google/googletest
 
@@ -40,15 +40,15 @@ _No qualifying open issues._
 
 ## facebook/react
 
-- [Bug: useDeferredValue stays on the old value forever when an error retry is thrown away](https://github.com/react/react/issues/38928) — updated 2026-12-24T06:38:03Z
-- [[react-compiler-runtime]: dist/index.js ships top-level "use no memo"; directive triggering bundler MODULE_LEVEL_DIRECTIVE warnings](https://github.com/react/react/issues/38691) — updated 2026-12-24T05:08:04Z
-- [[Compiler Bug]: output calls `Symbol.for` unguarded, so a module-level binding named `Symbol` breaks every compiled function in that file](https://github.com/react/react/issues/38892) — updated 2026-12-24T05:02:25Z
+- [[React 19] revive `react-test-renderer`](https://github.com/react/react/issues/30551) — updated 2026-12-25T15:06:42Z
+- [[Compiler Bug]: Post Increment Assignment Compiling to Pre Increment Assignment](https://github.com/react/react/issues/35205) — updated 2026-12-25T11:06:39Z
+- [[DevTools] Inspecting objects with a "hasOwnProperty" key crashes hydrate() in props inspection](https://github.com/react/react/issues/38935) — updated 2026-12-25T07:28:33Z
 
 ## openai/openai-python
 
-- [Feature: public serializable pagination checkpoints for resumable batch workflows](https://github.com/openai/openai-python/issues/4392) — updated 2026-12-24T04:27:54Z
-- [Add ``__reduce__`` method to Exception types](https://github.com/openai/openai-python/issues/2629) — updated 2026-12-23T17:28:34Z
-- [Responses stream event parsing tries all 59 union members per event (~40µs/event, ~80ms CPU per 2k-token response)](https://github.com/openai/openai-python/issues/4445) — updated 2026-12-23T16:42:01Z
+- [Assistants streaming: tool-call created/done lifecycle breaks across run steps; get_final_run_steps() returns stale in_progress steps](https://github.com/openai/openai-python/issues/4542) — updated 2026-12-25T02:12:14Z
+- [Streaming tool calls: a provider that repeats `id` or `function.name` in a later delta gets them concatenated (id becomes "call_scall_s")](https://github.com/openai/openai-python/issues/4420) — updated 2026-12-24T18:25:59Z
+- [chat.completions.stream() crashes with ValueError: EOF while parsing a value on leading whitespace in strict function tool call arguments](https://github.com/openai/openai-python/issues/4308) — updated 2026-12-24T18:23:31Z
 
 ## nasa/openmct
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [tf.math.erf returns NaN for very large finite float64 inputs instead of saturating to +/-1](https://github.com/tensorflow/tensorflow/issues/124773) — updated 2026-12-24T15:19:56Z
-- [tf.raw_ops.Cast(Truncate=True)` from `double` to `complex64` returns a power of two for every input](https://github.com/tensorflow/tensorflow/issues/131655) — updated 2026-12-24T08:50:27Z
-- [tf.meshgrid silently corrupts non-bool inputs to bool when the first input is bool](https://github.com/tensorflow/tensorflow/issues/131649) — updated 2026-12-24T02:29:22Z
+- [[XLA] MirrorPad uses TF_RET_CHECK for user padding bounds, raising InternalError instead of InvalidArgumentError](https://github.com/tensorflow/tensorflow/issues/131707) — updated 2026-12-25T08:48:38Z
+- [tf.signal.frame does not validate frame_step > 0 (silently returns empty tensor for negative step, crashes GatherV2 when N < L, emits NumPy RuntimeWarning for step=0)](https://github.com/tensorflow/tensorflow/issues/131706) — updated 2026-12-25T08:47:37Z
+- [LinearOperatorTridiag.__init__ raises bare IndexError on empty sequence and fails to validate sequence dtypes and compact shape](https://github.com/tensorflow/tensorflow/issues/131705) — updated 2026-12-25T08:46:37Z
 
 ## rust-lang/rust
 
-- [Incremental ThinLTO doesn't reuse unchanged CGUs originating form upstream crates](https://github.com/rust-lang/rust/issues/158955) — updated 2026-12-24T15:35:16Z
-- [asm! needs a `noalignstack` option.](https://github.com/rust-lang/rust/issues/168147) — updated 2026-12-24T15:17:46Z
-- [Crate hash changes when only a comment or cfg'd-out code changes](https://github.com/rust-lang/rust/issues/168154) — updated 2026-12-24T15:17:04Z
+- [[ICE]: `shouldn't have created a ValTree for pattern_type!(...)`](https://github.com/rust-lang/rust/issues/167478) — updated 2026-12-25T15:36:07Z
+- [When a macro is defined in one crate, invoked in 2nd crate to define 2nd macro, which is invoked in 3rd crate, the edition is incorrect.](https://github.com/rust-lang/rust/issues/168204) — updated 2026-12-25T15:21:15Z
+- [Support CGU reuse testing for post-LTO artifacts for incremental ThinLTO](https://github.com/rust-lang/rust/issues/168164) — updated 2026-12-25T15:13:04Z
 
 ## nodejs/node
 
-- [ci: intermittent HTTP 429 errors when downloading the nodejs/node archive during job setup](https://github.com/nodejs/node/issues/68398) — updated 2026-12-24T14:58:05Z
-- [v24.x: `ArrayBuffer.isView()` returns false for a DataView once optimized by TurboFan (please cherry-pick V8 0a1b49ff47fd)](https://github.com/nodejs/node/issues/68561) — updated 2026-12-24T14:56:25Z
-- [`Buffer.concat` and `Buffer.copy` silently produce invalid results when the operation involves indices equal or greater than 2^32](https://github.com/nodejs/node/issues/55422) — updated 2026-12-24T14:54:23Z
+- [sqlite: should `Database` close its connection on garbage collection?](https://github.com/nodejs/node/issues/67427) — updated 2026-12-25T10:57:33Z
+- [https.Agent and tls.connect silently ignore the blockList option](https://github.com/nodejs/node/issues/68595) — updated 2026-12-25T07:29:30Z
+- [build: V8's x64 SIMD code is not compiled in because `-msse3` is missing](https://github.com/nodejs/node/issues/68592) — updated 2026-12-25T03:50:43Z
 
 ## golang/go
 
-- [x/tools/gopls: textDocument/references omits call site when queried on generic method via type alias](https://github.com/golang/go/issues/84340) — updated 2026-12-24T13:58:51Z
-- [x/tools/gopls: fails to find references of generic func field](https://github.com/golang/go/issues/75096) — updated 2026-12-24T13:58:50Z
-- [cmd/compile: escape analysis miscompiles closure capture by value in switch/select](https://github.com/golang/go/issues/84342) — updated 2026-12-24T13:52:22Z
+- [cmd/compile: runtime.Caller reports <autogenerated>:1 for package-level initializers once a package has more than 1000 of them](https://github.com/golang/go/issues/84368) — updated 2026-12-25T14:07:28Z
+- [net/url: ResolveReference does not preserve OmitHost from base URL](https://github.com/golang/go/issues/84366) — updated 2026-12-25T14:07:27Z
+- [x/pkgsite: package removal request for github.com/juanjiTech/jframe](https://github.com/golang/go/issues/84360) — updated 2026-12-25T12:43:17Z
 
 ## llvm/llvm-project
 
-- [[fuzzer-found] [FunctionAttrs] `initializes` is inferred through a caught `invoke`, and DSE deletes a live store](https://github.com/llvm/llvm-project/issues/256076) — updated 2026-12-24T15:35:40Z
-- [[fuzzer-found] [LAA] Stores to one invariant address, directly and through a phi, are reported as safe; C program miscompiled at -O2](https://github.com/llvm/llvm-project/issues/256077) — updated 2026-12-24T15:35:38Z
-- [[fuzzer-found] [GVN] Scalar PRE reuses the result of a read-only call past a store, C program with strlen miscompiled at -O2](https://github.com/llvm/llvm-project/issues/256075) — updated 2026-12-24T15:35:17Z
+- [Clang Format AlignConsecutiveAssignments breaks based on line length and/or identifier length](https://github.com/llvm/llvm-project/issues/44733) — updated 2026-12-25T15:34:54Z
+- [[flang] Section of an assumed-size TYPE(*) array passed as an actual argument: no diagnostic, wrong elements passed](https://github.com/llvm/llvm-project/issues/256298) — updated 2026-12-25T15:29:53Z
+- [clang-format formats __declspec(dllimport) weirdly](https://github.com/llvm/llvm-project/issues/28514) — updated 2026-12-25T15:28:05Z
 
 ## mozilla/gecko-dev
 
