@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-25
+# Open-source issue digest — 2026-12-26
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,45 +10,45 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [bus-unit-util / dbus-execute: RestrictNamespaces="" inverted to deny-all, repeated -p bitmask properties overwrite instead of merging, and bus_append_capabilities misses r == 0](https://github.com/systemd/systemd/issues/45610) — updated 2026-12-25T05:56:41Z
-- [Specifier for configuration directory root in `tmpfiles.d(5)`](https://github.com/systemd/systemd/issues/45614) — updated 2026-12-25T00:38:13Z
-- [When NoNewPrivileges=yes, CAP_SETUID is removed](https://github.com/systemd/systemd/issues/44778) — updated 2026-12-24T23:11:54Z
+- [Early TPM SRK Setup skipped, unmet condition](https://github.com/systemd/systemd/issues/45599) — updated 2026-12-26T14:47:44Z
+- [SocketBindAllow=/SocketBindDeny= silently stop being enforced after daemon-reload](https://github.com/systemd/systemd/issues/45630) — updated 2026-12-25T23:55:36Z
+- [Possible regression in systemd 263: UUID-based IMSM RAID mount fails during boot, causing emergency mode](https://github.com/systemd/systemd/issues/45625) — updated 2026-12-25T22:42:38Z
 
 ## containerd/containerd
 
-- [CRI: pauseless pods](https://github.com/containerd/containerd/issues/14106) — updated 2026-12-25T06:40:13Z
-- [client: Task.Checkpoint with an image path still builds a checkpoint image for runtimes other than io.containerd.runc.v2](https://github.com/containerd/containerd/issues/14843) — updated 2026-12-25T04:22:11Z
-- [runc shim: Stats reports the init process's leaf cgroup instead of the container cgroup root](https://github.com/containerd/containerd/issues/14858) — updated 2026-12-24T04:08:41Z
+- [[pauseless] Completed/stopped pods keep containerd-shim-sandboxed-runc-v2 alive until RemovePodSandbox (~6 MB PSS and 4 containerd FDs per pod)](https://github.com/containerd/containerd/issues/14883) — updated 2026-12-26T04:51:34Z
+- [ci: runsc (gVisor) integration (cgroupfs) flakes in critest.sh cleanup with "Device or resource busy"](https://github.com/containerd/containerd/issues/14881) — updated 2026-12-26T04:02:09Z
+- [[pauseless] shim delete logs "failed to read init pid file" warning on every sandbox teardown](https://github.com/containerd/containerd/issues/14879) — updated 2026-12-26T02:52:42Z
 
 ## omacom/omarchy
 
-- [Plugin hot-reload never picks up changed plugin code (stale QML component cache)](https://github.com/omacom/omarchy/issues/6981) — updated 2026-12-25T15:42:46Z
-- [ASUS Zenbook 14 UX3480QA: USB-C charger plugged in during deep sleep not detected after resume until replugged](https://github.com/omacom/omarchy/issues/24633) — updated 2026-12-25T15:40:22Z
-- [omarchy webapp remove / tui remove delete any same-named .desktop launcher, even one that is not a web app or TUI](https://github.com/omacom/omarchy/issues/22355) — updated 2026-12-25T15:40:08Z
+- [ASUS Zenbook 14 UX3480QA: USB-C charger plugged in during deep sleep not detected after resume until replugged](https://github.com/omacom/omarchy/issues/24633) — updated 2026-12-26T14:50:04Z
+- [Stable mirror still ships vulkan-intel 26.3.1, which hangs the GPU on Intel Gen9 (26.3.3 holds)](https://github.com/omacom/omarchy/issues/24824) — updated 2026-12-26T14:46:15Z
+- [Snapdragon X (Zenbook 14 UX3480QA, X1P-42-100): sustained slowdown in a paced loop with the performance profile's uclamp.min=1024](https://github.com/omacom/omarchy/issues/24396) — updated 2026-12-26T14:45:43Z
 
 ## microsoft/vscode
 
-- [Chat “Insert into Terminal” executes multiline PowerShell input](https://github.com/microsoft/vscode/issues/354745) — updated 2026-12-25T15:17:41Z
-- [Setting to load restored editor tabs on startup (off / most recent N / all)](https://github.com/microsoft/vscode/issues/354857) — updated 2026-12-25T15:03:30Z
-- [Open in VS Code from Agents creates a second WSL dev container](https://github.com/microsoft/vscode/issues/349830) — updated 2026-12-25T14:51:52Z
+- [[RFC] Remote - WSL: End-to-End Runtime Failure Detection, Diagnostics, Failure Classification, and Safe Recovery](https://github.com/microsoft/vscode/issues/354903) — updated 2026-12-26T14:48:03Z
+- [Disable overview ruler entirely](https://github.com/microsoft/vscode/issues/85418) — updated 2026-12-26T14:45:23Z
+- [[RFC] Smart Extensions: Context-Aware Project Toolchain Discovery, Provisioning, and Lifecycle Management](https://github.com/microsoft/vscode/issues/354901) — updated 2026-12-26T14:19:43Z
 
 ## google/googletest
 
-- [SEH '__try' is not supported on this target](https://github.com/google/googletest/issues/3804) — updated 2026-12-24T08:08:19Z
-- [[Bug]: `googletest-output-test` fails](https://github.com/google/googletest/issues/4720) — updated 2026-12-23T20:03:38Z
-- [::testing::Test::RecordProperty adding child elements instead of testcase attributes in the output XML](https://github.com/google/googletest/issues/2989) — updated 2026-12-23T13:12:11Z
+- [[Bug]: CMake ignores explicit CMAKE_CXX_EXTENSIONS=ON](https://github.com/google/googletest/issues/5215) — updated 2026-12-26T07:41:56Z
+- [MatchesRegEx doesn't seem to work.](https://github.com/google/googletest/issues/3084) — updated 2026-12-26T03:00:15Z
+- [Easily parsable test list](https://github.com/google/googletest/issues/3822) — updated 2026-12-25T21:48:31Z
 
 ## facebook/react
 
-- [[React 19] revive `react-test-renderer`](https://github.com/react/react/issues/30551) — updated 2026-12-25T15:06:42Z
-- [[Compiler Bug]: Post Increment Assignment Compiling to Pre Increment Assignment](https://github.com/react/react/issues/35205) — updated 2026-12-25T11:06:39Z
-- [[DevTools] Inspecting objects with a "hasOwnProperty" key crashes hydrate() in props inspection](https://github.com/react/react/issues/38935) — updated 2026-12-25T07:28:33Z
+- [[eslint-plugin-react-hooks] rules-of-hooks falsely flags use() inside try/finally without catch (and in finally blocks)](https://github.com/react/react/issues/38951) — updated 2026-12-26T14:24:53Z
+- [[React Refresh] Stack overflow or huge redundant fullKey for cyclic custom Hook signatures](https://github.com/react/react/issues/38950) — updated 2026-12-26T14:24:43Z
+- [Bug: react-refresh doesn't preserve names of functions defined in an object](https://github.com/react/react/issues/36769) — updated 2026-12-26T14:09:18Z
 
 ## openai/openai-python
 
+- [chat.completions.stream() crashes with ValueError: EOF while parsing a value on leading whitespace in strict function tool call arguments](https://github.com/openai/openai-python/issues/4308) — updated 2026-12-25T19:22:34Z
 - [Assistants streaming: tool-call created/done lifecycle breaks across run steps; get_final_run_steps() returns stale in_progress steps](https://github.com/openai/openai-python/issues/4542) — updated 2026-12-25T02:12:14Z
 - [Streaming tool calls: a provider that repeats `id` or `function.name` in a later delta gets them concatenated (id becomes "call_scall_s")](https://github.com/openai/openai-python/issues/4420) — updated 2026-12-24T18:25:59Z
-- [chat.completions.stream() crashes with ValueError: EOF while parsing a value on leading whitespace in strict function tool call arguments](https://github.com/openai/openai-python/issues/4308) — updated 2026-12-24T18:23:31Z
 
 ## nasa/openmct
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
+- [DiagPartOp::Compute omits `num_dims > 0` check, silently accepting 0-D scalar in Eager while SetShapeFn/tf.function/XLA reject it](https://github.com/tensorflow/tensorflow/issues/131696) — updated 2026-12-26T12:08:51Z
+- [tf.ensure_shape(x, None) succeeds in Eager but crashes inside @tf.function / XLA with `ValueError: Shape must be rank -1`](https://github.com/tensorflow/tensorflow/issues/131695) — updated 2026-12-26T12:03:59Z
 - [[XLA] MirrorPad uses TF_RET_CHECK for user padding bounds, raising InternalError instead of InvalidArgumentError](https://github.com/tensorflow/tensorflow/issues/131707) — updated 2026-12-25T08:48:38Z
-- [tf.signal.frame does not validate frame_step > 0 (silently returns empty tensor for negative step, crashes GatherV2 when N < L, emits NumPy RuntimeWarning for step=0)](https://github.com/tensorflow/tensorflow/issues/131706) — updated 2026-12-25T08:47:37Z
-- [LinearOperatorTridiag.__init__ raises bare IndexError on empty sequence and fails to validate sequence dtypes and compact shape](https://github.com/tensorflow/tensorflow/issues/131705) — updated 2026-12-25T08:46:37Z
 
 ## rust-lang/rust
 
-- [[ICE]: `shouldn't have created a ValTree for pattern_type!(...)`](https://github.com/rust-lang/rust/issues/167478) — updated 2026-12-25T15:36:07Z
-- [When a macro is defined in one crate, invoked in 2nd crate to define 2nd macro, which is invoked in 3rd crate, the edition is incorrect.](https://github.com/rust-lang/rust/issues/168204) — updated 2026-12-25T15:21:15Z
-- [Support CGU reuse testing for post-LTO artifacts for incremental ThinLTO](https://github.com/rust-lang/rust/issues/168164) — updated 2026-12-25T15:13:04Z
+- [`warn(path_statements)` triggers when using constants to limit values of `const usize`](https://github.com/rust-lang/rust/issues/98800) — updated 2026-12-26T14:53:40Z
+- [Support CGU reuse testing for post-LTO artifacts for incremental ThinLTO](https://github.com/rust-lang/rust/issues/168164) — updated 2026-12-26T14:52:56Z
+- [`unreachable_code` detection and/or lint seems broken](https://github.com/rust-lang/rust/issues/126808) — updated 2026-12-26T14:52:50Z
 
 ## nodejs/node
 
-- [sqlite: should `Database` close its connection on garbage collection?](https://github.com/nodejs/node/issues/67427) — updated 2026-12-25T10:57:33Z
-- [https.Agent and tls.connect silently ignore the blockList option](https://github.com/nodejs/node/issues/68595) — updated 2026-12-25T07:29:30Z
-- [build: V8's x64 SIMD code is not compiled in because `-msse3` is missing](https://github.com/nodejs/node/issues/68592) — updated 2026-12-25T03:50:43Z
+- [TLS-PSK client not connecting](https://github.com/nodejs/node/issues/68610) — updated 2026-12-26T13:15:58Z
+- [child_process: execFile ignores killSignal when aborted via AbortSignal](https://github.com/nodejs/node/issues/68607) — updated 2026-12-26T12:35:05Z
+- [Expose the module syntax detection of ambiguous files (`containsModuleSyntax`)](https://github.com/nodejs/node/issues/68606) — updated 2026-12-26T12:17:35Z
 
 ## golang/go
 
-- [cmd/compile: runtime.Caller reports <autogenerated>:1 for package-level initializers once a package has more than 1000 of them](https://github.com/golang/go/issues/84368) — updated 2026-12-25T14:07:28Z
-- [net/url: ResolveReference does not preserve OmitHost from base URL](https://github.com/golang/go/issues/84366) — updated 2026-12-25T14:07:27Z
-- [x/pkgsite: package removal request for github.com/juanjiTech/jframe](https://github.com/golang/go/issues/84360) — updated 2026-12-25T12:43:17Z
+- [compress/zlib: (*Writer).Close panics with nil pointer dereference on a second call](https://github.com/golang/go/issues/84378) — updated 2026-12-26T14:53:20Z
+- [math/big: (*Int).SetString is quadratic in the number of decimal digits](https://github.com/golang/go/issues/84375) — updated 2026-12-26T14:47:16Z
+- [x/tools/gopls: "Inline variable" on type-switch variable emits v.(type) outside type switch](https://github.com/golang/go/issues/84374) — updated 2026-12-26T13:26:59Z
 
 ## llvm/llvm-project
 
-- [Clang Format AlignConsecutiveAssignments breaks based on line length and/or identifier length](https://github.com/llvm/llvm-project/issues/44733) — updated 2026-12-25T15:34:54Z
-- [[flang] Section of an assumed-size TYPE(*) array passed as an actual argument: no diagnostic, wrong elements passed](https://github.com/llvm/llvm-project/issues/256298) — updated 2026-12-25T15:29:53Z
-- [clang-format formats __declspec(dllimport) weirdly](https://github.com/llvm/llvm-project/issues/28514) — updated 2026-12-25T15:28:05Z
+- [AlignConsecutiveAssignments interferes with UseTab: ForIndentation (indents with spaces instead)](https://github.com/llvm/llvm-project/issues/37267) — updated 2026-12-26T14:46:56Z
+- [[ValueTracking] Add coverage to make sure `computeKnownFPClass` treats the **inverted** quiet-bit for legacy mips NaN correctly](https://github.com/llvm/llvm-project/issues/256331) — updated 2026-12-26T14:44:28Z
+- [Clang-format: wrapping function parameters fails when the last parameter is anonymous](https://github.com/llvm/llvm-project/issues/56115) — updated 2026-12-26T14:40:35Z
 
 ## mozilla/gecko-dev
 
