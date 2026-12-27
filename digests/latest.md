@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-26
+# Open-source issue digest — 2026-12-27
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,51 +10,51 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [Early TPM SRK Setup skipped, unmet condition](https://github.com/systemd/systemd/issues/45599) — updated 2026-12-26T14:47:44Z
-- [SocketBindAllow=/SocketBindDeny= silently stop being enforced after daemon-reload](https://github.com/systemd/systemd/issues/45630) — updated 2026-12-25T23:55:36Z
-- [Possible regression in systemd 263: UUID-based IMSM RAID mount fails during boot, causing emergency mode](https://github.com/systemd/systemd/issues/45625) — updated 2026-12-25T22:42:38Z
+- [nspawn: `--inaccessible=` doesn't work with `--private-users=managed`](https://github.com/systemd/systemd/issues/45649) — updated 2026-12-26T22:47:16Z
+- [unprivileged containers (mountfsd + nsresourced) should be rebootable](https://github.com/systemd/systemd/issues/45648) — updated 2026-12-26T22:34:03Z
+- [`--oom-score-adjust=` does not work with `--private-users=managed`](https://github.com/systemd/systemd/issues/45645) — updated 2026-12-26T22:13:39Z
 
 ## containerd/containerd
 
-- [[pauseless] Completed/stopped pods keep containerd-shim-sandboxed-runc-v2 alive until RemovePodSandbox (~6 MB PSS and 4 containerd FDs per pod)](https://github.com/containerd/containerd/issues/14883) — updated 2026-12-26T04:51:34Z
-- [ci: runsc (gVisor) integration (cgroupfs) flakes in critest.sh cleanup with "Device or resource busy"](https://github.com/containerd/containerd/issues/14881) — updated 2026-12-26T04:02:09Z
-- [[pauseless] shim delete logs "failed to read init pid file" warning on every sandbox teardown](https://github.com/containerd/containerd/issues/14879) — updated 2026-12-26T02:52:42Z
+- [pkg/timeout: Zero and Negative Timeouts Cause Immediate `context.DeadlineExceeded` in `WithContext`](https://github.com/containerd/containerd/issues/14892) — updated 2026-12-27T09:24:51Z
+- [pkg/timeout: Data Race on Unsynchronized Exported Global `DefaultTimeout`](https://github.com/containerd/containerd/issues/14891) — updated 2026-12-27T09:24:49Z
+- [docs: replace broken link for passwordless SSH in contrib/ansible/README.md](https://github.com/containerd/containerd/issues/14889) — updated 2026-12-27T04:00:49Z
 
 ## omacom/omarchy
 
-- [ASUS Zenbook 14 UX3480QA: USB-C charger plugged in during deep sleep not detected after resume until replugged](https://github.com/omacom/omarchy/issues/24633) — updated 2026-12-26T14:50:04Z
-- [Stable mirror still ships vulkan-intel 26.3.1, which hangs the GPU on Intel Gen9 (26.3.3 holds)](https://github.com/omacom/omarchy/issues/24824) — updated 2026-12-26T14:46:15Z
-- [Snapdragon X (Zenbook 14 UX3480QA, X1P-42-100): sustained slowdown in a paced loop with the performance profile's uclamp.min=1024](https://github.com/omacom/omarchy/issues/24396) — updated 2026-12-26T14:45:43Z
+- [ASUS Zenbook A16 UX3607OA: keyboard backlight pulses by itself after every suspend until it is switched off and on](https://github.com/omacom/omarchy/issues/25046) — updated 2026-12-27T14:57:54Z
+- [omarchy-debug hides Upload log when ICMP is filtered but HTTPS works](https://github.com/omacom/omarchy/issues/25056) — updated 2026-12-27T14:31:58Z
+- [omarchy-battery-limit reports unsupported on Framework laptops because cros_charge_control requires probe_with_fwk_charge_control=Y](https://github.com/omacom/omarchy/issues/24952) — updated 2026-12-27T13:33:13Z
 
 ## microsoft/vscode
 
-- [[RFC] Remote - WSL: End-to-End Runtime Failure Detection, Diagnostics, Failure Classification, and Safe Recovery](https://github.com/microsoft/vscode/issues/354903) — updated 2026-12-26T14:48:03Z
-- [Disable overview ruler entirely](https://github.com/microsoft/vscode/issues/85418) — updated 2026-12-26T14:45:23Z
-- [[RFC] Smart Extensions: Context-Aware Project Toolchain Discovery, Provisioning, and Lifecycle Management](https://github.com/microsoft/vscode/issues/354901) — updated 2026-12-26T14:19:43Z
+- [Improve visibility of GitHub Actions workflow configuration errors in VS Code](https://github.com/microsoft/vscode/issues/354961) — updated 2026-12-27T15:19:47Z
+- [GitHub Copilot troubleshooting and repository context visibility in Visual Studio Code](https://github.com/microsoft/vscode/issues/354962) — updated 2026-12-27T15:12:27Z
+- [Feature Request: Command to collapse all File Nesting groups without collapsing folders](https://github.com/microsoft/vscode/issues/354960) — updated 2026-12-27T14:39:22Z
 
 ## google/googletest
 
+- [[Bug]: JSON report loses milliseconds in durations of 1000 seconds or more](https://github.com/google/googletest/issues/5229) — updated 2026-12-27T09:40:49Z
 - [[Bug]: CMake ignores explicit CMAKE_CXX_EXTENSIONS=ON](https://github.com/google/googletest/issues/5215) — updated 2026-12-26T07:41:56Z
 - [MatchesRegEx doesn't seem to work.](https://github.com/google/googletest/issues/3084) — updated 2026-12-26T03:00:15Z
-- [Easily parsable test list](https://github.com/google/googletest/issues/3822) — updated 2026-12-25T21:48:31Z
 
 ## facebook/react
 
-- [[eslint-plugin-react-hooks] rules-of-hooks falsely flags use() inside try/finally without catch (and in finally blocks)](https://github.com/react/react/issues/38951) — updated 2026-12-26T14:24:53Z
-- [[React Refresh] Stack overflow or huge redundant fullKey for cyclic custom Hook signatures](https://github.com/react/react/issues/38950) — updated 2026-12-26T14:24:43Z
-- [Bug: react-refresh doesn't preserve names of functions defined in an object](https://github.com/react/react/issues/36769) — updated 2026-12-26T14:09:18Z
+- [[DevTools] formatDataForPreview emits unbounded previews for long strings and Object(undefined) for iterables without size](https://github.com/react/react/issues/38957) — updated 2026-12-27T06:04:30Z
+- [Bug:](https://github.com/react/react/issues/37703) — updated 2026-12-26T22:05:56Z
+- [Bug: `useTransition` updates state ~17 seconds after File System API promise resolves](https://github.com/react/react/issues/37697) — updated 2026-12-26T20:06:16Z
 
 ## openai/openai-python
 
-- [chat.completions.stream() crashes with ValueError: EOF while parsing a value on leading whitespace in strict function tool call arguments](https://github.com/openai/openai-python/issues/4308) — updated 2026-12-25T19:22:34Z
-- [Assistants streaming: tool-call created/done lifecycle breaks across run steps; get_final_run_steps() returns stale in_progress steps](https://github.com/openai/openai-python/issues/4542) — updated 2026-12-25T02:12:14Z
-- [Streaming tool calls: a provider that repeats `id` or `function.name` in a later delta gets them concatenated (id becomes "call_scall_s")](https://github.com/openai/openai-python/issues/4420) — updated 2026-12-24T18:25:59Z
+- [Chat Completions streaming counts the first token’s logprob twice when a choice arrives in a later chunk](https://github.com/openai/openai-python/issues/4563) — updated 2026-12-27T15:19:37Z
+- [Async vector store batch uploads stall before the first request with max_concurrency=0](https://github.com/openai/openai-python/issues/4415) — updated 2026-12-27T13:31:41Z
+- [Flaky test: test_async_google_auth_cancellation_stops_waiting_on_trio imports packages inside its 0.3 s limit](https://github.com/openai/openai-python/issues/4562) — updated 2026-12-27T05:58:30Z
 
 ## nasa/openmct
 
+- [Replayed samples can hide telemetry rows](https://github.com/nasa/openmct/issues/8483) — updated 2026-12-27T08:58:36Z
 - [Telemetry table takes over half a second to open when a provider returns more rows than the size hint](https://github.com/nasa/openmct/issues/8482) — updated 2026-12-20T21:50:53Z
 - [Plan views crash when sourceMap names missing data keys](https://github.com/nasa/openmct/issues/8428) — updated 2026-12-19T12:59:40Z
-- [Add a "Copy Selected (Tab)" and "Copy Selected (CSV)" right click option for selected rows.](https://github.com/nasa/openmct/issues/8458) — updated 2026-12-19T12:56:38Z
 
 ## apache/kafka
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [DiagPartOp::Compute omits `num_dims > 0` check, silently accepting 0-D scalar in Eager while SetShapeFn/tf.function/XLA reject it](https://github.com/tensorflow/tensorflow/issues/131696) — updated 2026-12-26T12:08:51Z
-- [tf.ensure_shape(x, None) succeeds in Eager but crashes inside @tf.function / XLA with `ValueError: Shape must be rank -1`](https://github.com/tensorflow/tensorflow/issues/131695) — updated 2026-12-26T12:03:59Z
-- [[XLA] MirrorPad uses TF_RET_CHECK for user padding bounds, raising InternalError instead of InvalidArgumentError](https://github.com/tensorflow/tensorflow/issues/131707) — updated 2026-12-25T08:48:38Z
+- [Crash due to CHECK failure in Grappler RemoveIdentityTranspose (Node already exists) for ConjugateTranspose using TensorFlow C++ API on v2.22.0](https://github.com/tensorflow/tensorflow/issues/131792) — updated 2026-12-27T13:20:22Z
+- [Crash due to uncaught std::bad_alloc in SparseFillEmptyRows with negative dense_shape using TensorFlow C++ API on v2.22.0](https://github.com/tensorflow/tensorflow/issues/131791) — updated 2026-12-27T12:55:07Z
+- [Crash due to FPE (division by zero) in OpLevelCostEstimator::GetOutputSize for Conv2DBackpropFilter with zero strides using TensorFlow C++ API on v2.22.0](https://github.com/tensorflow/tensorflow/issues/131790) — updated 2026-12-27T12:37:39Z
 
 ## rust-lang/rust
 
-- [`warn(path_statements)` triggers when using constants to limit values of `const usize`](https://github.com/rust-lang/rust/issues/98800) — updated 2026-12-26T14:53:40Z
-- [Support CGU reuse testing for post-LTO artifacts for incremental ThinLTO](https://github.com/rust-lang/rust/issues/168164) — updated 2026-12-26T14:52:56Z
-- [`unreachable_code` detection and/or lint seems broken](https://github.com/rust-lang/rust/issues/126808) — updated 2026-12-26T14:52:50Z
+- [Missed optimization: redundant memcpy when destructuring a struct returned by an if expression](https://github.com/rust-lang/rust/issues/167925) — updated 2026-12-27T14:40:35Z
+- [`[unix_socket_ancillary_data]` `SocketAncillary::messages()` narrows provenance via `&libc::cmsghdr` (Stacked Borrows UB)](https://github.com/rust-lang/rust/issues/168237) — updated 2026-12-27T14:20:41Z
+- [SocketAncillary doesn't ensure the control buffer is aligned at least as much as cmsghdr](https://github.com/rust-lang/rust/issues/139861) — updated 2026-12-27T14:20:41Z
 
 ## nodejs/node
 
-- [TLS-PSK client not connecting](https://github.com/nodejs/node/issues/68610) — updated 2026-12-26T13:15:58Z
-- [child_process: execFile ignores killSignal when aborted via AbortSignal](https://github.com/nodejs/node/issues/68607) — updated 2026-12-26T12:35:05Z
-- [Expose the module syntax detection of ambiguous files (`containsModuleSyntax`)](https://github.com/nodejs/node/issues/68606) — updated 2026-12-26T12:17:35Z
+- [test: flaw in internal `test-error-reporter.js` and its tests?](https://github.com/nodejs/node/issues/68647) — updated 2026-12-27T14:30:20Z
+- [Support for importing bytes modules with `with { type: 'bytes' }`](https://github.com/nodejs/node/issues/68643) — updated 2026-12-27T10:42:08Z
+- [nodejs 26.8.2 fails to build with clang/LLVM](https://github.com/nodejs/node/issues/66076) — updated 2026-12-27T09:53:32Z
 
 ## golang/go
 
-- [compress/zlib: (*Writer).Close panics with nil pointer dereference on a second call](https://github.com/golang/go/issues/84378) — updated 2026-12-26T14:53:20Z
-- [math/big: (*Int).SetString is quadratic in the number of decimal digits](https://github.com/golang/go/issues/84375) — updated 2026-12-26T14:47:16Z
-- [x/tools/gopls: "Inline variable" on type-switch variable emits v.(type) outside type switch](https://github.com/golang/go/issues/84374) — updated 2026-12-26T13:26:59Z
+- [net: Interfaces() on NetBSD uses a syscall deprecated since 2018](https://github.com/golang/go/issues/84404) — updated 2026-12-27T15:01:06Z
+- [proposal: spec: add decimal float types (IEEE 754-2019)](https://github.com/golang/go/issues/19787) — updated 2026-12-27T15:00:24Z
+- [runtime: on darwin, released heap pages stay in the footprint after a fork](https://github.com/golang/go/issues/84403) — updated 2026-12-27T13:57:12Z
 
 ## llvm/llvm-project
 
-- [AlignConsecutiveAssignments interferes with UseTab: ForIndentation (indents with spaces instead)](https://github.com/llvm/llvm-project/issues/37267) — updated 2026-12-26T14:46:56Z
-- [[ValueTracking] Add coverage to make sure `computeKnownFPClass` treats the **inverted** quiet-bit for legacy mips NaN correctly](https://github.com/llvm/llvm-project/issues/256331) — updated 2026-12-26T14:44:28Z
-- [Clang-format: wrapping function parameters fails when the last parameter is anonymous](https://github.com/llvm/llvm-project/issues/56115) — updated 2026-12-26T14:40:35Z
+- [llvm.sh script is broken on Debian-based distros](https://github.com/llvm/llvm-project/issues/256616) — updated 2026-12-27T15:18:49Z
+- [[MLIR] The LLVM dialect exposes a result for `llvm.intr.coro.end` that fails LLVM IR export when returned](https://github.com/llvm/llvm-project/issues/256617) — updated 2026-12-27T15:10:49Z
+- [[mlir][vector] Unify masking in the Vector dialect](https://github.com/llvm/llvm-project/issues/239511) — updated 2026-12-27T15:10:26Z
 
 ## mozilla/gecko-dev
 
