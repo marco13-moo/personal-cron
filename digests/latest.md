@@ -1,4 +1,4 @@
-# Open-source issue digest — 2026-12-29
+# Open-source issue digest — 2026-12-30
 
 Recently updated open GitHub issues, excluding pull requests. Up to three per repository.
 
@@ -10,51 +10,51 @@ _No qualifying open issues._
 
 ## systemd/systemd
 
-- [[systemd-analyze verify] Stays silent on configuration errors](https://github.com/systemd/systemd/issues/45686) — updated 2026-12-29T11:40:58Z
-- [[systemd-analyze verify] warn when StartLimitIntervalSec/StartLimitBurst is unreachable](https://github.com/systemd/systemd/issues/45676) — updated 2026-12-29T10:57:58Z
-- [udev: `TAGS==` fails to match parent device's sticky tags after an intervening event (regression since v253)](https://github.com/systemd/systemd/issues/45597) — updated 2026-12-29T10:57:05Z
+- [vconsole-setup races with logind and may re-enable the VT keyboard in a graphical session](https://github.com/systemd/systemd/issues/45678) — updated 2026-12-30T14:48:53Z
+- [socket: a bare port in ListenStream= also selects the address family, depending on BindIPv6Only= and a sysctl](https://github.com/systemd/systemd/issues/45710) — updated 2026-12-30T10:57:12Z
+- [networkd: on-link default routes on point-to-point links are not recognized as default gateways](https://github.com/systemd/systemd/issues/45708) — updated 2026-12-30T09:16:49Z
 
 ## containerd/containerd
 
-- [CRI config migration drops `snapshotter` when a v2 config omits the `runtimes` table](https://github.com/containerd/containerd/issues/14911) — updated 2026-12-29T14:27:48Z
-- [Proposal: promote linux/loong64 to Tier 2 (release artifacts) by moving the release base image to Ubuntu 26.04 LTS](https://github.com/containerd/containerd/issues/14728) — updated 2026-12-29T12:50:21Z
-- [CRI: dropping a capability written with the `CAP_` prefix is silently ignored](https://github.com/containerd/containerd/issues/14902) — updated 2026-12-29T10:07:51Z
+- [pkg/timeout: Data Race on Unsynchronized Exported Global `DefaultTimeout`](https://github.com/containerd/containerd/issues/14891) — updated 2026-12-30T10:03:28Z
+- [Track the KEP-6061 OCI security profile implementation series](https://github.com/containerd/containerd/issues/14915) — updated 2026-12-29T23:43:23Z
+- [CRI: dropping a capability written with the `CAP_` prefix is silently ignored](https://github.com/containerd/containerd/issues/14902) — updated 2026-12-29T19:34:35Z
 
 ## omacom/omarchy
 
-- [Stranded-lock recovery never runs after a shell crash: zombies and the crash reporter count as another locker](https://github.com/omacom/omarchy/issues/17606) — updated 2026-12-29T16:22:25Z
-- [4.6.0: splash hold skips NVIDIA, so the displays blank between the boot splash and Hyprland](https://github.com/omacom/omarchy/issues/21918) — updated 2026-12-29T16:14:33Z
-- [`omarchy agent look theme` reports stock Starship wallpaper as unreadable on aarch64 (30 s timeout)](https://github.com/omacom/omarchy/issues/24508) — updated 2026-12-29T16:13:53Z
+- [overflowing text when search item too long](https://github.com/omacom/omarchy/issues/7294) — updated 2026-12-30T15:56:53Z
+- [SUPER+O does not exit fullscreen/maximized, so pop-out stays screen-sized](https://github.com/omacom/omarchy/issues/18690) — updated 2026-12-30T15:54:41Z
+- [Bar toggle reports success when the visibility flag update fails](https://github.com/omacom/omarchy/issues/19710) — updated 2026-12-30T15:51:55Z
 
 ## microsoft/vscode
 
-- [Open Markdown preview in a browser or save as HTML](https://github.com/microsoft/vscode/issues/336575) — updated 2026-12-29T16:29:15Z
-- [Copilot subagent fails to provision MySQL instance](https://github.com/microsoft/vscode/issues/354973) — updated 2026-12-29T16:20:54Z
-- [OSC52 unsupported in `code serve-web`](https://github.com/microsoft/vscode/issues/318254) — updated 2026-12-29T16:15:55Z
+- [Copilot Chat tool search fails with "Error fetching embeddings: 422" (MCP deferred tools can't load)](https://github.com/microsoft/vscode/issues/355172) — updated 2026-12-30T16:03:51Z
+- [fcitx5 IME composition underline not visible in 1.107+ (regression from 1.106.3) on Wayland](https://github.com/microsoft/vscode/issues/288027) — updated 2026-12-30T15:07:48Z
+- ["Request textDocument/documentColor failed" with NullReferenceException when editing XAML](https://github.com/microsoft/vscode/issues/355171) — updated 2026-12-30T14:58:40Z
 
 ## google/googletest
 
-- [[FR]: Support NO_COLOR/CLICOLOR_FORCE/FORCE_COLOR/CLICOLOR environment variables](https://github.com/google/googletest/issues/5244) — updated 2026-12-29T14:57:21Z
-- [[Bug]: Digit grouping in the global C++ locale produces invalid JSON reports](https://github.com/google/googletest/issues/5241) — updated 2026-12-29T07:33:23Z
-- [[Bug]: -Wunused-const-variable for kAlternatePathSeparatorString on Windows](https://github.com/google/googletest/issues/5239) — updated 2026-12-28T22:40:37Z
+- [MacOS test name generation with INSTATIATE_TEST_SUITE_P not resolving pointers on macos-latest image runner ](https://github.com/google/googletest/issues/4956) — updated 2026-12-30T13:39:27Z
+- [[FR]: Support NO_COLOR/CLICOLOR_FORCE/FORCE_COLOR/CLICOLOR environment variables](https://github.com/google/googletest/issues/5244) — updated 2026-12-30T09:36:18Z
+- [[Bug]: `--gtest_stream_result_to` kills the test binary with SIGPIPE when the server disconnects mid-run](https://github.com/google/googletest/issues/5245) — updated 2026-12-29T17:06:49Z
 
 ## facebook/react
 
-- [Bug:](https://github.com/react/react/issues/37715) — updated 2026-12-29T07:08:01Z
-- [Do i submit security issues here or at meta bug bounty platform?](https://github.com/react/react/issues/38930) — updated 2026-12-29T02:28:12Z
-- [[DevTools] formatDataForPreview throws on iterables with a null prototype](https://github.com/react/react/issues/38991) — updated 2026-12-29T01:19:24Z
+- [Bug: [Fizz] Stream never closes when a SuspenseList row over 500 bytes is next to a sibling that throws](https://github.com/react/react/issues/39019) — updated 2026-12-30T14:01:12Z
+- [Bug: [Fizz] Aborting never settles the render when completed content over 500 bytes has a suspended fallback](https://github.com/react/react/issues/39018) — updated 2026-12-30T14:00:06Z
+- [Bug: RSC performance track measures negative end time for aborted or errored components](https://github.com/react/react/issues/37561) — updated 2026-12-30T09:08:20Z
 
 ## openai/openai-python
 
-- [Responses stream event parsing tries all 59 union members per event (~40µs/event, ~80ms CPU per 2k-token response)](https://github.com/openai/openai-python/issues/4445) — updated 2026-12-29T13:12:19Z
-- [ChatCompletionStreamState raises AssertionError when a continuation tool_call delta explicitly serializes type=null](https://github.com/openai/openai-python/issues/4406) — updated 2026-12-29T13:10:25Z
-- [Blocking I/O in the event loop in `AsyncOpenAI.live.connect()` and `realtime.connect()`](https://github.com/openai/openai-python/issues/4507) — updated 2026-12-29T13:05:12Z
+- [Uploading a Path reads the whole file into memory](https://github.com/openai/openai-python/issues/4588) — updated 2026-12-30T14:45:23Z
+- [Responses WebSocket: a message sent during a reconnect is dropped without an error when the new connection breaks at once](https://github.com/openai/openai-python/issues/4589) — updated 2026-12-30T14:04:43Z
+- [Blank JSON body on a 200 raises json.JSONDecodeError, not an openai exception](https://github.com/openai/openai-python/issues/4587) — updated 2026-12-30T14:04:22Z
 
 ## nasa/openmct
 
-- [[BUG] Security upgrade @cloudant/couchbackup from 2.9.14 to 2.10.2 in - src/plugins/persistence/couch/package.json](https://github.com/nasa/openmct/issues/7844) — updated 2026-12-29T05:07:55Z
-- [Replayed samples can hide telemetry rows](https://github.com/nasa/openmct/issues/8483) — updated 2026-12-27T08:58:36Z
-- [Telemetry table takes over half a second to open when a provider returns more rows than the size hint](https://github.com/nasa/openmct/issues/8482) — updated 2026-12-20T21:50:53Z
+- [BatchingWebSocket never initializes lastBatchReceived](https://github.com/nasa/openmct/issues/8486) — updated 2026-12-30T00:11:57Z
+- [Telemetry table column filter ignores return false in forEach](https://github.com/nasa/openmct/issues/8485) — updated 2026-12-30T00:11:57Z
+- [ticks() uses lodash _ without importing it](https://github.com/nasa/openmct/issues/8484) — updated 2026-12-30T00:11:56Z
 
 ## apache/kafka
 
@@ -62,33 +62,33 @@ _No qualifying open issues._
 
 ## tensorflow/tensorflow
 
-- [Wheel uploads use quoted Cloud Storage paths and a double slash for nightlies](https://github.com/tensorflow/tensorflow/issues/131565) — updated 2026-12-29T16:17:34Z
-- [[XLA] MirrorPad uses TF_RET_CHECK for user padding bounds, raising InternalError instead of InvalidArgumentError](https://github.com/tensorflow/tensorflow/issues/131707) — updated 2026-12-29T16:17:01Z
-- [TF_TensorFromProto returns TF_OK for an empty tensor, then TF_TensorByteSize crashes](https://github.com/tensorflow/tensorflow/issues/131280) — updated 2026-12-29T14:33:44Z
+- [[XLA] tf.image.convert_image_dtype (float32 -> uint8) produces wrong output under jit_compile=True](https://github.com/tensorflow/tensorflow/issues/131912) — updated 2026-12-30T15:49:18Z
+- [pip install tensorflow results in a broken install due to new numpy release](https://github.com/tensorflow/tensorflow/issues/131900) — updated 2026-12-30T15:11:02Z
+- [[Documentation] Clarify tridiagonal_matmul shape errors for extra compact rows](https://github.com/tensorflow/tensorflow/issues/130732) — updated 2026-12-30T13:54:13Z
 
 ## rust-lang/rust
 
-- [[ICE]: var types encountered in structurally_relate_tys](https://github.com/rust-lang/rust/issues/168356) — updated 2026-12-29T15:48:21Z
-- [[ICE]: `unsized tail of a valtree must be Slice or Str`](https://github.com/rust-lang/rust/issues/168355) — updated 2026-12-29T15:40:38Z
-- [[ICE]: typeinfo: `fn_def_to_fn_ptr_coercible` called with non-fndef Binder { value: fn(), bound_vars: [] }](https://github.com/rust-lang/rust/issues/168354) — updated 2026-12-29T15:38:06Z
+- [Tracking issue for release notes of #166571: fix `core::ffi::*` types for UEFI targets](https://github.com/rust-lang/rust/issues/168393) — updated 2026-12-30T15:55:00Z
+- [Crater runs for 1.102](https://github.com/rust-lang/rust/issues/168016) — updated 2026-12-30T15:23:36Z
+- [Instrument coverages missed match guard on an or-pattern](https://github.com/rust-lang/rust/issues/168392) — updated 2026-12-30T14:37:27Z
 
 ## nodejs/node
 
-- [deepStrictEqual diff is unhelpful when prototype mismatches](https://github.com/nodejs/node/issues/50397) — updated 2026-12-29T15:24:14Z
-- [`generatedSourceMapCache` is an unbounded strong Map: eval'd code with unique `//# sourceURL` grows the heap without limit under `--enable-source-maps`](https://github.com/nodejs/node/issues/65760) — updated 2026-12-29T14:54:24Z
-- [Alpine Linux arm64 Tier 2 support](https://github.com/nodejs/node/issues/66394) — updated 2026-12-29T09:23:41Z
+- [SIGILL on a valid instruction in Wasm code called from a worker thread (v26.6.0, macOS arm64)](https://github.com/nodejs/node/issues/67467) — updated 2026-12-30T12:14:40Z
+- [Callback in writable.end takes an optional error](https://github.com/nodejs/node/issues/68709) — updated 2026-12-30T12:02:18Z
+- [permission: RadixTree::Insert passes an end index as the count to substr](https://github.com/nodejs/node/issues/68721) — updated 2026-12-30T10:55:58Z
 
 ## golang/go
 
-- [cmd/go, go/internal/srcimporter: source-mode importer fails to validate cgo flags and filenames](https://github.com/golang/go/issues/84458) — updated 2026-12-29T16:29:07Z
-- [net/http: HTTP/2 client exceeds a lowered MAX_CONCURRENT_STREAMS after acknowledging it](https://github.com/golang/go/issues/84504) — updated 2026-12-29T16:22:10Z
-- [cmd/compile: loong64 fails to compile a constant index of 2147483646 or 2147483647](https://github.com/golang/go/issues/84503) — updated 2026-12-29T16:05:15Z
+- [runtime: timer.Reset to an earlier time can be lost](https://github.com/golang/go/issues/84559) — updated 2026-12-30T15:53:30Z
+- [x/tools/cmd/deadcode: report uninstantiated types, and unreferenced fields](https://github.com/golang/go/issues/64945) — updated 2026-12-30T15:06:10Z
+- [x/tools/gopls: "could not compute pos to range for %v: %v" bug (reported by telemetry)](https://github.com/golang/go/issues/65960) — updated 2026-12-30T15:04:58Z
 
 ## llvm/llvm-project
 
-- [Funnel shift in 64-bit doesn't get matched to an intrinsic](https://github.com/llvm/llvm-project/issues/138334) — updated 2026-12-29T16:30:38Z
-- [[fuzzer-found][mlir] One-shot bufferize rejects tosa.block_scaled tensor element type](https://github.com/llvm/llvm-project/issues/257182) — updated 2026-12-29T16:29:56Z
-- [[MLIR] ROCDL `rocdl.workitem.id.z` accepts an i16 range on an i32 result and fails LLVM IR export](https://github.com/llvm/llvm-project/issues/257180) — updated 2026-12-29T16:29:05Z
+- [[mlir][Linalg] DropPadUnitDims collides INT64_MIN padding with kDynamic](https://github.com/llvm/llvm-project/issues/257532) — updated 2026-12-30T16:02:17Z
+- [[mlir][XeVM] convert-xevm-to-llvm truncates or aborts on >64-bit alloca size](https://github.com/llvm/llvm-project/issues/257528) — updated 2026-12-30T16:00:36Z
+- [[mlir][Math] math-expand-ops convertFPowIOp silently miscompiles >64-bit exponents (asserts in Debug), and hangs on i64 INT64_MIN / i65 2^63](https://github.com/llvm/llvm-project/issues/257525) — updated 2026-12-30T16:00:17Z
 
 ## mozilla/gecko-dev
 
